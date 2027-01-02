@@ -1,0 +1,1333 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; font-src data:; img-src data:; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stagezoeker</title>
+<style>/* Familjen Grotesk: Copyright 2021 The Familjen Grotesk Project Authors (https://github.com/Familjen-Sthlm/Familjen-Grotesk), SIL Open Font License 1.1: https://openfontlicense.org */
+@font-face{font-family:"Familjen Grotesk";font-style:normal;font-weight:400 700;font-display:swap;src:url(data:font/woff2;base64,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) format("woff2")}
+</style>
+<style>
+:root{color-scheme:light;--bg:#e2e4e6;--ink:#0c0d0e;--opink:#ffffff;--zacht:#54595f;--veld:#ffffff;--rand:#0c0d0e;--lijn:#b9bec3;--stippel:#9da3a9;--vb:#666c72;
+ --zwart:#0c0d0e;--opzwart:#ffffff;--opzwart2:#9da3a9;--stippel2:#6b727a;--rood:#ff2d1a;--oprood:#0c0d0e;
+ --pad:max(20px,calc(50vw - 700px));--letter:"Familjen Grotesk","Helvetica Neue",Arial,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#1b1e21;--ink:#f4f5f6;--opink:#0c0d0e;--zacht:#abb1b7;--veld:#2a2e32;--rand:#d9dde0;--lijn:#6b727a;--vb:#a7adb3}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#1b1e21;--ink:#f4f5f6;--opink:#0c0d0e;--zacht:#abb1b7;--veld:#2a2e32;--rand:#d9dde0;--lijn:#6b727a;--vb:#a7adb3}
+@media(min-width:900px){:root{--pad:max(40px,min(4.4vw,56px),calc(50vw - 700px))}}
+*,*::before,*::after{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.5 var(--letter);overflow-x:clip}
+h1,h2,h3{font-weight:600;letter-spacing:-.02em;line-height:1.15;margin:0}
+h1,.kop h2{font-size:38px;line-height:1.04;letter-spacing:-.035em}
+h2{font-size:25px}h3{font-size:20px}
+a{color:inherit;text-underline-offset:5px}
+button,input,select,textarea{font:inherit;color:inherit}
+.wrap{padding-inline:var(--pad)}
+.view{padding-bottom:48px}
+#v-nieuw{padding-bottom:0}#uit{padding-bottom:40px}
+.head{padding:8px 0 26px;display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:16px 24px}
+.head p{margin:12px 0 0;font-size:18px;color:var(--zacht);max-width:60ch}
+.head .row{margin:0}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.sub,.small,.note,.hint{color:var(--zacht);font-size:16px;line-height:1.4;margin:0 0 10px}
+.small,.note{margin:10px 0 0}
+.msg{margin:10px 0 0;font-size:17px;font-weight:600}
+.msg.err,.msg.warn{border-left:3px solid var(--rand);padding-left:13px}
+.msg:empty{display:none}
+#naamLet{margin:0 var(--pad) 16px}
+#naamLet .msg{margin:0}
+@media(min-width:900px){h1,.kop h2{font-size:54px}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+label,.lab{display:block;font-size:18px;font-weight:700;line-height:1.35;margin:16px 0 8px}
+label+.hint{margin:-6px 0 8px}
+input,select,textarea{display:block;width:100%;border:2px solid var(--rand);border-radius:0;background:var(--veld);font-size:20px;font-weight:500;line-height:1.4;padding:13px 16px;min-height:58px;margin:0}
+select{padding-inline:12px}
+[type=date]{height:58px;padding-inline:12px 8px}
+textarea{resize:vertical}
+::placeholder{color:var(--vb);opacity:1}
+input[type=checkbox]{width:24px;height:24px;min-height:0;padding:0;accent-color:var(--rood)}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.two,.three{display:grid;gap:16px 10px;align-items:end;margin-top:16px}
+.two label,.three label{margin-top:0}
+.two{grid-template-columns:repeat(auto-fit,minmax(min(100%,9.2em),1fr))}
+.three{grid-template-columns:repeat(auto-fit,minmax(min(100%,9.2em),1fr))}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:58px;padding:10px 26px;border:2px solid var(--rand);border-radius:0;background:transparent;color:var(--ink);font-size:19px;font-weight:700;line-height:1.2;text-align:center;text-decoration:none;cursor:pointer}
+.btn:hover{background:var(--ink);color:var(--opink)}
+.btn.main{background:var(--rood);border-color:var(--rood);color:var(--oprood)}
+.btn.main:hover{background:var(--ink);color:var(--opink)}
+.btn:disabled{opacity:.6;cursor:wait}
+.linkbtn{display:inline-flex;align-items:center;min-height:44px;padding:0;border:0;background:none;font-size:17px;font-weight:600;text-decoration:underline;text-underline-offset:5px;cursor:pointer}
+.linkbtn:hover,a:hover{color:var(--zacht)}
+.btn:hover,.tabs a:hover,.logo:hover{color:inherit}
+.btn:hover,.btn.main:hover{color:var(--opink)}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:16px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips button,.seg button{min-height:48px;padding:8px 15px;border:2px solid var(--rand);background:var(--veld);font-weight:500;line-height:1.2;text-align:left;cursor:pointer}
+.chips button:hover,.seg button:hover{text-decoration:underline;text-underline-offset:4px}
+.chips [aria-checked=true],.chips [aria-pressed=true],.seg [aria-pressed=true]{background:var(--rand);color:var(--opink);font-weight:700}
+.seg{display:inline-flex}.seg button+button{margin-left:-2px}
+.chipX{margin-top:12px}
+.days{border:0;padding:0;margin:16px 0 0;display:flex;flex-wrap:wrap;gap:0 18px}
+.days legend{padding:0;font-size:18px;font-weight:700}
+.days label{display:flex;align-items:center;gap:8px;min-width:44px;min-height:44px;margin:0;font-weight:500}
+summary{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:62px;font-size:21px;font-weight:600;line-height:1.25;cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";flex:none;width:20px;height:20px;background:linear-gradient(var(--rood),var(--rood)) 50%/100% 3px no-repeat,linear-gradient(var(--rood),var(--rood)) 50%/3px 100% no-repeat}
+[open]>summary::after{background-size:100% 3px,0 0}
+.bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;column-gap:32px;padding-block:14px 6px}
+.logo{font-size:25px;font-weight:700;letter-spacing:-.03em;line-height:44px;text-decoration:none}
+.tabs{display:flex;flex-wrap:wrap;column-gap:14px}
+.tabs a{display:inline-flex;align-items:center;gap:6px;min-height:44px;font-size:15px;font-weight:600;white-space:nowrap;text-decoration:none}
+.tabs a:hover,.tabs [aria-current=page]{text-decoration:underline;text-decoration-color:var(--rood);text-decoration-thickness:3px;text-underline-offset:8px}
+.tabs .n{background:var(--ink);color:var(--opink);font-size:13px;line-height:1.4;padding:1px 7px}
+.opstart .bar{background:var(--zwart);color:var(--opzwart)}
+.opstart .bar .n{background:var(--opzwart);color:var(--zwart)}
+.opstart .bar :focus-visible,.held :focus-visible{outline-color:var(--opzwart)}
+@media(min-width:900px){.bar{padding-block:18px 14px}.tabs{column-gap:34px}.tabs a{font-size:17px;font-weight:500}.opstart .tabs a{font-weight:600}}
+#v-start{padding-bottom:0}
+.held{background:var(--zwart);color:var(--opzwart);padding:26px 0 52px}
+.held h1{font-size:clamp(40px,12.8vw,72px);line-height:.98;letter-spacing:-.045em;max-width:1080px}
+.held .uitl{margin:22px 0 0;font-size:19px;color:#c9cdd1;max-width:560px}
+.held .go{display:flex;flex-wrap:wrap;align-items:center;gap:14px 26px;margin-top:30px}
+.held .go p{margin:0;line-height:1.4;color:var(--opzwart2);max-width:250px}
+.held .btn.main:hover{background:var(--opzwart);color:var(--zwart)}
+.kluwen{position:relative;width:min(100%,390px);aspect-ratio:390/330;margin:0 auto}
+.kluwen svg{position:absolute;inset:0;width:100%;height:100%}
+.kluwen path{fill:none;stroke:var(--rood);stroke-width:4}
+.kluwen .breed{display:none}
+.kluwen span{position:absolute;background:var(--zwart);font-size:16px;font-weight:600;line-height:1.3;padding:4px 8px;white-space:nowrap}
+.kluwen span:nth-of-type(1){left:6.2%;top:13.3%}.kluwen span:nth-of-type(2){right:5.1%;top:31.5%}.kluwen span:nth-of-type(3){left:10.3%;top:51%}
+.vbMail{margin:0 var(--pad);background:var(--veld);color:var(--ink);padding:24px 22px;font-size:18px;line-height:1.55}
+.vbMail p{margin:12px 0 0}.vbMail p:first-child{margin:0}
+.rd{text-decoration:underline;text-decoration-color:var(--rood);text-decoration-thickness:4px;text-underline-offset:5px;text-decoration-skip-ink:none}
+.uitleg{padding-block:48px 40px}
+.uitleg>h2{font-size:32px;line-height:1.05;letter-spacing:-.035em}
+.how{list-style:none;margin:18px 0 44px;padding:0;display:grid;gap:16px}
+.how li{display:flex;align-items:center;gap:20px}
+.how .pic{flex:0 0 116px}
+.how h3{font-size:23px}
+.how p{margin:3px 0 0;line-height:1.4;color:var(--zacht)}
+.defs{position:absolute}
+.pic svg{display:block;width:100%;height:auto;overflow:visible}
+symbol{overflow:visible}
+.dr{fill:none;stroke:var(--rood);stroke-width:4;stroke-linejoin:round}
+.faq details{border-top:2px solid var(--rand)}
+.faq ul{margin:0 0 20px;padding-left:1.1em}
+.faq p{margin:0 0 20px}
+.faq ul,.faq p{max-width:620px;color:var(--zacht)}
+.faq li{margin:4px 0}
+@media(max-width:350px){.kluwen span{font-size:14px}.how .pic{flex-basis:84px}}
+@media(min-width:900px){
+ .held{padding:34px 0 64px}
+ .held h1{font-size:min(7.8vw,100px)}
+ .held .onder{display:flex;align-items:flex-end;justify-content:space-between;gap:0 48px}
+ .held .uitl{font-size:21px}
+ .held .go{flex:none}
+ .held .beeld{display:flex;align-items:center;margin-top:20px;padding-right:var(--pad)}
+ .kluwen{flex:1 1 0;width:auto;max-width:680px;aspect-ratio:680/400;margin:0 0 0 auto}
+ .kluwen path{stroke-width:5}
+ .kluwen .breed{display:block}.kluwen .smal{display:none}
+ .kluwen span{font-size:clamp(14px,1.4vw,18px)}
+ .kluwen span:nth-of-type(1){left:12%;top:22%}.kluwen span:nth-of-type(2){left:34%;right:auto;top:44%}.kluwen span:nth-of-type(3){left:16%;top:68%}
+ .vbMail{flex:0 1 min(540px,46vw);margin:0;padding:34px 38px;font-size:clamp(18px,1.7vw,21px)}
+ .uitleg{padding-block:76px 64px}
+ .uitleg>h2{font-size:46px}
+ .how{grid-template-columns:repeat(5,minmax(0,1fr));gap:0;margin:34px 0 72px}
+ .how li{display:block}
+ .how li>div+div{padding-right:22px}
+ .how h3{margin-top:18px;font-size:min(2vw,25px);line-height:1.1}
+ .how p{margin-top:6px}
+}
+.stappen{list-style:none;display:flex;margin:0;padding-block:10px 22px;scroll-margin-top:0}
+.stappen li{position:relative;flex:1 1 0;padding-top:22px;font-size:15px;font-weight:500;color:var(--zacht)}
+.stappen li:last-child{flex:none}
+.stappen li::before{content:"";position:absolute;z-index:1;left:0;top:0;width:16px;height:16px;border:3px solid var(--lijn);border-radius:50%;background:var(--bg)}
+.stappen li:not(:last-child)::after{content:"";position:absolute;left:16px;right:0;top:7px;height:3px;background:var(--lijn)}
+.stappen .af{color:var(--ink)}
+.stappen .af::before{border-color:var(--rood);background:var(--rood)}
+.stappen .af:not(:last-child)::after{background:var(--rood)}
+.stappen [aria-current]{font-weight:700;color:var(--ink)}
+.stappen [aria-current]::before{border-color:var(--rood)}
+@media(max-width:350px){.stappen li{font-size:14px}}
+@media(min-width:900px){.stappen{padding-block:14px 30px}.stappen li{font-size:17px}}
+.rij{padding:0 var(--pad) 28px}
+.kop{padding-block:8px 26px}
+.kop p{overflow-wrap:anywhere;margin:12px 0 0;font-size:18px;color:var(--zacht)}
+.kop .tip{margin-top:14px;padding-left:16px;border-left:3px solid var(--rood);font-size:17px;line-height:1.4;font-weight:600;color:var(--ink)}
+.kop .zin{display:none}
+.rij .in>:first-child,.rij .in>:first-child>:first-child{margin-top:0}
+.rij:not(.kop) .zin{margin-left:22px;border-left:3px dashed var(--stippel);padding:14px 0 6px 18px;overflow-wrap:anywhere}
+.rij.vol .zin{border-left:3px solid var(--rood)}
+.zin p{margin:0;font-size:20px;line-height:1.28;font-weight:500;letter-spacing:-.015em;color:var(--zacht);white-space:pre-line}
+.zin b{font-weight:500;color:var(--ink)}
+.zin .mini{font-size:16px;letter-spacing:0;line-height:1.4;font-weight:400}
+.zin p:not([hidden])+p:not(:empty){margin-top:6px}
+.knoppen .row{gap:12px 26px;margin-top:2px}
+.knoppen .msg{margin:0 0 16px}
+.knoppen .linkbtn{margin-right:0}
+.meer>summary{margin:0 var(--pad);border-top:2px solid var(--rand);min-height:56px;font-size:18px}
+.meer{margin:8px 0 24px}
+.meer>div{padding-top:16px}
+.wiz .meer:not([open])~.sig{display:none}
+.wiz .pstep:not(.on){display:none}
+#profForm:not(.wiz) .pstep+.pstep .kop{padding-top:40px}
+@media(min-width:900px){
+ .vlak{background:linear-gradient(90deg,transparent 45.8333%,var(--zwart) 45.8333%);padding-bottom:40px}
+ .rij{display:grid;grid-template-columns:minmax(0,11fr) minmax(0,13fr);padding:0}
+ .rij .veld{display:flex;align-items:center;padding:17px 0 17px var(--pad)}
+ .rij .in{flex:1 1 auto}
+ .rij .veld::after{content:"";flex:0 0 72px;border-top:3px dashed var(--stippel2)}
+ .rij:not(.kop) .zin{display:flex;align-items:center;margin:0;border:0;padding:17px var(--pad) 17px 0}
+ .rij .zin::before{content:"";flex:0 0 44px;border-top:3px dashed var(--stippel2)}
+ .rij .zin::after{content:"";order:1;flex:none;width:16px;height:16px;border:3px solid var(--stippel2);border-radius:50%}
+ .rij .zin>div{order:2;flex:1 1 auto;margin-left:26px}
+ .rij.vol .zin{border:0}
+ .rij.vol .veld::after,.rij.vol .zin::before{border-top:3px solid var(--rood)}
+ .rij.vol .zin::after{border-color:var(--rood);background:var(--rood)}
+ .zin p{font-size:clamp(24px,2.35vw,30px);color:var(--opzwart2)}
+ .zin b{color:var(--opzwart)}
+ .zin .lang{font-size:22px}
+ .zin .mini{font-size:18px}
+ .kop .veld{padding-block:8px 26px;display:block}
+ .kop .tip{display:none}
+ .kop .zin{display:flex;align-items:flex-end;padding:0 var(--pad) 26px 86px}
+ .kop .zin p{font-size:18px;line-height:1.5;font-weight:400;letter-spacing:0;color:var(--opzwart2)}
+ .rij.kop .veld::after,.rij.kop .zin::before,.rij.kop .zin::after,.rij.stil .veld::after{content:none}
+ .rij.stil .veld{padding-right:72px}
+ .meer>summary{width:calc(45.8333% - 72px - var(--pad));margin-right:0}
+}
+.vol.btn,.btn.vol{width:100%}
+.in>h3{font-size:23px;margin-bottom:12px}
+.in>textarea+.btn{margin-top:12px}
+.in>.claudeOnly{margin-top:10px}
+.ais{display:flex;flex-wrap:wrap;gap:0 20px;margin-top:8px}
+.ais>*{display:inline-flex;align-items:center;min-height:44px}
+.ais span{color:var(--zacht)}
+.ais a{font-weight:600}
+#profPlek .prof{margin-top:28px}
+.prof{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px;padding-block:14px;border-block:2px solid var(--rand)}
+.prof p{margin:0;color:var(--zacht)}
+.prof b{display:block;font-size:20px;color:var(--ink)}
+#profPlek .wrap{padding:0}
+#werk:not(.wiz) .stapsgewijs{display:none}
+#werk:not(.wiz) .bs{padding-top:40px}
+#ana{padding-block:8px 26px}
+#ana p{max-width:640px}
+.waarom{max-width:640px;margin-top:6px}
+.waarom summary{justify-content:flex-start;min-height:44px;font-size:17px}
+.waarom summary::after{width:14px;height:14px}
+.waarom>div{padding:6px 0 10px}
+.waarom ul{margin:0 0 12px;padding-left:1.1em}
+.fact{margin:0 0 12px}
+.fact b{display:block}
+.fact span{color:var(--zacht)}
+.exTag{margin:12px 0 0;font-weight:600}
+.vbKnop .btn{margin-bottom:16px}
+.post{position:relative;margin-inline:var(--pad)}
+.blad{background:var(--veld);padding-bottom:22px}
+.meta{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;padding:10px 18px 12px;border-bottom:1px solid var(--lijn)}
+.meta .sr{position:absolute}
+.meta label{margin:0 6px 0 0;font-size:16px;font-weight:400;color:var(--zacht)}
+.meta input,.meta textarea{border:0;background:transparent;min-height:44px;padding:9px 0;font-size:16px;line-height:26px;font-weight:400}
+.meta textarea{grid-column:1/-1;resize:none;overflow:hidden;font-size:17px;font-weight:700;line-height:25px}
+.tekst{position:relative}
+.spiegel,#body{display:block;width:100%;min-height:0;margin:0;border:0;padding:18px 18px 0;background:transparent;font:400 18px/28px var(--letter);letter-spacing:0;white-space:pre-wrap;overflow-wrap:break-word;word-break:normal;tab-size:8}
+.spiegel{color:transparent}
+.spiegel .rd{text-decoration-thickness:3px}
+#body{position:absolute;inset:0;height:100%;resize:none;overflow:hidden}
+.voor{display:none}
+.checks{list-style:none;margin:0;padding:0}
+.checks label{display:flex;align-items:center;gap:14px;min-height:44px;margin:0;font-size:18px;font-weight:600;line-height:1.35;cursor:pointer}
+.checks .openLet{display:flex;align-items:center;min-height:44px;font-size:18px;font-weight:600;line-height:1.35;border-left:4px solid var(--rood);padding-left:12px;overflow-wrap:anywhere}
+.checks input{flex:none;width:26px;height:26px;color-scheme:light}
+#checks li{position:absolute;color:var(--opzwart)}
+#checks :focus-visible{outline-color:var(--opzwart)}
+.los{padding-block:14px;border-bottom:2px solid var(--rand)}
+.los li+li{margin-top:4px}
+.tik{margin:10px 0 0;font-size:16px;color:var(--zacht)}
+.daden{gap:14px 24px;margin-top:30px}
+@media(max-width:899px){
+ #checks li{left:0;right:0;background:var(--zwart);border-left:4px solid var(--rood);padding:10px 18px}
+ #post:not(.typ) .spiegel{color:var(--ink);cursor:text}
+ #post:not(.typ) #body{opacity:0;pointer-events:none}
+ #post.typ #checks li{opacity:0;pointer-events:none}
+}
+@media(min-width:900px){
+ .post{margin:0;background:linear-gradient(90deg,transparent 62.5%,var(--zwart) 62.5%)}
+ .blad{margin-left:var(--pad);width:calc(62.5% - var(--pad));padding-bottom:28px}
+ .meta{padding:20px 84px 0 40px;border:0}
+ .spiegel,#body{padding:22px 84px 0 40px;font-size:20px;line-height:31px}
+ .voor{display:block;position:absolute;top:36px;left:calc(62.5% + 86px);margin:0;font-size:19px;color:var(--opzwart2)}
+ #checks li{left:calc(62.5% + 60px);right:var(--pad);padding-left:26px}
+ #checks li::before{content:"";position:absolute;left:-124px;width:124px;top:21px;height:3px;background:var(--rood)}
+ .checks label{font-size:20px}
+ #checks label{align-items:flex-start;padding-top:9px}
+ .tik{display:none}
+}
+.choice{margin-top:16px}
+.ruim{margin-top:30px}
+.drievak{display:grid;gap:16px}
+.drievak label{margin-top:0}
+#zForm .daden{margin-top:20px}
+#zForm .ais{margin:0}
+#lCard{margin-top:32px}
+.prof p,.note,.sub,.msg,.ver p{overflow-wrap:anywhere}
+.lijstje{list-style:none;margin:0;padding:0}
+.lijstje>*{border-top:2px solid var(--rand);padding:22px 0}
+.lijstje>:last-child{border-bottom:2px solid var(--rand)}
+.lijstje h2,.lijstje h3{font-size:25px;overflow-wrap:anywhere}
+.lijstje .info{margin:4px 0 0;font-size:16px;line-height:1.5;color:var(--zacht);overflow-wrap:anywhere}
+.lijstje .info+.info{margin-top:0}
+.lijstje .doen{display:flex;flex-wrap:wrap;align-items:center;gap:6px 22px;margin-top:14px}
+.badge{display:inline-block;margin-top:8px;padding:2px 10px;border:2px solid var(--rand);font-size:16px;font-weight:700}
+.ver{margin-top:14px}
+.ver .lat{position:relative;height:16px;margin-bottom:8px}
+.ver .lat::before,.ver .lat i{content:"";position:absolute;left:0;top:7px;height:3px}
+.ver .lat::before{right:0;background:var(--lijn)}
+.ver .lat i{background:var(--rood)}
+.ver .lat i::after{content:"";position:absolute;right:-8px;top:-6.5px;width:16px;height:16px;border-radius:50%;background:var(--rood)}
+.ver p{margin:0;font-size:16px}
+.drie{padding:14px 0 0}
+.drie li{padding-top:24px}
+.drie .eind:not(:last-child)::after{background:var(--lijn)}
+.tabs .n{overflow:hidden}
+.drie .stop::before{width:4px;border:0;border-radius:0;background:var(--rood)}
+.drie .stop{flex:2 1 0;color:var(--ink)}
+.flag{font-weight:600;color:var(--ink)}
+.pas summary{justify-content:flex-start;min-height:44px;font-size:17px}
+.pas summary::after{width:14px;height:14px}
+.pas .velden{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,13em),1fr));gap:14px 16px;align-items:end;padding:8px 0 4px}
+.pas label{margin:0 0 6px;font-size:16px}
+.pas input,.pas select{min-height:48px;padding-block:8px;font-size:17px}
+.pas [type=date]{height:48px}
+.ovLeeg svg{display:block;width:100%;height:auto;margin-top:4px}
+.ovLeeg .breed{display:none}
+.bol{fill:var(--rood)}
+.nog{fill:none;stroke:var(--lijn);stroke-width:4;stroke-dasharray:10 9}
+.open{fill:var(--bg);stroke:var(--lijn);stroke-width:3}
+.linkbtn{color:inherit}
+#v-antwoorden{padding-bottom:0}
+#v-antwoorden .sheet .btn{margin-top:12px}
+@media(max-width:430px){.two input{padding-inline:12px}}
+@media(max-width:350px){#zForm :is(input,select,textarea),.pas :is(input,select),.rij input{font-size:17px;padding-inline:10px}}
+.vbToon{display:none}
+@media(max-width:899px){.isVb .vbToon{display:block;width:100%}.isVb.open .vbToon{margin-bottom:14px}.isVb:not(.open)>:not(.vbKnop){display:none}}
+@media(min-width:900px){
+ .drievak{grid-template-columns:minmax(0,5fr) minmax(0,2fr) minmax(0,4fr)}
+ .bc,.ov{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,31%) minmax(0,24%);align-items:center;column-gap:40px}
+ .bc{grid-template-columns:minmax(0,1fr) minmax(0,29%) auto}
+ .ver,.lijstje .doen{margin-top:0}
+ .bc .doen{justify-content:flex-end}
+ .head{padding-top:22px}
+ .drie{padding-top:0}
+ .drie li{font-size:16px}
+ .pas{grid-column:1/-1}
+ .ovLeeg .breed{display:block}.ovLeeg .smal{display:none}
+}
+.foot{border-top:2px solid var(--rand);padding-block:26px 34px}
+.foot .wrap{display:grid;gap:18px 32px;grid-template-columns:repeat(auto-fit,minmax(min(100%,20em),1fr));align-items:start}
+.foot h2,.foot .merk{font-size:20px;font-weight:600;letter-spacing:-.02em;line-height:1.15}
+.foot p{margin:4px 0 0;color:var(--zacht)}
+.foot a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
+.foot details{grid-column:1/-1;border-top:2px solid var(--rand)}
+.foot ul{margin:0;padding-left:1.1em;color:var(--zacht);max-width:70ch}
+.foot li{margin:4px 0}
+.foot li b{color:var(--ink);font-weight:600}
+</style>
+</head>
+<body>
+
+<header class="bar wrap">
+ <a class="logo" href="#start" aria-label="Stagezoeker, naar de startpagina">Stagezoeker</a>
+ <nav class="tabs" aria-label="Menu">
+  <a href="#nieuw">Eén bedrijf</a>
+  <a href="#zoeken">Zoeken</a>
+  <a href="#overzicht">Overzicht <span class="n" id="navN" hidden></span></a>
+  <a href="#antwoorden">Antwoorden</a>
+ </nav>
+</header>
+
+<main>
+<svg class="defs" width="0" height="0" aria-hidden="true" focusable="false">
+ <symbol id="t-vul" viewBox="0 0 200 140"><circle cx="34" cy="70" r="8" fill="var(--rood)"/><path class="dr" d="M34 70C70 70 60 20 100 24S130 116 96 112 70 40 120 46 150 70 172 70H200"/></symbol>
+ <symbol id="t-bedrijf" viewBox="0 0 200 140"><path class="dr" style="stroke:var(--ink)" d="M40 18C100 18 90 70 140 70"/><path class="dr" d="M0 70H200"/></symbol>
+ <symbol id="t-ai" viewBox="0 0 200 140"><path class="dr" d="M0 70H200"/><rect x="58" y="28" width="84" height="84" fill="var(--zwart)"/><text x="100" y="84" text-anchor="middle" font-size="40" font-weight="700" fill="#fff">AI</text></symbol>
+ <symbol id="t-terug" viewBox="0 0 200 140"><path class="dr" d="M0 70H36V26H150V48H36V70H164V92H36V114H120C160 114 160 70 200 70"/></symbol>
+ <symbol id="t-verstuur" viewBox="0 0 200 140"><path class="dr" d="M0 70H96"/><path d="M92 34L176 70 92 106 108 70Z" fill="var(--ink)"/></symbol>
+</svg>
+<section class="view" id="v-start" aria-labelledby="h-start" hidden>
+ <div class="held">
+  <div class="wrap">
+   <h1 id="h-start">Jouw verhaal, hun werk, één rode draad</h1>
+   <div class="onder">
+    <p class="uitl">Vul één keer je profiel in en plak info over een bedrijf. Een gratis AI schrijft je stagemail. Jij leest na en verstuurt.</p>
+    <div class="go"><a class="btn main" href="#nieuw" id="startGo">Vul je profiel in</a><p>Gratis, zonder account. Alles blijft in je eigen browser.</p></div>
+   </div>
+  </div>
+  <div class="beeld">
+   <div class="kluwen" aria-hidden="true">
+    <svg class="breed" viewBox="0 0 680 400"><path d="M330.8 204.5Q331.4 209.9 331.3 212.7Q331.2 215.5 330.8 218.3Q330.4 221.1 329.5 223.9Q328.7 226.7 327.5 229.5Q326.3 232.3 324.8 235.0Q323.2 237.7 321.3 240.3Q319.4 242.9 317.1 245.3Q314.8 247.8 312.2 250.1Q309.6 252.3 306.7 254.4Q303.7 256.5 300.5 258.3Q297.4 260.1 293.9 261.6Q290.5 263.2 286.9 264.4Q283.2 265.6 279.4 266.6Q275.7 267.5 271.8 268.1Q267.9 268.7 263.9 268.9Q260.0 269.1 256.0 269.0Q252.0 268.9 248.1 268.4Q244.2 268.0 240.4 267.1Q236.5 266.3 232.9 265.1Q229.2 264.0 225.7 262.5Q222.2 261.0 219.0 259.2Q215.8 257.4 212.9 255.3Q210.0 253.2 207.4 250.9Q204.8 248.5 202.6 246.0Q200.4 243.4 198.6 240.6Q196.8 237.9 195.4 235.0Q194.0 232.1 193.1 229.1Q192.2 226.1 191.8 223.1Q191.4 220.0 191.4 217.0Q191.5 213.9 192.0 210.9Q192.6 207.9 193.6 205.0Q194.6 202.0 196.1 199.3Q197.5 196.5 199.5 193.9Q201.4 191.3 203.7 189.0Q206.0 186.6 208.7 184.5Q211.4 182.5 214.4 180.7Q217.4 178.9 220.7 177.5Q224.0 176.1 227.5 175.1Q231.0 174.1 234.7 173.4Q238.4 172.8 242.2 172.6Q246.0 172.4 249.8 172.6Q253.6 172.8 257.4 173.5Q261.2 174.2 264.9 175.3Q268.6 176.4 272.1 177.9Q275.6 179.5 278.9 181.5Q282.2 183.4 285.1 185.8Q288.1 188.1 290.7 190.8Q293.3 193.6 295.5 196.6Q297.6 199.7 299.3 203.0Q301.0 206.4 302.1 210.0Q303.2 213.6 303.8 217.3Q304.4 221.1 304.3 225.1Q304.3 229.0 303.6 233.0Q302.9 237.0 301.5 241.0Q300.2 245.0 298.2 249.0Q296.2 253.0 293.5 256.8Q290.8 260.7 287.5 264.4Q284.1 268.1 280.2 271.5Q276.2 275.0 271.6 278.1Q267.1 281.2 261.9 284.0Q256.8 286.8 251.2 289.2Q245.5 291.5 239.4 293.4Q233.3 295.3 226.8 296.7Q220.3 298.1 213.5 298.9Q206.7 299.7 199.6 299.9Q192.5 300.2 185.3 299.8Q178.1 299.4 170.7 298.4Q163.4 297.4 156.1 295.7Q148.9 294.1 141.7 291.8Q134.5 289.5 127.5 286.6Q120.5 283.6 113.8 280.1Q107.1 276.6 100.8 272.4Q94.4 268.3 88.5 263.6Q82.7 259.0 77.3 253.8Q72.0 248.6 67.3 243.0Q62.6 237.3 58.5 231.3Q54.5 225.2 51.2 218.8Q47.9 212.5 45.4 205.8Q42.9 199.2 41.2 192.3Q39.5 185.5 38.7 178.6Q37.9 171.6 37.9 164.6Q38.0 157.6 38.9 150.7Q39.8 143.8 41.6 137.0Q43.4 130.2 46.1 123.6Q48.7 117.1 52.2 110.8Q55.7 104.5 60.0 98.6Q64.2 92.7 69.2 87.3Q74.2 81.8 79.9 76.9Q85.6 72.0 91.8 67.6Q98.1 63.3 104.9 59.6Q111.7 55.9 119.3 53.4Q127.0 50.9 134.9 49.2Q142.8 47.5 150.8 46.5Q158.8 45.5 166.8 45.3Q174.8 45.1 182.7 45.7Q190.6 46.2 198.3 47.5Q206.0 48.8 213.4 50.8Q220.8 52.8 227.8 55.5Q234.9 58.2 241.4 61.5Q248.0 64.8 253.9 68.7Q259.9 72.6 265.3 77.0Q270.6 81.5 275.2 86.3Q279.9 91.2 283.8 96.4Q287.7 101.7 290.8 107.3Q293.9 112.8 296.1 118.6Q298.4 124.4 299.9 130.3Q301.3 136.2 301.9 142.1Q302.4 148.1 302.2 154.0Q301.9 160.0 300.8 165.8Q299.7 171.6 297.8 177.3Q295.9 182.9 293.2 188.2Q290.6 193.6 287.2 198.6Q283.8 203.6 279.8 208.2Q275.8 212.8 271.2 216.9Q266.6 221.0 261.5 224.6Q256.4 228.1 250.9 231.1Q245.4 234.1 239.6 236.5Q233.8 238.9 227.7 240.6Q221.7 242.4 215.5 243.5Q209.3 244.5 203.2 244.9Q197.0 245.3 190.9 245.0Q184.8 244.8 178.9 243.8Q173.0 242.9 167.4 241.3Q161.7 239.7 156.5 237.5Q151.3 235.3 146.5 232.5Q141.7 229.8 137.5 226.5Q133.3 223.2 129.8 219.4Q126.2 215.6 123.3 211.4Q120.5 207.2 118.4 202.7Q116.3 198.1 115.0 193.3Q113.7 188.5 113.3 183.5Q112.8 178.5 113.3 173.4Q113.7 168.3 115.0 163.1Q116.4 158.0 118.6 152.9Q120.8 147.8 123.9 142.8Q127.0 137.8 131.0 133.1Q135.0 128.4 139.8 123.9Q144.5 119.4 150.1 115.4Q155.7 111.3 162.0 107.6Q168.3 104.0 175.2 100.9Q182.2 97.7 189.7 95.2Q197.2 92.6 205.3 90.6Q213.3 88.7 221.7 87.4Q230.2 86.1 238.9 85.4Q247.7 84.8 256.6 84.9Q265.6 85.0 274.6 85.8Q283.7 86.7 292.7 88.2Q301.8 89.8 310.8 92.0Q319.7 94.3 328.5 97.3Q337.2 100.3 345.6 103.9Q354.1 107.6 362.1 111.9Q370.1 116.3 377.7 121.2Q385.2 126.1 392.1 131.6Q399.1 137.0 405.4 143.0Q411.6 149.0 417.2 155.4Q422.7 161.8 427.5 168.5Q432.2 175.3 436.2 182.3Q440.1 189.3 443.1 196.5Q446.1 203.7 448.3 211.1Q450.4 218.4 451.6 225.7Q452.9 233.1 453.2 240.4Q453.5 247.6 452.9 254.8Q452.3 261.9 450.8 268.8Q449.3 275.7 447.0 282.3Q444.6 288.9 441.5 295.1Q438.4 301.3 434.5 307.0Q430.6 312.7 426.1 317.9Q421.5 323.1 416.4 327.7Q411.2 332.3 405.5 336.2Q399.8 340.2 393.7 343.5Q387.6 346.7 381.2 349.3Q374.7 351.8 368.1 353.6Q361.4 355.5 354.6 356.5Q347.8 357.5 340.9 357.8Q334.1 358.1 327.3 357.6Q320.5 357.1 313.9 355.9Q307.3 354.7 301.0 352.7Q294.7 350.8 288.7 348.2Q282.8 345.5 277.3 342.3Q271.7 339.0 266.8 335.1Q261.8 331.2 257.4 326.8Q253.1 322.4 249.4 317.6Q245.7 312.7 242.8 307.4Q239.8 302.2 237.6 296.6Q235.4 291.0 234.0 285.2Q232.7 279.3 232.1 273.4Q231.5 267.4 231.8 261.3Q232.1 255.3 233.2 249.2Q234.3 243.2 236.3 237.2Q238.2 231.3 240.9 225.5Q243.6 219.7 247.1 214.2Q250.5 208.6 254.7 203.4Q258.9 198.2 263.7 193.4Q268.5 188.6 273.9 184.3Q279.3 180.0 285.1 176.1Q291.0 172.3 297.3 169.1Q303.6 165.8 310.2 163.2Q316.8 160.5 323.6 158.5Q330.4 156.5 337.3 155.1Q344.3 153.7 351.3 153.0Q358.2 152.3 365.1 152.3Q372.0 152.3 378.7 152.9Q385.4 153.6 391.8 154.8Q398.2 156.1 404.2 158.0Q410.2 159.9 415.8 162.4Q421.3 164.9 426.3 167.9Q431.3 170.9 435.7 174.4Q440.0 177.9 443.7 181.9Q447.3 185.8 450.2 190.1Q453.1 194.4 455.1 199.0Q457.2 203.5 458.4 208.3Q459.6 213.1 459.9 218.1Q460.2 223.0 459.6 228.0Q459.0 233.0 457.5 237.9Q456.0 242.9 453.6 247.7Q451.2 252.5 447.9 257.2Q444.6 261.9 440.5 266.2Q436.3 270.6 431.4 274.7Q426.4 278.7 420.7 282.3Q415.0 286.0 408.7 289.1Q402.3 292.3 395.3 294.9Q388.2 297.5 380.7 299.5Q373.2 301.6 365.2 303.0Q357.2 304.4 348.8 305.1Q340.5 305.9 331.8 305.9Q323.2 306.0 314.5 305.3Q305.7 304.7 296.9 303.3Q288.1 301.9 279.3 299.9Q270.5 297.8 261.9 295.1Q253.3 292.3 244.9 288.9Q236.5 285.5 228.5 281.4Q220.5 277.3 212.9 272.7Q205.3 268.0 198.3 262.8Q191.2 257.6 184.8 251.9Q178.3 246.3 172.5 240.2Q166.8 234.1 161.7 227.6Q156.7 221.1 152.4 214.4Q148.1 207.7 144.7 200.7Q141.2 193.8 138.6 186.8Q136.0 179.7 134.3 172.6Q132.5 165.5 131.6 158.5Q130.7 151.5 130.7 144.6Q130.7 137.7 131.5 131.0Q132.3 124.4 133.9 118.0Q135.5 111.6 137.9 105.6Q140.2 99.6 143.3 94.0Q146.4 88.5 150.1 83.4Q153.8 78.4 158.1 73.9Q162.4 69.5 167.2 65.6Q172.0 61.7 177.2 58.5Q182.4 55.4 187.9 52.9Q193.4 50.4 199.1 48.6Q204.8 46.8 210.7 45.8Q216.5 44.7 222.4 44.4Q228.3 44.1 234.1 44.6Q239.9 45.0 245.6 46.2Q251.2 47.4 256.6 49.2Q261.9 51.1 266.9 53.6Q271.9 56.2 276.5 59.3Q281.1 62.5 285.1 66.3Q289.2 70.0 292.6 74.3Q296.1 78.6 298.9 83.3Q301.7 88.0 303.8 93.2Q305.9 98.3 307.3 103.7Q308.6 109.2 309.2 114.9Q309.7 120.6 309.5 126.4Q309.3 132.3 308.2 138.2Q307.2 144.2 305.4 150.1Q303.5 156.0 300.9 161.9Q298.2 167.8 294.8 173.5Q291.4 179.2 287.3 184.7Q283.2 190.1 278.3 195.3Q273.5 200.5 268.1 205.3Q262.7 210.1 256.7 214.5Q250.7 218.8 244.2 222.7Q237.7 226.6 230.8 229.9Q223.9 233.3 216.7 236.1Q209.5 238.8 202.1 241.0Q194.7 243.2 187.2 244.7Q179.6 246.3 172.0 247.2Q164.5 248.1 157.0 248.4Q149.5 248.7 142.1 248.4Q134.8 248.0 127.7 247.0Q120.6 246.1 113.9 244.5Q107.2 243.0 100.9 240.9Q94.6 238.7 88.8 236.1Q83.1 233.5 77.9 230.4Q72.8 227.3 68.3 223.8Q63.8 220.3 60.0 216.4Q56.3 212.6 53.3 208.4Q50.3 204.3 48.1 199.9Q45.9 195.6 44.6 191.1Q43.2 186.6 42.7 182.0Q42.3 177.5 42.6 172.9Q43.0 168.4 44.2 163.9Q45.5 159.4 47.5 155.1Q49.6 150.8 52.5 146.8Q55.4 142.7 59.0 139.0Q62.7 135.2 67.0 131.8Q71.4 128.4 76.5 125.5Q81.5 122.5 87.1 120.0Q92.8 117.6 98.9 115.6Q105.1 113.7 111.7 112.3Q118.3 110.9 125.2 110.2Q132.2 109.4 139.4 109.2Q146.6 109.1 154.0 109.6Q161.4 110.0 168.8 111.2Q176.3 112.3 183.8 114.1Q191.2 115.8 198.6 118.2Q205.9 120.6 213.0 123.6Q220.2 126.6 227.0 130.2Q233.9 133.7 240.4 137.8Q246.8 141.9 252.9 146.5Q258.9 151.1 264.4 156.2Q269.9 161.2 274.9 166.6Q279.8 172.0 284.1 177.7Q288.4 183.4 292.0 189.4Q295.7 195.4 298.6 201.5Q301.5 207.7 303.7 213.9Q305.8 220.1 307.3 226.4Q308.7 232.7 309.4 238.9Q310.1 245.1 310.0 251.2Q310.0 257.2 309.2 263.1Q308.4 269.0 307.0 274.6Q305.5 280.2 303.4 285.5Q301.3 290.8 298.6 295.6Q295.9 300.5 292.6 304.9Q289.3 309.3 285.6 313.2Q281.9 317.1 277.7 320.4Q273.6 323.8 269.1 326.5Q264.6 329.3 259.9 331.4Q255.1 333.5 250.2 335.0Q245.3 336.5 240.4 337.3Q235.4 338.2 230.4 338.4Q225.4 338.5 220.6 338.1Q215.7 337.6 211.0 336.5Q206.3 335.4 201.9 333.7Q197.4 331.9 193.3 329.6Q189.2 327.3 185.6 324.5Q181.9 321.6 178.7 318.3Q175.5 314.9 172.8 311.1Q170.2 307.3 168.1 303.1Q166.0 298.9 164.6 294.4Q163.2 289.8 162.4 285.0Q161.6 280.2 161.6 275.2Q161.5 270.2 162.1 265.0Q162.8 259.9 164.1 254.7Q165.5 249.4 167.5 244.2Q169.6 239.0 172.4 233.9Q175.1 228.8 178.5 223.8Q181.9 218.8 186.0 214.0Q190.1 209.2 194.7 204.7Q199.3 200.2 204.5 196.0Q209.7 191.8 215.4 187.9Q221.0 184.1 227.1 180.7Q233.2 177.3 239.6 174.3Q246.0 171.3 252.7 168.9Q259.4 166.4 266.3 164.4Q273.1 162.4 280.1 161.0Q287.1 159.5 294.1 158.6Q301.1 157.7 308.1 157.3Q315.0 156.9 321.9 157.1Q328.7 157.2 335.3 157.8Q341.9 158.5 348.2 159.6Q354.5 160.7 360.5 162.3Q366.4 163.9 372.0 165.9Q377.5 167.9 382.5 170.2Q387.6 172.6 392.1 175.3Q396.6 178.0 400.5 181.0Q404.4 184.0 407.8 187.2Q411.1 190.4 413.7 193.7Q416.4 197.1 418.4 200.6Q420.4 204.1 421.7 207.6Q423.0 211.1 423.7 214.6Q424.3 218.1 424.3 221.5Q424.3 225.0 423.6 228.2Q423.0 231.5 421.7 234.6Q420.4 237.8 418.5 240.6Q416.7 243.5 414.3 246.0Q411.9 248.6 409.0 250.9Q406.1 253.1 402.7 255.0Q399.4 256.8 395.7 258.3Q391.9 259.7 387.9 260.8Q383.9 261.8 379.6 262.4Q375.3 262.9 370.9 263.0Q366.4 263.1 361.9 262.8Q357.3 262.4 352.7 261.6Q348.1 260.7 343.6 259.4Q339.0 258.1 334.6 256.4Q330.2 254.7 325.9 252.5Q321.6 250.3 317.6 247.7Q313.6 245.2 309.8 242.2Q306.1 239.3 302.7 236.0Q299.3 232.7 296.4 229.2Q293.4 225.6 290.8 221.8Q288.3 218.0 286.2 214.1Q284.1 210.1 282.5 205.9Q280.9 201.8 279.9 197.6Q278.8 193.4 278.2 189.1Q277.7 184.9 277.6 180.7Q277.6 176.5 278.1 172.3Q278.6 168.2 279.6 164.1Q280.6 160.1 282.0 156.3Q283.5 152.5 285.5 148.8Q287.4 145.2 289.7 141.9Q292.1 138.5 294.8 135.5Q297.5 132.5 300.6 129.8Q303.7 127.1 307.0 124.8Q310.4 122.4 314.0 120.5Q317.6 118.6 321.3 117.1Q325.1 115.6 329.0 114.5Q332.9 113.4 336.8 112.7Q340.8 112.1 344.7 111.8Q348.7 111.6 352.6 111.8Q356.5 112.0 360.3 112.6Q364.1 113.2 367.7 114.2Q371.3 115.3 374.7 116.6Q378.2 118.0 381.3 119.8Q384.5 121.5 387.3 123.5Q390.2 125.6 392.8 127.9Q395.3 130.2 397.5 132.8Q399.6 135.4 401.4 138.1Q403.2 140.9 404.6 143.8Q406.0 146.8 407.0 149.8Q408.0 152.9 408.5 156.0Q409.1 159.1 409.2 162.3Q409.4 165.4 409.1 168.5Q408.9 171.7 408.2 174.8Q407.6 177.8 406.6 180.8Q405.6 183.8 404.2 186.7Q402.9 189.5 401.2 192.2Q399.6 194.9 397.6 197.4Q395.7 199.8 393.5 202.1Q391.4 204.4 389.0 206.4Q386.6 208.4 384.1 210.2Q381.6 212.0 379.0 213.4Q376.4 214.9 373.7 216.1Q371.1 217.4 368.4 218.3Q365.7 219.2 363.1 219.8Q360.5 220.5 357.9 220.9Q355.4 221.2 352.9 221.3Q350.5 221.4 348.3 221.3Q346.0 221.1 343.9 220.8Q341.9 220.4 340.0 219.8Q338.2 219.2 336.6 218.4Q335.1 217.6 333.8 216.7Q332.5 215.7 331.5 214.7Q330.5 213.6 329.9 212.4Q329.2 211.3 328.9 210.0Q328.5 208.8 328.5 207.5Q328.5 206.2 328.8 204.9Q329.1 203.5 329.8 202.3Q330.4 201.0 331.3 199.7Q332.3 198.4 333.5 197.3Q334.7 196.1 336.2 195.0Q337.7 193.9 339.4 192.9Q341.2 191.9 343.1 191.0Q345.1 190.1 347.3 189.4Q349.4 188.7 351.7 188.1Q354.1 187.5 356.5 187.1Q359.0 186.6 361.5 186.4Q364.1 186.1 366.7 185.9Q369.3 185.8 371.9 185.8Q374.6 185.9 377.3 186.0Q379.9 186.2 382.6 186.5Q385.2 186.8 387.8 187.2Q390.4 187.6 393.0 188.1Q395.5 188.6 398.0 189.1Q400.4 189.7 402.8 190.3Q405.1 191.0 407.4 191.7Q409.6 192.3 411.8 193.0Q413.9 193.7 416.0 194.4Q418.0 195.0 419.9 195.7Q421.8 196.3 423.6 196.9Q425.4 197.5 427.2 198.0Q428.9 198.5 430.5 198.9Q432.1 199.3 433.7 199.7Q435.3 200.0 436.8 200.2Q438.4 200.3 439.9 200.4Q441.4 200.4 442.9 200.3Q444.4 200.3 445.9 200.1Q447.4 200.0 448.9 200.0L680 200"/></svg>
+    <svg class="smal" viewBox="0 0 390 330"><path d="M246.6 127.4Q247.0 130.4 246.9 131.9Q246.9 133.4 246.6 134.9Q246.3 136.4 245.8 137.9Q245.2 139.5 244.4 141.0Q243.6 142.5 242.5 143.9Q241.4 145.4 240.1 146.8Q238.8 148.2 237.3 149.5Q235.7 150.9 233.9 152.1Q232.2 153.3 230.2 154.4Q228.2 155.6 226.0 156.5Q223.8 157.5 221.5 158.3Q219.2 159.2 216.7 159.9Q214.2 160.5 211.6 161.0Q209.1 161.5 206.4 161.8Q203.8 162.2 201.1 162.3Q198.4 162.4 195.7 162.3Q193.0 162.3 190.3 162.0Q187.6 161.8 185.0 161.3Q182.4 160.9 179.9 160.3Q177.4 159.6 175.1 158.8Q172.7 158.0 170.5 157.0Q168.3 156.1 166.3 154.9Q164.3 153.8 162.6 152.5Q160.8 151.3 159.3 149.9Q157.8 148.5 156.6 147.0Q155.4 145.5 154.4 143.9Q153.5 142.4 152.9 140.7Q152.3 139.1 152.0 137.5Q151.7 135.8 151.7 134.2Q151.8 132.5 152.1 130.9Q152.5 129.3 153.2 127.7Q153.9 126.1 154.9 124.6Q155.9 123.1 157.2 121.7Q158.5 120.3 160.1 119.0Q161.6 117.8 163.5 116.6Q165.3 115.5 167.4 114.6Q169.4 113.6 171.7 112.8Q173.9 112.1 176.3 111.5Q178.7 111.0 181.2 110.6Q183.7 110.3 186.3 110.2Q188.9 110.1 191.5 110.2Q194.1 110.3 196.7 110.7Q199.2 111.0 201.7 111.6Q204.3 112.2 206.7 113.1Q209.0 113.9 211.3 115.0Q213.5 116.0 215.5 117.3Q217.5 118.6 219.3 120.0Q221.1 121.5 222.5 123.2Q224.0 124.8 225.2 126.6Q226.3 128.4 227.1 130.4Q227.8 132.3 228.2 134.4Q228.6 136.4 228.6 138.6Q228.5 140.7 228.1 142.8Q227.6 145.0 226.7 147.2Q225.8 149.4 224.4 151.5Q223.0 153.7 221.2 155.8Q219.4 157.8 217.1 159.8Q214.8 161.8 212.1 163.7Q209.4 165.6 206.3 167.3Q203.2 169.0 199.7 170.5Q196.2 172.0 192.4 173.3Q188.5 174.5 184.4 175.6Q180.2 176.6 175.8 177.3Q171.4 178.1 166.7 178.5Q162.1 178.9 157.3 179.1Q152.5 179.2 147.5 179.0Q142.6 178.8 137.6 178.2Q132.7 177.7 127.7 176.8Q122.7 175.9 117.8 174.7Q112.9 173.4 108.2 171.8Q103.4 170.3 98.9 168.3Q94.3 166.4 90.0 164.2Q85.7 162.0 81.7 159.4Q77.7 156.9 74.0 154.1Q70.4 151.3 67.2 148.2Q64.0 145.2 61.2 141.9Q58.5 138.7 56.2 135.2Q54.0 131.7 52.3 128.1Q50.6 124.6 49.4 120.9Q48.3 117.2 47.7 113.4Q47.2 109.6 47.2 105.9Q47.2 102.1 47.9 98.3Q48.5 94.6 49.7 90.9Q50.9 87.2 52.8 83.7Q54.6 80.1 56.9 76.7Q59.3 73.3 62.2 70.1Q65.1 66.9 68.5 64.0Q71.9 61.0 75.8 58.4Q79.6 55.7 83.9 53.4Q88.2 51.0 92.8 49.0Q97.4 47.0 102.6 45.7Q107.9 44.3 113.2 43.4Q118.6 42.4 124.0 41.9Q129.5 41.4 134.9 41.3Q140.4 41.2 145.8 41.5Q151.1 41.8 156.4 42.5Q161.6 43.2 166.7 44.3Q171.7 45.3 176.5 46.8Q181.3 48.3 185.7 50.0Q190.2 51.8 194.3 54.0Q198.3 56.1 202.0 58.5Q205.6 60.8 208.8 63.5Q211.9 66.1 214.6 69.0Q217.2 71.8 219.4 74.8Q221.5 77.8 223.0 80.9Q224.6 84.1 225.5 87.3Q226.5 90.5 226.9 93.7Q227.3 96.9 227.1 100.1Q226.9 103.3 226.2 106.5Q225.4 109.6 224.1 112.7Q222.8 115.7 221.0 118.6Q219.2 121.5 216.9 124.2Q214.6 126.9 211.9 129.4Q209.1 131.9 206.0 134.1Q202.9 136.4 199.4 138.3Q196.0 140.2 192.2 141.9Q188.5 143.5 184.5 144.8Q180.5 146.1 176.4 147.0Q172.3 147.9 168.1 148.5Q163.9 149.1 159.7 149.3Q155.5 149.5 151.3 149.4Q147.2 149.2 143.2 148.7Q139.2 148.2 135.3 147.4Q131.5 146.5 127.9 145.3Q124.4 144.1 121.1 142.6Q117.9 141.1 115.0 139.3Q112.2 137.5 109.7 135.5Q107.3 133.4 105.3 131.2Q103.4 128.9 102.0 126.4Q100.5 124.0 99.7 121.4Q98.8 118.8 98.5 116.1Q98.2 113.4 98.5 110.6Q98.8 107.8 99.7 105.0Q100.6 102.3 102.1 99.5Q103.6 96.7 105.8 94.1Q107.9 91.4 110.6 88.8Q113.3 86.2 116.5 83.8Q119.8 81.4 123.6 79.2Q127.4 77.0 131.7 75.0Q136.0 73.0 140.7 71.4Q145.4 69.7 150.5 68.3Q155.7 66.9 161.1 65.8Q166.6 64.7 172.3 64.0Q178.1 63.3 184.0 63.0Q190.0 62.7 196.1 62.7Q202.2 62.8 208.4 63.2Q214.5 63.7 220.7 64.5Q226.9 65.3 233.0 66.6Q239.1 67.8 245.0 69.4Q251.0 71.0 256.7 73.0Q262.5 75.0 267.9 77.3Q273.4 79.7 278.5 82.3Q283.6 85.0 288.4 88.0Q293.1 90.9 297.4 94.2Q301.6 97.4 305.4 100.9Q309.2 104.3 312.4 108.0Q315.7 111.6 318.3 115.4Q321.0 119.2 323.1 123.1Q325.1 127.0 326.6 131.0Q328.0 135.0 328.9 138.9Q329.7 142.9 329.9 146.8Q330.1 150.8 329.7 154.7Q329.3 158.5 328.3 162.2Q327.3 166.0 325.7 169.5Q324.1 173.1 322.0 176.5Q319.8 179.8 317.2 182.9Q314.6 186.0 311.5 188.8Q308.4 191.6 304.9 194.1Q301.3 196.6 297.5 198.7Q293.6 200.9 289.5 202.7Q285.3 204.4 280.9 205.8Q276.5 207.2 272.0 208.2Q267.4 209.1 262.8 209.7Q258.1 210.3 253.5 210.4Q248.8 210.6 244.2 210.3Q239.6 210.0 235.1 209.4Q230.6 208.7 226.3 207.7Q222.0 206.6 217.9 205.2Q213.9 203.8 210.1 202.0Q206.4 200.2 203.0 198.1Q199.6 196.0 196.6 193.7Q193.7 191.3 191.2 188.6Q188.7 186.0 186.6 183.2Q184.6 180.3 183.1 177.3Q181.6 174.3 180.7 171.1Q179.8 168.0 179.4 164.7Q179.0 161.5 179.2 158.2Q179.4 154.9 180.1 151.7Q180.9 148.4 182.2 145.2Q183.5 141.9 185.4 138.8Q187.2 135.7 189.6 132.7Q191.9 129.7 194.8 126.9Q197.6 124.1 200.9 121.5Q204.2 118.9 207.8 116.5Q211.5 114.2 215.5 112.1Q219.5 110.0 223.7 108.3Q228.0 106.5 232.5 105.1Q237.0 103.7 241.7 102.6Q246.3 101.5 251.0 100.7Q255.7 100.0 260.5 99.6Q265.2 99.2 269.9 99.2Q274.6 99.2 279.1 99.6Q283.7 99.9 288.1 100.6Q292.4 101.3 296.5 102.3Q300.6 103.4 304.4 104.7Q308.2 106.0 311.6 107.7Q315.0 109.3 317.9 111.2Q320.9 113.1 323.4 115.2Q325.9 117.4 327.8 119.7Q329.8 122.0 331.2 124.5Q332.6 127.0 333.4 129.6Q334.2 132.2 334.4 134.8Q334.6 137.5 334.2 140.2Q333.8 142.9 332.8 145.6Q331.8 148.3 330.1 150.9Q328.5 153.5 326.2 156.0Q324.0 158.5 321.2 160.9Q318.4 163.3 315.0 165.5Q311.6 167.7 307.7 169.6Q303.9 171.6 299.5 173.3Q295.1 175.0 290.4 176.4Q285.6 177.9 280.5 179.0Q275.3 180.1 269.9 180.8Q264.4 181.6 258.7 182.0Q253.0 182.4 247.2 182.4Q241.3 182.4 235.3 182.1Q229.4 181.7 223.4 181.0Q217.3 180.3 211.4 179.2Q205.4 178.0 199.5 176.6Q193.7 175.1 188.0 173.2Q182.3 171.4 176.8 169.2Q171.3 167.0 166.2 164.5Q161.0 161.9 156.2 159.1Q151.4 156.3 147.0 153.3Q142.6 150.2 138.7 146.9Q134.7 143.6 131.3 140.1Q127.8 136.6 124.9 133.0Q122.0 129.3 119.6 125.6Q117.3 121.8 115.5 118.0Q113.7 114.2 112.5 110.4Q111.3 106.5 110.7 102.7Q110.1 98.9 110.1 95.2Q110.1 91.5 110.6 87.9Q111.2 84.3 112.3 80.8Q113.3 77.4 114.9 74.1Q116.6 70.9 118.6 67.9Q120.7 64.9 123.3 62.2Q125.8 59.4 128.7 57.0Q131.6 54.6 134.9 52.5Q138.1 50.4 141.6 48.7Q145.2 47.0 148.9 45.6Q152.7 44.3 156.6 43.3Q160.4 42.4 164.4 41.8Q168.4 41.3 172.4 41.1Q176.4 41.0 180.3 41.2Q184.3 41.4 188.1 42.1Q191.9 42.7 195.6 43.7Q199.2 44.8 202.6 46.1Q206.0 47.5 209.2 49.2Q212.3 51.0 215.0 53.0Q217.7 55.0 220.1 57.3Q222.4 59.7 224.3 62.2Q226.2 64.8 227.7 67.6Q229.1 70.4 230.0 73.3Q230.9 76.3 231.3 79.4Q231.7 82.5 231.5 85.6Q231.3 88.8 230.6 92.0Q229.9 95.3 228.6 98.5Q227.3 101.7 225.5 104.9Q223.7 108.1 221.4 111.2Q219.1 114.3 216.2 117.2Q213.4 120.2 210.1 123.0Q206.8 125.8 203.1 128.4Q199.4 131.0 195.3 133.4Q191.2 135.8 186.8 137.9Q182.4 140.0 177.7 141.8Q173.0 143.6 168.0 145.2Q163.1 146.7 158.1 147.9Q153.0 149.1 147.8 149.9Q142.7 150.8 137.5 151.3Q132.3 151.8 127.2 151.9Q122.1 152.1 117.1 151.9Q112.1 151.7 107.2 151.2Q102.4 150.7 97.8 149.9Q93.2 149.1 88.9 147.9Q84.6 146.8 80.7 145.4Q76.7 144.0 73.2 142.3Q69.7 140.7 66.6 138.8Q63.5 136.9 60.9 134.8Q58.3 132.8 56.3 130.5Q54.2 128.3 52.7 126.0Q51.2 123.6 50.3 121.2Q49.3 118.8 49.0 116.3Q48.6 113.9 48.9 111.4Q49.1 109.0 49.9 106.6Q50.7 104.2 52.1 101.9Q53.5 99.6 55.4 97.4Q57.4 95.2 59.8 93.2Q62.3 91.2 65.2 89.4Q68.2 87.6 71.6 86.0Q75.0 84.4 78.8 83.1Q82.6 81.8 86.7 80.7Q90.9 79.7 95.4 79.0Q99.8 78.3 104.5 77.9Q109.2 77.5 114.1 77.4Q119.0 77.3 124.0 77.6Q129.0 77.9 134.0 78.6Q139.1 79.2 144.1 80.2Q149.2 81.2 154.1 82.5Q159.1 83.8 163.9 85.4Q168.7 87.1 173.4 89.0Q178.0 91.0 182.4 93.2Q186.8 95.5 190.8 98.0Q194.9 100.5 198.6 103.3Q202.3 106.0 205.6 109.0Q209.0 111.9 211.8 115.1Q214.7 118.2 217.2 121.4Q219.6 124.7 221.5 128.1Q223.5 131.4 224.9 134.8Q226.3 138.2 227.3 141.6Q228.2 145.1 228.6 148.5Q229.0 151.9 228.9 155.2Q228.9 158.5 228.3 161.7Q227.7 164.9 226.7 168.0Q225.6 171.1 224.1 174.0Q222.6 176.9 220.7 179.5Q218.8 182.2 216.5 184.6Q214.3 187.1 211.7 189.2Q209.1 191.4 206.2 193.2Q203.3 195.1 200.2 196.6Q197.1 198.1 193.8 199.3Q190.5 200.5 187.1 201.4Q183.7 202.2 180.3 202.7Q176.8 203.2 173.4 203.3Q169.9 203.5 166.5 203.3Q163.1 203.1 159.9 202.5Q156.6 202.0 153.5 201.1Q150.4 200.2 147.6 199.0Q144.7 197.8 142.1 196.3Q139.5 194.8 137.3 193.1Q135.0 191.3 133.1 189.3Q131.3 187.3 129.8 185.1Q128.3 182.9 127.2 180.5Q126.2 178.1 125.6 175.5Q125.0 173.0 124.8 170.3Q124.7 167.7 125.0 165.0Q125.4 162.2 126.2 159.5Q127.1 156.7 128.4 154.0Q129.7 151.2 131.5 148.5Q133.2 145.8 135.5 143.1Q137.7 140.5 140.4 138.0Q143.0 135.5 146.1 133.1Q149.2 130.7 152.6 128.5Q156.0 126.3 159.8 124.3Q163.5 122.3 167.5 120.5Q171.6 118.8 175.8 117.2Q180.1 115.7 184.5 114.5Q189.0 113.2 193.5 112.2Q198.1 111.2 202.7 110.5Q207.4 109.8 212.0 109.4Q216.7 109.0 221.3 108.9Q225.9 108.8 230.4 108.9Q234.9 109.1 239.3 109.5Q243.7 109.9 247.9 110.6Q252.0 111.4 255.9 112.3Q259.9 113.2 263.5 114.4Q267.1 115.6 270.4 117.0Q273.7 118.4 276.6 119.9Q279.6 121.5 282.1 123.2Q284.6 124.9 286.7 126.8Q288.8 128.6 290.5 130.5Q292.1 132.5 293.3 134.5Q294.5 136.4 295.3 138.5Q296.0 140.5 296.3 142.5Q296.6 144.5 296.4 146.5Q296.2 148.4 295.6 150.4Q295.0 152.3 293.9 154.1Q292.9 155.9 291.5 157.5Q290.0 159.2 288.2 160.7Q286.4 162.2 284.2 163.6Q282.0 164.9 279.6 166.1Q277.1 167.2 274.4 168.1Q271.7 169.1 268.7 169.8Q265.8 170.5 262.7 170.9Q259.6 171.4 256.3 171.6Q253.1 171.8 249.8 171.7Q246.5 171.7 243.1 171.4Q239.8 171.1 236.5 170.5Q233.2 170.0 229.9 169.2Q226.7 168.4 223.5 167.4Q220.4 166.4 217.4 165.1Q214.5 163.9 211.7 162.5Q208.9 161.1 206.4 159.5Q203.8 157.9 201.5 156.1Q199.3 154.4 197.3 152.5Q195.3 150.6 193.6 148.6Q191.9 146.7 190.6 144.6Q189.2 142.6 188.2 140.5Q187.2 138.4 186.6 136.3Q185.9 134.2 185.6 132.1Q185.3 130.0 185.4 128.0Q185.4 125.9 185.8 124.0Q186.2 122.0 186.9 120.1Q187.6 118.2 188.6 116.5Q189.7 114.8 191.0 113.2Q192.2 111.6 193.8 110.2Q195.3 108.7 197.1 107.5Q198.9 106.3 200.8 105.2Q202.8 104.2 204.9 103.4Q207.0 102.6 209.2 102.0Q211.5 101.4 213.8 101.1Q216.1 100.8 218.4 100.7Q220.7 100.5 223.1 100.7Q225.4 100.8 227.7 101.2Q230.0 101.5 232.2 102.1Q234.4 102.7 236.5 103.6Q238.6 104.4 240.5 105.4Q242.5 106.4 244.2 107.6Q246.0 108.9 247.5 110.2Q249.1 111.6 250.4 113.2Q251.7 114.7 252.8 116.4Q253.8 118.1 254.6 119.9Q255.4 121.7 255.9 123.6Q256.4 125.5 256.7 127.5Q256.9 129.4 256.8 131.4Q256.7 133.5 256.4 135.5Q256.0 137.5 255.4 139.5Q254.7 141.6 253.8 143.6Q252.9 145.6 251.7 147.5Q250.6 149.5 249.2 151.4Q247.7 153.3 246.1 155.1Q244.5 156.9 242.6 158.6Q240.8 160.3 238.8 161.9Q236.8 163.5 234.7 165.0Q232.5 166.5 230.3 167.8Q228.0 169.2 225.7 170.4Q223.4 171.6 221.0 172.6Q218.6 173.7 216.2 174.6Q213.8 175.5 211.4 176.2Q209.1 177.0 206.7 177.6Q204.4 178.2 202.1 178.7Q199.9 179.2 197.7 179.6Q195.6 179.9 193.5 180.2Q191.5 180.4 189.6 180.5Q187.7 180.7 186.0 180.7Q184.3 180.8 182.7 180.7Q181.2 180.7 179.9 180.6Q178.5 180.5 177.4 180.3Q176.2 180.2 175.3 180.0Q174.4 179.8 173.6 179.6Q172.9 179.4 172.4 179.2Q171.9 179.0 171.6 178.9Q171.3 178.7 171.2 178.5Q171.0 178.4 171.1 178.3Q171.2 178.2 171.4 178.2Q171.7 178.1 172.1 178.1Q172.4 178.2 173.0 178.3Q173.5 178.4 174.2 178.5Q174.8 178.7 175.5 179.0Q176.3 179.3 177.1 179.6Q177.9 180.0 178.8 180.5Q179.7 180.9 180.6 181.5Q181.5 182.0 182.4 182.7Q183.3 183.3 184.2 184.1Q185.1 184.8 186.0 185.6Q186.8 186.4 187.7 187.3Q188.5 188.2 189.3 189.1Q190.0 190.1 190.7 191.1Q191.4 192.1 192.0 193.1Q192.7 194.2 193.2 195.3Q193.7 196.4 194.1 197.4Q194.6 198.5 194.9 199.6Q195.2 200.8 195.5 201.9Q195.7 203.0 195.9 204.0Q196.0 205.1 196.1 206.2Q196.2 207.2 196.2 208.2Q196.2 209.3 196.1 210.2Q196.0 211.2 195.9 212.1Q195.8 213.0 195.7 213.9Q195.5 214.8 195.4 215.6Q195.2 216.4 195.1 217.1Q195.0 217.8 195.0 218.5L195 330"/></svg>
+    <span>120 inschrijvingen</span><span>een campagne leren opzetten</span><span>8.000 luisterbeurten</span>
+   </div>
+   <div class="vbMail" id="vbMail" role="group" aria-label="Voorbeeld van een mail, met verzonnen namen">
+    <p>Dag Noor</p>
+    <p>Jullie <span class="rd">podcast voor een bakkerij haalde 8.000 luisterbeurten</span>. Ik ben Lotte, tweedejaars marketing, en ik zoek een stage.</p>
+    <p>Op school haalden wij <span class="rd">120 inschrijvingen voor een stadswandeling</span>. Bij jullie wil ik <span class="rd">een campagne leren opzetten</span>.</p>
+    <p>Mag ik eens langskomen?</p>
+   </div>
+  </div>
+ </div>
+ <div class="uitleg wrap" id="uitleg">
+ <h2>Zo werkt het</h2>
+ <ol class="how">
+  <li><div class="pic"><svg viewBox="0 0 200 140" aria-hidden="true"><use href="#t-vul"/></svg></div><div><h3>Vul in</h3><p>Je profiel, één keer.</p></div></li>
+  <li><div class="pic"><svg viewBox="0 0 200 140" aria-hidden="true"><use href="#t-bedrijf"/></svg></div><div><h3>Voeg een bedrijf toe</h3><p>Plak wat je op hun site leest.</p></div></li>
+  <li><div class="pic"><svg viewBox="0 0 200 140" aria-hidden="true"><use href="#t-ai"/></svg></div><div><h3>Vraag het een AI</h3><p>Kopieer en plak in ChatGPT of Gemini.</p></div></li>
+  <li><div class="pic"><svg viewBox="0 0 200 140" aria-hidden="true"><use href="#t-terug"/></svg></div><div><h3>Plak terug</h3><p>De tool maakt er een nette mail van.</p></div></li>
+  <li><div class="pic"><svg viewBox="0 0 200 140" aria-hidden="true"><use href="#t-verstuur"/></svg></div><div><h3>Verstuur</h3><p>Lees na en doe het zelf.</p></div></li>
+ </ol>
+ <div class="faq">
+  <details><summary>Gratis, voor iedereen</summary><ul><li>Werkt met de gratis versie van ChatGPT, Gemini, Claude of Copilot</li><li>Voor de tool zelf: geen account en geen kosten. Sommige AI's vragen wel dat je je aanmeldt.</li><li>Nog geen bedrijf? Bij "Bedrijven zoeken" laat je een AI er zoeken.</li><li>Open je de tool in Claude, dan kan het ook in één klik</li></ul></details>
+  <details><summary>Regels voor een goede mail</summary><ul><li>Onderwerp van max. 50 tekens, de eerste zin zegt wie je bent en wat je zoekt</li><li>Eén concreet feit over het bedrijf, geen algemene zinnen</li><li>Past op één scherm, actief geschreven</li><li>Nooit iets verzinnen, en jij leest altijd na</li></ul><p>Wil je dat de mail nog meer op jou lijkt? Kijk dan in je profiel bij "Aanhef, groet, lengte en handtekening".</p></details>
+  <details><summary>Over deze tool</summary><p>Een gratis tool die ik bouwde voor mijn eigen stagezoektocht: elke sollicitatie persoonlijk, zonder telkens van nul te beginnen.</p><ul><li>HTML, CSS en JavaScript in één bestand, zonder server</li><li>Opdrachten die jouw keuzes en vaste regels volgen</li><li>Je profiel en overzicht blijven in je eigen browser</li></ul></details>
+ </div>
+ </div>
+</section>
+
+<section class="view" id="v-nieuw" aria-labelledby="h-nieuw">
+ <ol class="stappen wrap" id="stappen" aria-label="Stappen"><li>Jij</li><li>Stage</li><li>Toon</li><li>Bedrijf</li><li>AI</li><li>Mail</li></ol>
+ <div class="wrap" id="nieuwKop"><div class="head"><div><h1 id="h-nieuw">Eén bedrijf</h1><p>Je profiel, het bedrijf, de AI en je mail op één pagina.</p></div></div></div>
+ <div id="profCard">
+    <div class="wrap" id="profView"><div class="prof"><p><b id="pvNaam"></b><span id="pvTxt"></span></p><button class="btn" type="button" id="profEdit">Profiel aanpassen</button></div></div>
+    <form id="profForm" class="vlak" hidden>
+     <p class="sr" id="wizNr" role="status" hidden></p>
+     <div class="pstep" data-s="1" role="group" aria-labelledby="h-jij">
+      <div class="rij kop"><div class="veld"><h2 id="h-jij">Wie ben jij?</h2><p>Eén keer invullen. Je browser onthoudt het.</p><p class="tip">Naast de rode draad zie je wat er meegaat naar je mail.</p></div><div class="zin"><p>Dit gaat mee naar je mail</p></div></div>
+      <div class="rij" data-zin="naam"><div class="veld"><div class="in"><label for="naam">Naam</label><input id="naam" autocomplete="name" placeholder="bv. Lotte Peeters"></div></div><div class="zin"><div><p></p><p class="mini"></p></div></div></div>
+      <div class="rij" data-zin="opl"><div class="veld"><div class="in"><label for="opl">Opleiding</label><input id="opl" placeholder="bv. Tweede jaar marketing"></div></div><div class="zin"><div><p></p><p class="mini"></p></div></div></div>
+      <div class="rij" data-zin="proj"><div class="veld"><div class="in"><label for="proj">Wat deed je al?</label><p class="hint" id="projH">Eén ding per regel: schoolprojecten, jobs, stages. Een resultaat erbij valt op.</p><textarea id="proj" rows="3" aria-describedby="projH" placeholder="bv. Mailing voor een stadswandeling, 120 inschrijvingen"></textarea></div></div><div class="zin"><div><p></p><p class="mini"></p></div></div></div>
+      <div class="rij" data-zin="leer"><div class="veld"><div class="in"><label for="leer">Wat wil je leren?</label><p class="hint" id="leerH">Niet "marketing", wel wat je precies wil kunnen.</p><textarea id="leer" rows="2" aria-describedby="leerH" placeholder="bv. een campagne opzetten en de cijfers lezen"></textarea></div></div><div class="zin"><div><p></p><p class="mini"></p></div></div></div>
+      <div class="rij" data-zin="reis"><div class="veld"><div class="in"><div class="two"><div><label for="woon">Woonplaats</label><input id="woon" placeholder="bv. Mechelen"></div><div><label for="reis">Hoe ver wil je reizen?</label><input id="reis" placeholder="bv. 45 min."></div></div></div></div><div class="zin"><div><p></p><p class="mini"></p></div></div></div>
+      <div class="rij" data-zin="niet"><div class="veld"><div class="in"><label for="niet">Waar wil je liever geen stage doen?</label><input id="niet" placeholder="bv. callcenters"></div></div><div class="zin"><div><p></p><p class="mini"></p></div></div></div>
+     </div>
+     <div class="pstep" data-s="2" id="stageBox" role="group" aria-labelledby="h-stage">
+      <div class="rij kop"><div class="veld"><h2 id="h-stage">Je stage</h2><p>Vul in wat je weet. De rest kan je later nog zeggen.</p><p class="tip">Naast de rode draad zie je wat er meegaat naar je mail.</p></div><div class="zin"><p>Dit gaat mee naar je mail</p></div></div>
+      <div class="rij" data-zin="stNaam"><div class="veld"><div class="in"><label for="stNaam">Hoe heet de stage bij jouw school?</label><input id="stNaam" placeholder="bv. werkplekleren"></div></div><div class="zin"><div><p></p><p class="mini"></p></div></div></div>
+      <div class="rij" data-zin="stWanneer"><div class="veld"><div class="in"><div data-choice="stWanneer"></div><div class="three" data-show="stWanneer:vast,binnen"><div data-show="stWanneer:binnen"><label for="stWeken">Weken</label><input id="stWeken" type="number" min="1" max="52" inputmode="numeric" placeholder="bv. 7"></div><div><label for="stVan">Van</label><input id="stVan" type="date"></div><div><label for="stTot">Tot</label><input id="stTot" type="date"></div></div></div></div><div class="zin"><div><p></p><p class="mini"></p></div></div></div>
+      <div class="rij" data-zin="stDagen"><div class="veld"><div class="in"><div data-choice="stDagen"></div><div data-show="stDagen:paar"><fieldset class="days"><legend>Kies de dagen</legend><label><input type="checkbox" data-day="ma">ma</label><label><input type="checkbox" data-day="di">di</label><label><input type="checkbox" data-day="wo">wo</label><label><input type="checkbox" data-day="do">do</label><label><input type="checkbox" data-day="vr">vr</label><label><input type="checkbox" data-day="za">za</label></fieldset><input type="hidden" id="stDag"></div><div class="two"><div><label for="stUren">Uren</label><input id="stUren" type="number" min="1" max="3000" inputmode="numeric" placeholder="bv. 168"></div><div><label for="stUrenPer">Per</label><select id="stUrenPer"><option value="totaal">In totaal</option><option value="dag">Per dag</option><option value="week">Per week</option></select></div></div></div></div><div class="zin"><div><p></p><p class="mini"></p></div></div></div>
+      <div class="rij" data-zin="stOvk"><div class="veld"><div class="in"><div data-choice="stOvk"></div></div></div><div class="zin"><div><p></p><p class="mini"></p></div></div></div>
+      <div class="rij" data-zin="stDoc"><div class="veld"><div class="in"><div data-choice="stDoc"></div><div data-show="stDoc:ja"><label for="stDocNaam">Hoe heet dat document?</label><input id="stDocNaam" placeholder="bv. stagefiche"></div></div></div><div class="zin"><div><p></p><p class="mini"></p></div></div></div>
+      <div class="rij" data-zin="prak"><div class="veld"><div class="in"><label for="prak">Nog iets praktisch?</label><p class="hint" id="prakH">Hoeft niet. Schrijf het in de taal van je mail.</p><textarea id="prak" rows="2" aria-describedby="prakH" placeholder="bv. Mijn begeleider van school komt één keer langs."></textarea></div></div><div class="zin"><div><p></p><p class="mini"></p></div></div></div>
+     </div>
+     <div class="pstep feel" data-s="3" role="group" aria-labelledby="h-toon">
+      <div class="rij kop"><div class="veld"><h2 id="h-toon">Hoe klinkt je mail?</h2><p>Alles staat al goed. Pas aan wat beter bij jou past.</p><p class="tip">Naast de rode draad zie je hoe dat klinkt.</p></div><div class="zin"><p>Zo klinkt dat, met een voorbeeld</p></div></div>
+      <div class="rij" data-zin="toon"><div class="veld"><div class="in"><div data-choice="toon"></div></div></div><div class="zin"><div><p></p><p class="mini"></p></div></div></div>
+      <div class="rij" data-zin="begin"><div class="veld"><div class="in"><div data-choice="begin"></div></div></div><div class="zin"><div><p></p><p class="mini"></p></div></div></div>
+      <div class="rij" data-zin="nadruk"><div class="veld"><div class="in"><div data-choice="nadruk"></div></div></div><div class="zin"><div><p></p><p class="mini"></p></div></div></div>
+      <div class="rij" data-zin="gesprek"><div class="veld"><div class="in"><div data-choice="gesprek"></div></div></div><div class="zin"><div><p></p><p class="mini"></p></div></div></div>
+      <details class="meer" id="more"><summary><span id="moreT">Aanhef, groet, lengte en handtekening</span></summary><div>
+      <div class="rij" data-zin="aanhef"><div class="veld"><div class="in"><div data-choice="aanhef"></div></div></div><div class="zin"><div><p></p><p class="mini"></p></div></div></div>
+      <div class="rij" data-zin="groet"><div class="veld"><div class="in"><div data-choice="groet"></div></div></div><div class="zin"><div><p></p><p class="mini"></p></div></div></div>
+      <div class="rij" data-zin="lengte"><div class="veld"><div class="in"><div data-choice="lengte"></div></div></div><div class="zin"><div><p></p><p class="mini"></p></div></div></div>
+      <div class="rij" data-zin="stijl"><div class="veld"><div class="in"><label for="stijl">Jouw schrijfstijl</label><p class="hint" id="stijlH">Hoeft niet. Plak een berichtje of mail die je zelf schreef.</p><textarea id="stijl" rows="3" aria-describedby="stijlH" placeholder="bv. een mail aan een leerkracht"></textarea></div></div><div class="zin"><div><p></p><p class="mini"></p></div></div></div>
+      </div></details>
+      <div class="sig" role="group" aria-labelledby="h-sig">
+      <div class="rij stil"><div class="veld"><div class="in"><h3 id="h-sig">Handtekening onder je mail</h3><p class="small">Je e-mail en gsm gaan nooit naar de AI: de tool zet ze er zelf onder.</p></div></div></div>
+      <div class="rij" data-zin="rol"><div class="veld"><div class="in"><label for="rol">Onder je naam</label><input id="rol" placeholder="bv. Student marketing"></div></div><div class="zin"><div><p></p><p class="mini"></p></div></div></div>
+      <div class="rij" data-zin="contact"><div class="veld"><div class="in"><label for="email">Jouw e-mail</label><input id="email" type="email" inputmode="email" autocomplete="email"><label for="tel">Gsm</label><input id="tel" type="tel" inputmode="tel" autocomplete="tel"></div></div><div class="zin"><div><p></p><p class="mini"></p></div></div></div>
+      <div class="rij" data-zin="li"><div class="veld"><div class="in"><label for="li">LinkedIn of website</label><input id="li" inputmode="url"></div></div><div class="zin"><div><p></p><p class="mini"></p></div></div></div>
+      </div>
+     </div>
+     <div class="rij stil knoppen"><div class="veld"><div class="in"><p class="msg" id="wizMsg" role="status"></p><div class="row"><button class="btn main" type="button" id="wizNext" hidden>Verder</button><button class="btn main" type="submit">Klaar</button><button class="linkbtn" type="button" id="wizBack" hidden>Terug</button><button class="linkbtn" type="button" id="profDemo">Vul een voorbeeld in</button><button class="linkbtn" type="button" id="profReset">Leeg profiel</button><button type="button" class="linkbtn" id="wizAll">Toon alles op één pagina</button></div></div></div></div>
+    </form>
+ </div>
+ <div id="werk">
+  <form class="vlak bs" id="bForm" data-s="4" novalidate aria-labelledby="h-bedr">
+   <div class="rij kop"><div class="veld"><h2 id="h-bedr" tabindex="-1">Wie zijn zij?</h2><p>Plak wat je vindt. Hoe concreter, hoe beter.</p><p class="tip">Naast de rode draad zie je wat er meegaat naar je mail.</p></div><div class="zin"><p>Dit gaat mee naar je mail</p></div></div>
+   <div class="rij" data-zin="bnaam"><div class="veld"><div class="in"><label for="bnaam">Bedrijf</label><input id="bnaam" required placeholder="bv. Contentbureau Voorbeeld"></div></div><div class="zin"><div><p></p><p class="mini"></p></div></div></div>
+   <div class="rij" data-zin="pnaam"><div class="veld"><div class="in"><label for="aan">Naar wie gaat je mail?</label><select id="aan"><option value="algemeen">Algemeen adres</option><option value="persoon">Een persoon</option></select><div id="pWrap" hidden><label for="pnaam">Naam van de contactpersoon</label><input id="pnaam" placeholder="bv. Noor Claes"></div></div></div><div class="zin"><div><p></p><p class="mini"></p></div></div></div>
+   <div class="rij" data-zin="btxt"><div class="veld"><div class="in"><label for="btxt">Wat lees je op hun site?</label><p class="hint" id="btxtH">Zoek een project, een klant of een cijfer. Daar reageren bedrijven op. Een vacature of nieuws mag ook.</p><textarea id="btxt" rows="6" required aria-describedby="btxtH" placeholder="bv. Ze maakten een campagne voor de bakkerij in Lier die 8.000 keer bekeken werd."></textarea></div></div><div class="zin"><div><p></p><p class="mini"></p></div></div></div>
+   <div class="rij" data-zin="bron"><div class="veld"><div class="in"><div data-choice="bron"></div></div></div><div class="zin"><div><p></p><p class="mini"></p></div></div></div>
+   <div class="rij" data-zin="soort"><div class="veld"><div class="in"><label for="soort">Is er een vacature?</label><select id="soort"><option value="spontaan">Nee, ik mail spontaan</option><option value="vacature">Ja, ik reageer op een vacature</option></select></div></div><div class="zin"><div><p></p><p class="mini"></p></div></div></div>
+   <div class="rij" data-zin="mail"><div class="veld"><div class="in"><label for="mail">Hun e-mailadres</label><input id="mail" type="email" inputmode="email" placeholder="bv. jobs@voorbeeld.be"></div></div><div class="zin"><div><p></p><p class="mini"></p></div></div></div>
+   <div class="rij" data-zin="bplaats"><div class="veld"><div class="in"><label for="bplaats">Plaats</label><input id="bplaats" placeholder="bv. Lier"></div></div><div class="zin"><div><p></p><p class="mini"></p></div></div></div>
+   <div class="rij" data-zin="taal"><div class="veld"><div class="in"><span class="lab">Taal van de mail</span><div class="seg" role="group" aria-label="Taal" data-lang="nl"><button type="button" data-v="nl" aria-pressed="true">NL</button><button type="button" data-v="en" aria-pressed="false">EN</button></div></div></div><div class="zin"><div><p></p><p class="mini"></p></div></div></div>
+   <div class="rij stil knoppen"><div class="veld"><div class="in"><div id="vorige" role="status" hidden></div><div class="plek" data-plek="4"></div><div class="row stapsgewijs"><button class="btn main" type="submit" id="bNext">Verder</button><button class="linkbtn" type="button" id="bBack">Terug</button></div><div id="profPlek"></div></div></div></div>
+  </form>
+  <div class="vlak bs" id="aiDeel" data-s="5" role="group" aria-labelledby="h-ai">
+   <div class="rij kop"><div class="veld"><h2 id="h-ai" tabindex="-1">Laat een AI schrijven</h2><p>Twee keer kopiëren en plakken.</p><p class="tip">Wat er gebeurt, zie je naast de rode draad.</p></div><div class="zin"><p>Wat er gebeurt</p></div></div>
+   <div class="rij" data-zin="vraag"><div class="veld"><div class="in"><h3>Kopieer de vraag</h3><button class="btn main vol" type="button" id="cpGo">Kopieer en open ChatGPT</button><div class="ais"><span>Of met</span><a href="https://gemini.google.com/" target="_blank" rel="noopener">Gemini</a><a href="https://claude.ai/new" target="_blank" rel="noopener">Claude</a><a href="https://copilot.microsoft.com/" target="_blank" rel="noopener">Copilot</a></div><button class="linkbtn" type="button" id="cp1">Kopieer enkel de vraag</button><div class="claudeOnly" hidden><button class="btn vol" type="button" id="run">Laat Claude het meteen schrijven</button></div><textarea id="cpFall1" rows="3" hidden aria-label="Vraag om zelf te kopiëren"></textarea><div class="plek" data-plek="5"></div></div></div><div class="zin"><div><p></p><p class="mini"></p></div></div></div>
+   <div class="rij" data-zin="antw"><div class="veld"><div class="in"><h3>Plak het antwoord</h3><label for="in1">Het hele antwoord van de AI</label><textarea id="in1" rows="6" placeholder="Klik hier en plak"></textarea><button class="btn vol" type="button" id="go1">Toon mijn mail</button><div class="plek" data-plek="5b"></div></div></div><div class="zin"><div><p></p><p class="mini"></p></div></div></div>
+   <div class="rij stil knoppen stapsgewijs"><div class="veld"><div class="in"><div class="row"><button class="linkbtn" type="button" id="aiBack">Terug</button><button class="linkbtn" type="button" id="aiMail" hidden>Naar je mail</button><button class="linkbtn" type="button" id="aiOud" hidden></button></div></div></div></div>
+  </div>
+  <div class="bs" id="uit" data-s="6" role="group" aria-labelledby="h-mail">
+   <div class="wrap vbKnop"><button class="btn vbToon" type="button" id="vbToon" aria-expanded="false">Toon een voorbeeld van een mail</button></div>
+   <div class="wrap kop" id="ana">
+    <h2 id="h-mail" tabindex="-1">Je mail is klaar</h2>
+    <p class="exTag" id="exNote">Voorbeeld: een verzonnen student en bedrijf. Je eigen mail komt hier.</p>
+    <p class="oordeel"><span id="badge">Past goed</span><span id="haakW">: <span id="haak"></span></span>. <span id="kijk"></span></p>
+    <div class="plek" data-plek="6"></div>
+    <details class="waarom"><summary>Waarom?</summary><div>
+     <div class="fact" id="watBox"><b>Wat doet dit bedrijf?</b><span id="wat"></span></div>
+     <ul id="redenen"></ul>
+     <div class="fact"><b>Reistijd, geschat door de AI</b><span id="reisTxt"></span></div>
+    </div></details>
+   </div>
+   <article class="sheet" aria-label="Mail">
+    <div id="naamLet" role="status" hidden><p class="msg warn"></p><button class="linkbtn" type="button" id="naamOk">Het klopt zo</button></div>
+    <div class="post" id="post">
+     <div class="blad">
+      <div class="meta"><label for="to">Aan</label><input id="to" type="email" inputmode="email" placeholder="hun mailadres"><label class="sr" for="subj">Onderwerp</label><textarea id="subj" rows="1" placeholder="Onderwerp"></textarea></div>
+      <div class="tekst"><div class="spiegel" id="spiegel" aria-hidden="true"></div><textarea id="body" aria-label="Tekst van de mail"></textarea></div>
+     </div>
+     <p class="voor">Voor je verstuurt</p>
+     <ul class="checks" id="checks" aria-label="Voor je verstuurt"></ul>
+    </div>
+    <div class="wrap">
+     <p class="tik">Tik in de mail om iets aan te passen.</p>
+     <ul class="checks los" id="checksLos" aria-label="Kijk dit ook na"></ul>
+     <div class="row daden"><button class="btn main" type="button" data-copy="body">Kopieer de mail</button><a class="btn" id="open" href="#">Open in mailapp</a><button class="linkbtn" type="button" id="track">Verstuurd, zet in mijn overzicht</button></div>
+     <p class="note" id="actNote" role="status">De tool verstuurt nooit zelf iets, dat doe jij.</p>
+     <button class="linkbtn stapsgewijs" type="button" id="mBack">Terug</button>
+    </div>
+   </article>
+  </div>
+  <p class="msg" id="status" role="status"></p>
+ </div>
+</section>
+
+<section class="view wrap" id="v-zoeken" aria-labelledby="h-zoeken" hidden>
+ <div class="head"><div><h1 id="h-zoeken">Vind bedrijven met een AI</h1><p>Een AI met zoekfunctie maakt een lijst. Per bedrijf schrijf je daarna een eigen mail.</p></div></div>
+ <form id="zForm">
+  <div class="drievak"><div><label for="zWat">Wat voor bedrijven?</label><input id="zWat" placeholder="bv. marketingbureaus"></div><div><label for="zN">Hoeveel?</label><select id="zN"><option>5</option><option selected>10</option><option>15</option><option>20</option></select></div><div><label for="zExtra">Extra wens</label><input id="zExtra" placeholder="bv. een klein team"></div></div>
+  <p class="small">Je woonplaats en hoe ver je wil reizen komen uit je profiel.</p>
+  <div class="row daden"><button class="btn main" type="button" id="cpGoZ">Kopieer en open ChatGPT</button><div class="ais" id="zAis"><a href="https://gemini.google.com/" target="_blank" rel="noopener">Gemini</a><a href="https://copilot.microsoft.com/" target="_blank" rel="noopener">Copilot</a></div><button class="linkbtn" type="button" id="cpZ">Kopieer enkel de vraag</button></div>
+  <textarea id="cpFallZ" rows="3" hidden aria-label="Zoekvraag om zelf te kopiëren"></textarea>
+  <label for="lijst" class="ruim">Plak de lijst van de AI</label>
+  <textarea id="lijst" rows="3" placeholder="Het hele antwoord"></textarea>
+  <div class="row"><button class="btn" type="button" id="readList">Toon de bedrijven</button></div>
+  <p class="msg" id="zMsg" role="status"></p>
+ </form>
+ <div id="lCard">
+  <h2 class="sr">De bedrijven</h2>
+  <p class="sub" id="lSub"></p>
+  <div class="lijstje" id="bList"></div>
+  <p class="small" id="zLet">Een AI kan zich vergissen. Open altijd hun site en kijk of alles klopt. Reistijden zijn een schatting van de AI.</p>
+  <button class="linkbtn" type="button" id="clearList" hidden>Wis de lijst</button>
+ </div>
+</section>
+
+<section class="view wrap" id="v-overzicht" aria-labelledby="h-ov" hidden>
+ <div class="head"><div><h1 id="h-ov">Overzicht</h1><p id="stats"></p><p id="ovUitleg">Klik na je eerste mail op "Verstuurd, zet in mijn overzicht". Dan volg je hier hoe ver elk bedrijf staat, en wanneer je best eens belt.</p></div></div>
+ <p class="note" id="ovWeg" role="status" hidden><span></span> <button class="linkbtn" type="button" id="ovTerug">Ongedaan maken</button></p>
+ <div class="ovLeeg" id="ovLeeg" hidden>
+  <svg class="breed" viewBox="0 0 1168 120" aria-hidden="true"><circle class="bol" cx="10" cy="60" r="8"/><path class="dr" d="M10 60C60 60 50 14 90 18S120 104 84 100 60 40 108 42 140 60 300 60"/><path class="nog" d="M300 60H1150"/><circle class="open" cx="1158" cy="60" r="7"/></svg>
+  <svg class="smal" viewBox="0 0 390 120" aria-hidden="true"><circle class="bol" cx="10" cy="60" r="8"/><path class="dr" d="M10 60C60 60 50 14 90 18S120 104 84 100 60 40 108 42 140 60 200 60"/><path class="nog" d="M200 60H370"/><circle class="open" cx="378" cy="60" r="7"/></svg>
+  <div class="row daden"><a class="btn main" href="#nieuw">Maak je eerste mail</a><a class="linkbtn" href="#zoeken">Zoek eerst bedrijven</a></div>
+ </div>
+ <div id="ovTabel"><ul class="lijstje" id="rows"></ul></div>
+ <div class="row daden"><a class="btn" href="#nieuw" id="ovNieuw">Schrijf een nieuw bedrijf</a><button class="linkbtn" type="button" id="addRow">Voeg zelf een bedrijf toe</button></div>
+</section>
+
+<section class="view" id="v-antwoorden" aria-labelledby="h-an" hidden>
+ <form class="vlak" id="rForm" novalidate>
+  <div class="rij kop"><div class="veld"><h1 id="h-an">Antwoord een bedrijf</h1><p id="rSub"></p><p class="tip">Naast de rode draad zie je wat er meegaat naar je antwoord.</p></div><div class="zin"><p>Dit gaat mee naar je antwoord</p></div></div>
+  <div class="rij" data-zin="rp"><div class="veld"><div class="in"><label for="rb">Bedrijf</label><input id="rb" list="rbList" required placeholder="bv. Contentbureau Voorbeeld"><datalist id="rbList"></datalist><label for="rp">Wie antwoordde?</label><input id="rp" placeholder="bv. Noor"></div></div><div class="zin"><div><p></p><p class="mini"></p></div></div></div>
+  <div class="rij" data-zin="rin"><div class="veld"><div class="in"><label for="rin">Hun mail</label><p class="hint" id="rinH">Volg je zelf op? Laat dit dan leeg.</p><textarea id="rin" rows="4" aria-describedby="rinH" placeholder="Plak hun mail"></textarea></div></div><div class="zin"><div><p></p><p class="mini"></p></div></div></div>
+  <div class="rij" data-zin="doel"><div class="veld"><div class="in"><span class="lab" id="doelL">Wat wil je doen?</span>
+   <div class="chips" id="doel" role="group" aria-labelledby="doelL">
+    <button type="button" data-v="bevestigen" aria-pressed="true">Bevestigen</button>
+    <button type="button" data-v="verzetten" aria-pressed="false">Ander moment</button>
+    <button type="button" data-v="bedanken" aria-pressed="false">Bedanken na een nee</button>
+    <button type="button" data-v="opvolgen" aria-pressed="false">Opvolgen</button>
+   </div></div></div><div class="zin"><div><p></p><p class="mini"></p></div></div></div>
+  <div class="rij" data-zin="rx"><div class="veld"><div class="in"><label for="rx">Wat moet erin?</label><textarea id="rx" rows="2" placeholder="bv. dinsdag rond 14 u. past"></textarea></div></div><div class="zin"><div><p></p><p class="mini"></p></div></div></div>
+  <div class="rij" data-zin="rtaal"><div class="veld"><div class="in"><span class="lab">Taal van je antwoord</span><div class="seg" role="group" aria-label="Taal" data-lang="nl"><button type="button" data-v="nl" aria-pressed="true">NL</button><button type="button" data-v="en" aria-pressed="false">EN</button></div></div></div><div class="zin"><div><p></p><p class="mini"></p></div></div></div>
+  <div class="rij" data-zin="rantw"><div class="veld"><div class="in"><span class="lab">Laat een AI schrijven</span><button class="btn main vol" type="button" id="cpGoR">Kopieer en open ChatGPT</button><div class="ais" id="rAis"><span>Of met</span><a href="https://gemini.google.com/" target="_blank" rel="noopener">Gemini</a><a href="https://claude.ai/new" target="_blank" rel="noopener">Claude</a><a href="https://copilot.microsoft.com/" target="_blank" rel="noopener">Copilot</a></div><button class="linkbtn" type="button" id="cpR">Kopieer enkel de vraag</button><div class="claudeOnly" hidden><button class="btn vol" type="submit" id="rRun">Laat Claude het meteen schrijven</button></div><textarea id="cpFallR" rows="3" hidden aria-label="Vraag om zelf te kopiëren"></textarea><p class="msg" id="rStatus" role="status"></p>
+   <div class="sheet"><label for="rBody" class="ruim">Plak het antwoord</label><textarea id="rBody" rows="6" placeholder="Het hele antwoord van de AI"></textarea><button class="btn vol" type="button" data-copy="rBody" id="rKop">Kopieer je antwoord</button><p class="note" role="status">Tip: antwoord in je mailapp op hun mail en plak de tekst, dan blijft het gesprek bij elkaar.</p></div></div></div><div class="zin"><div><p></p><p class="mini"></p></div></div></div>
+  <div class="rij stil knoppen"><div class="veld"><div class="in"><a class="linkbtn" href="#overzicht">Terug naar je overzicht</a></div></div></div>
+ </form>
+</section>
+
+
+</main>
+
+<footer class="foot">
+ <div class="wrap">
+  <div><span class="merk">Stagezoeker</span><p>Een gratis tool, gemaakt door Milan Veyt.</p><a href="#uitleg">Zo werkt het</a></div>
+  <div><h2>Contact</h2><a href="https://www.linkedin.com/in/milanveyt" target="_blank" rel="noopener">Stuur me een bericht op LinkedIn</a></div>
+  <details id="privacy"><summary>Privacy</summary>
+   <ul>
+    <li><b>Welke gegevens:</b> je profiel, de bedrijven die je invult en je overzicht.</li>
+    <li><b>Waar:</b> enkel in je eigen browser. Niet op een server en niet bij mij.</li>
+    <li><b>Naar een AI:</b> enkel de vraag die jij zelf kopieert en plakt. Daarin staan onder meer je woonplaats en opleiding, en voor je mail ook je naam en wat je al deed.<span class="claudeOnly" hidden> De Claude-knop stuurt dezelfde vraag.</span> Je handtekening gaat nooit mee.</li>
+    <li><b>Geen cookies en geen tracking.</b> Ook de lettertypes zitten in de pagina zelf.</li>
+    <li><b>Hoe lang:</b> tot je het zelf wist. De tool bewaart dit enkel omdat ze anders niet werkt.</li>
+    <li><b>Let op bij een AI:</b> wat je daar plakt, valt onder de regels van die AI. Plak er geen gevoelige gegevens in, zoals je adres of gsm-nummer.</li>
+    <li><b>Bedrijven mailen:</b> gebruik liefst een algemeen adres zoals jobs@ of info@, en stuur elke mail apart.</li>
+    <li><b>Jij blijft verantwoordelijk:</b> een AI kan zich vergissen. Lees elke mail na en controleer de feiten voor je verstuurt.</li>
+   </ul>
+   <p class="small">Lettertype: Familjen Grotesk van The Familjen Grotesk Project Authors, onder de SIL Open Font License.</p>
+   <div class="row"><button class="btn" type="button" id="wipe">Wis al mijn gegevens</button><span class="msg" id="wipeMsg" role="status"></span></div>
+  </details>
+ </div>
+</footer>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const store={get(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const today=()=>{const d=new Date();d.setHours(0,0,0,0);return d};
+const ymd=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+const parseD=s=>{const[a,b,c]=String(s).split('-').map(Number);return new Date(a,b-1,c)};
+const ago=n=>{const d=today();d.setDate(d.getDate()-n);return ymd(d)};
+const el=(tag,cls,txt)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e};
+const say=(node,txt,kind)=>{node.textContent=txt;node.className='msg'+(kind?' '+kind:'')};
+
+const Z=x=>String(x||'').trim();
+const CHOICES={
+ toon:{label:'Toon',x:'Beschrijf je toon',opts:{formeel:'Formeel: altijd u',zakelijk:'Zakelijk: u of jullie',los:'Los en spontaan'}},
+ begin:{label:'Hoe begin je?',x:'Hoe wil je beginnen?',opts:{wie:'Wie ik ben',bedrijf:'Iets over het bedrijf',waarom:'Waarom ik hen koos'}},
+ nadruk:{label:'Waar leg je de nadruk op?',x:'Waar leg je de nadruk op?',opts:{leren:'Wat ik wil leren',kan:'Wat ik al kan',bedrijf:'Waarom dit bedrijf'}},
+ aanhef:{label:'Aanhef bij een algemeen adres',x:'Jouw aanhef, gebruik [bedrijf] voor de naam',opts:{team:'Beste team van [bedrijf]',geachte:'Geachte heer, mevrouw',dag:'Dag [bedrijf]'}},
+ gesprek:{label:'Hoe vraag je om een gesprek?',x:'Jouw vraag om een gesprek',opts:{langs:'Mag ik langskomen?',bellen:'Kunnen we bellen?',plaats:'Is er een plaats?'}},
+ groet:{label:'Groet',x:'Jouw groet',opts:{mvg:'Met vriendelijke groeten',vg:'Vriendelijke groeten',groetjes:'Groetjes'}},
+ lengte:{label:'Lengte',opts:{kort:'Kort',normaal:'Normaal'},noX:true},
+ stWanneer:{label:'Wanneer is je stage?',x:'bv. 400 uur ergens tussen februari en juni',opts:{vast:'Vaste data',binnen:'Aantal weken',weetniet:'Weet ik nog niet'}},
+ stDagen:{label:'Welke dagen?',x:'bv. elke maandag en om de twee weken vrijdag',opts:{voltijds:'Voltijds',paar:'Een paar dagen',weetniet:'Weet ik nog niet'}},
+ stDoc:{label:'Heb je een document van school over de stage?',opts:{ja:'Ja, ik stuur het mee',nee:'Nee'},noX:true},
+ stOvk:{label:'Regelt je school de overeenkomst en de verzekering?',opts:{ja:'Ja',nee:'Nee',weetniet:'Weet ik niet'},noX:true},
+ bron:{label:'Hoe vond je hen?',x:'Vertel kort hoe, bv. via wie of op welk event',opts:{site:'Via hun website',vacature:'Via een vacature',iemand:'Via iemand die ik ken',beurs:'Op een beurs of event'},xAlso:['iemand','beurs']}
+};
+document.querySelectorAll('[data-choice]').forEach(box=>{
+ const k=box.dataset.choice,c=CHOICES[k];box.className='choice';
+ const lab=el('span','lab',c.label);lab.id=k+'L';
+ const g=el('div','chips');g.setAttribute('role','radiogroup');g.setAttribute('aria-labelledby',k+'L');
+ const hid=el('input');hid.type='hidden';hid.id=k;
+ const opts=Object.assign({},c.opts);if(!c.noX)opts.zelf='Zelf schrijven';
+ Object.entries(opts).forEach(([v,t])=>{const b=el('button','',t);b.type='button';b.dataset.v=v;b.setAttribute('role','radio');b.setAttribute('aria-checked','false');g.appendChild(b)});
+ box.append(lab,g,hid);
+ if(!c.noX){const x=el('input','chipX');x.id=k+'X';x.placeholder=c.x;x.setAttribute('aria-label',c.label+': '+c.x);x.hidden=true;box.appendChild(x)}
+ const neem=b=>{hid.value=b.dataset.v;syncChip(k);hid.dispatchEvent(new Event('input',{bubbles:true}))};
+ g.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;neem(b);const x=$(k+'X');if(x&&!x.hidden&&b.dataset.v==='zelf')x.focus()});
+ g.addEventListener('keydown',e=>{const B=[...g.children],i=B.indexOf(e.target),n={ArrowRight:i+1,ArrowDown:i+1,ArrowLeft:i-1,ArrowUp:i-1,Home:0,End:B.length-1}[e.key];if(i<0||n==null||e.altKey||e.ctrlKey||e.metaKey)return;e.preventDefault();const b=B[(n+B.length)%B.length];neem(b);b.focus()});
+});
+const syncChip=k=>{const v=$(k).value,c=CHOICES[k];document.querySelectorAll(`[data-show^="${k}:"]`).forEach(e=>e.hidden=!e.dataset.show.split(':')[1].split(',').includes(v));const B=[...document.querySelectorAll(`[data-choice="${k}"] .chips button`)],aan=B.find(b=>b.dataset.v===v)||B[0];B.forEach(b=>{b.setAttribute('aria-checked',String(b.dataset.v===v));b.tabIndex=b===aan?0:-1});const x=$(k+'X');if(x)x.hidden=!(v==='zelf'||(c.xAlso||[]).includes(v))};
+const syncDays=()=>{const s=($('stDag').value||'').split(',');document.querySelectorAll('[data-day]').forEach(c=>c.checked=s.includes(c.dataset.day))};
+const syncChips=()=>{Object.keys(CHOICES).forEach(syncChip);syncDays()};
+document.querySelectorAll('[data-day]').forEach(c=>c.addEventListener('change',()=>{const h=$('stDag');h.value=[...document.querySelectorAll('[data-day]')].filter(x=>x.checked).map(x=>x.dataset.day).join(',');h.dispatchEvent(new Event('input',{bubbles:true}))}));
+const MAAND={nl:['januari','februari','maart','april','mei','juni','juli','augustus','september','oktober','november','december'],en:['January','February','March','April','May','June','July','August','September','October','November','December']};
+const DAGEN=['ma','di','wo','do','vr','za'];
+const DAGNAAM={nl:{ma:'maandag',di:'dinsdag',wo:'woensdag',do:'donderdag',vr:'vrijdag',za:'zaterdag'},en:{ma:'Monday',di:'Tuesday',wo:'Wednesday',do:'Thursday',vr:'Friday',za:'Saturday'}};
+const okD=s=>/^\d{4}-\d{2}-\d{2}$/.test(String(s||''));
+const fD=(s,l,yr)=>{const d=parseD(s);return d.getDate()+' '+MAAND[l][d.getMonth()]+(yr?' '+d.getFullYear():'')};
+const datumFout=p=>(p.stWanneer==='vast'||p.stWanneer==='binnen')&&okD(p.stVan)&&okD(p.stTot)&&p.stTot<p.stVan;
+const fRange=(a,b,l,w)=>{const A=okD(a),B=okD(b);if(A&&B&&b<a)return '';const same=A&&B&&a.slice(0,4)===b.slice(0,4);
+ if(A&&B)return (l==='en'?(w==='tussen'?'between ':'from '):(w==='tussen'?'tussen ':'van '))+fD(a,l,!same)+(l==='en'?(w==='tussen'?' and ':' to '):(w==='tussen'?' en ':' tot '))+fD(b,l,true);
+ if(A)return (l==='en'?'from ':'vanaf ')+fD(a,l,true);
+ if(B)return (l==='en'?'until ':'tot ')+fD(b,l,true);return ''};
+const dayList=(codes,l)=>{const c=DAGEN.filter(d=>codes.includes(d));if(!c.length)return '';const n=c.map(d=>DAGNAAM[l][d]);
+ const idx=c.map(d=>DAGEN.indexOf(d));const run=idx.every((v,i)=>!i||v===idx[i-1]+1);
+ if(c.length>=3&&run)return n[0]+(l==='en'?' to ':' tot ')+n[n.length-1];
+ return n.length===1?n[0]:n.slice(0,-1).join(', ')+(l==='en'?' and ':' en ')+n[n.length-1]};
+const stPer=(p,l)=>{const w=p.stWanneer;
+ if(w==='vast')return fRange(p.stVan,p.stTot,l,'van');
+ if(w==='binnen'){const n=parseInt(p.stWeken,10);const wk=n>0?n+(l==='en'?(n===1?' week':' weeks'):(n===1?' week':' weken')):'';const r=fRange(p.stVan,p.stTot,l,'tussen');return [wk,r].filter(Boolean).join(' ')}
+ if(w==='weetniet')return l==='en'?'not fixed yet, to be agreed':'nog niet vast, in overleg';
+ if(w==='zelf')return Z(p.stWanneerX);return ''};
+const stDagTxt=(p,l)=>{const d=p.stDagen;
+ if(d==='voltijds')return l==='en'?'full-time':'voltijds';
+ if(d==='paar'){const c=(p.stDag||'').split(',').filter(Boolean);const n=c.length;if(!n)return '';return n+(l==='en'?(n===1?' day a week':' days a week'):(n===1?' dag per week':' dagen per week'))+' ('+dayList(c,l)+')'}
+ if(d==='weetniet')return l==='en'?'to be agreed':'in overleg';
+ if(d==='zelf')return Z(p.stDagenX);return ''};
+const stUrenTxt=(p,l)=>{const n=parseInt(p.stUren,10);if(!(n>0))return '';return n+(l==='en'?{totaal:' hours in total',dag:' hours a day',week:' hours a week'}:{totaal:' uur in totaal',dag:' uur per dag',week:' uur per week'})[p.stUrenPer||'totaal']};
+const hasSt=p=>!!(stPer(p,'nl')||stDagTxt(p,'nl')||stUrenTxt(p,'nl')||p.stOvk==='ja'||Z(p.prak));
+const stSum=p=>{const w=p.stWanneer;if(w==='weetniet'||!w)return '';return stPer(p,'nl')};
+const stBlock=(p,l)=>{if(!hasSt(p))return '';const en=l==='en';
+ const L=[[en?'Type':'Soort',Z(p.stNaam)],[en?'Period':'Periode',stPer(p,l)],[en?'Days':'Dagen',stDagTxt(p,l)],[en?'Hours':'Uren',stUrenTxt(p,l)]].filter(x=>x[1]).map(x=>'- '+x[0]+': '+x[1]);
+ if(p.stOvk==='ja')L.push(en?'- My school arranges the internship agreement and the insurance.':'- Mijn school regelt de stageovereenkomst en de verzekering.');
+ Z(p.prak).split('\n').map(Z).filter(Boolean).forEach(x=>L.push('- '+x.replace(/^[-*•]\s*/,'')));
+ return (en?'Practical details':'Praktische info over mijn stage')+':\n'+L.join('\n')};
+const insertSt=(m,l)=>{const blk=stBlock(P(),l);if(!m)return m;
+ if(!blk)return m.replace(/^[ \t]*\[?[ \t]*(PRAKTISCH|PRACTICAL)[ \t]*\]?[ \t]*$/gm,'').replace(/\n{3,}/g,'\n\n').trim();
+ m=m.replace(/^[ \t]*(praktisch|practical|about the internship)[^\n]*:[ \t]*\n(?:[ \t]*[-*•][^\n]*\n?)+/gim,'[PRAKTISCH]\n');
+ const mk=/^[ \t]*\[?\s*(praktisch|practical)\s*\]?[ \t]*\n?/gim;let n=0;
+ if(mk.test(m)){mk.lastIndex=0;return m.replace(mk,()=>n++?'':blk+'\n').replace(/\n{3,}/g,'\n\n').replace(/\n+$/,'')}
+ const paras=m.split(/\n\s*\n/);let k=paras.findIndex((x,i)=>i>0&&/\b(cv|bijlage|attached|resume)\b/i.test(x));
+ if(k<0)k=Math.max(1,paras.length-2);paras.splice(k,0,blk);return paras.join('\n\n')};
+const PROF=['naam','woon','opl','reis','leer','proj','niet','prak','stNaam','stWanneer','stWanneerX','stWeken','stVan','stTot','stDagen','stDagenX','stDag','stUren','stUrenPer','stDoc','stDocNaam','stOvk','rol','email','tel','li','toon','toonX','begin','beginX','nadruk','nadrukX','aanhef','aanhefX','gesprek','gesprekX','groet','groetX','lengte','stijl'];
+const KEUZE0={toon:'zakelijk',begin:'bedrijf',nadruk:'leren',aanhef:'team',gesprek:'langs',groet:'mvg',lengte:'normaal'};
+const DEF={naam:'Lotte Peeters',woon:'Mechelen',opl:'Tweede jaar marketing',reis:'ongeveer 30 minuten',leer:'campagnes opzetten en opvolgen, content die iets oplevert, AI gebruiken in marketing',proj:'Stadswandeling met de groep: communicatieplan, website en mailing, 120 inschrijvingen\nWebshop op school: A/B-test op de productfoto\nSocialemediacampagne met foto en video\nWeekendjob in een winkel',niet:'callcenters',prak:'',stNaam:'',stWanneer:'binnen',stWanneerX:'',stWeken:'10',stVan:'2027-02-01',stTot:'2027-04-30',stDagen:'voltijds',stDagenX:'',stDag:'',stUren:'',stUrenPer:'totaal',stDoc:'ja',stDocNaam:'stagefiche',stOvk:'ja',rol:'Student marketing',email:'',tel:'',li:'',toonX:'',beginX:'',nadrukX:'',aanhefX:'',gesprekX:'',groetX:'',stijl:''};
+Object.assign(DEF,KEUZE0,{nadruk:'kan'});
+const EMPTY={};PROF.forEach(k=>EMPTY[k]='');EMPTY.stUrenPer='totaal';Object.assign(EMPTY,KEUZE0);
+const savedProf=store.get('sz-profiel');
+const hadProf=!!(savedProf&&savedProf.naam);
+const prof=savedProf?Object.assign({},EMPTY,savedProf):Object.assign({},EMPTY);
+if(savedProf&&Z(savedProf.per)&&!savedProf.stWanneer){prof.stWanneer='zelf';prof.stWanneerX=savedProf.per}
+PROF.forEach(k=>$(k).value=prof[k]==null?'':prof[k]);syncChips();
+const P=()=>{const o={};PROF.forEach(k=>o[k]=$(k).value);return o};
+const vul=(voor,val,na)=>{val=Z(val);if(!val)return{vol:false,z:[voor.trimEnd()+' …']};const m=val.includes('\n');return{vol:true,z:[m?voor.trimEnd()+'\n':voor,[val],na&&!m&&!/[.!?…]$/.test(val)?na:'']}};
+const vast=(...z)=>({vol:true,z}),leeg=(...z)=>({vol:false,z});
+const kies=(p,k,opts,voor)=>opts[p[k]]?vast(...opts[p[k]]):vul(voor,p[k+'X'],'');
+const NIETMEE='Komt niet in je mail.';
+const ZIN={
+ naam:p=>vul('Ik ben ',p.naam,'.'),
+ opl:p=>vul('Mijn opleiding: ',p.opl,'.'),
+ proj:p=>vul('Dit deed ik al: ',p.proj,'.'),
+ leer:p=>vul('Ik wil leren ',p.leer,'.'),
+ reis:p=>{const w=Z(p.woon),r=Z(p.reis),pt=x=>/[.!?…]$/.test(x)?'':'.';return{vol:!!(w||r),z:[...(w?['Ik woon in ',[w],pt(w)+(r?' ':'')]:[]),...(r?['Reizen: ',[r],pt(r)]:[])],mini:NIETMEE+' Zo weet de tool wat te ver is.'}},
+ niet:p=>Object.assign(Z(p.niet)?vul('Liever niet: ',p.niet,'.'):leeg(),{mini:NIETMEE+' Zo weet de tool wat niet past.'}),
+ stNaam:p=>vul('Soort: ',p.stNaam,''),
+ stWanneer:p=>{const z=vul('Periode: ',stPer(p,'nl'),'');return datumFout(p)?Object.assign(z,{mini:'De einddatum ligt voor de begindatum. Kijk je data na.'}):z},
+ stDagen:p=>{const d=stDagTxt(p,'nl'),u=stUrenTxt(p,'nl');return d||u?vast(...(d?['Dagen: ',[d]]:[]),d&&u?'\n':'',...(u?['Uren: ',[u]]:[])):leeg('Dagen: …')},
+ stOvk:p=>p.stOvk==='ja'?vast(['Mijn school regelt'],' de stageovereenkomst en de verzekering.'):p.stOvk?Object.assign(vast(),{mini:NIETMEE}):leeg('Mijn school regelt …'),
+ stDoc:p=>p.stDoc==='ja'?vast('In de bijlage vinden jullie mijn cv en ',[Z(p.stDocNaam)?'de '+Z(p.stDocNaam)+' van school':'de info van school over de stage'],'.'):p.stDoc?vast('In de bijlage vinden jullie ',['mijn cv'],'.'):leeg('In de bijlage vinden jullie mijn cv en …'),
+ prak:p=>vul('Ook nog: ',p.prak,''),
+ toon:p=>kies(p,'toon',{formeel:['Geachte mevrouw Maes, ',['uw'],' podcast haalde al 8.000 luisterbeurten.'],zakelijk:['Beste team, ',['jullie'],' podcast haalde al 8.000 luisterbeurten.'],los:['Dag Noor, ',['straf'],', jullie podcast zit al aan 8.000 luisterbeurten.']},'Jouw toon: '),
+ begin:p=>kies(p,'begin',{wie:['Eerste zin: ',['Ik ben Lotte, tweedejaars marketing, en ik zoek een stage.']],bedrijf:['Eerste zin: ',['Jullie podcast haalde al 8.000 luisterbeurten.']],waarom:['Eerste zin: ',['Ik koos jullie omdat jullie podcasts maken voor kleine zaken.']]},'Zo begin je: '),
+ nadruk:p=>kies(p,'nadruk',{leren:[['Bij jullie wil ik leren'],' hoe je een campagne opzet.'],kan:[['Op school haalde ik al'],' 120 inschrijvingen voor een stadswandeling.'],bedrijf:[['Ik kies net jullie'],', want jullie maken elke week een podcast.']},'De nadruk ligt op: '),
+ gesprek:p=>kies(p,'gesprek',{langs:[['Mag ik eens langskomen voor een gesprek?']],bellen:[['Kunnen we eens bellen om kennis te maken?']],plaats:[['Ik hoor graag of er bij '+(p.toon==='formeel'?'u':'jullie')+' een plaats is.']]},'Jouw vraag: '),
+ aanhef:p=>kies(p,'aanhef',{team:[['Beste team van'],' Contentbureau Voorbeeld'],geachte:[['Geachte heer, mevrouw']],dag:[['Dag'],' Contentbureau Voorbeeld']},'Jouw aanhef: '),
+ groet:p=>kies(p,'groet',{mvg:[['Met vriendelijke groeten']],vg:[['Vriendelijke groeten']],groetjes:[['Groetjes']]},'Jouw groet: '),
+ lengte:p=>vast('Hoogstens ',[p.lengte==='kort'?'110 woorden':'200 woorden'],', zonder je praktische info.'),
+ stijl:p=>Z(p.stijl)?vast('De AI neemt ',['jouw toon en woorden'],' over, niet de inhoud.'):Object.assign(leeg(),{mini:'Zonder voorbeeld kiest de AI gewone woorden.'}),
+ rol:p=>vul('Onder je naam: ',p.rol,''),
+ contact:p=>vul('Daaronder: ',sigContact(p),''),
+ li:p=>vul('En dan: ',p.li,'')
+};
+const sigContact=p=>[Z(p.email)&&"E "+Z(p.email),Z(p.tel)&&"M "+Z(p.tel)].filter(Boolean).join(" | ");
+const metU=(p,b)=>p.toon==='formeel'||(p.toon==='zakelijk'&&b.aan==='persoon');
+const ZINNEN=/\n+|(?<=[.!?])\s+(?=["'“‘(<-]*[\p{Lu}\p{N}])/u;
+const weetje=t=>{const L=Z(t).split(ZINNEN).map(Z).filter(Boolean);return L.find(x=>/\d/.test(x))||L.find(x=>/project/i.test(x))||(Z(t).length>400?L[0]:'')};
+const kap=(s,n)=>s.length<=n?s:s.slice(0,s.lastIndexOf(' ',n)>0?s.lastIndexOf(' ',n):n)+' …';
+const BZIN={
+ bnaam:(p,b)=>vul('Aan ',b.naam,''),
+ pnaam:(p,b)=>{const en=langOf($('bForm'))==='en',n=b.pnaam;
+  if(b.aan==='persoon'){if(!n)return leeg('Beste …');const v=n.split(/\s+/)[0],a=n.split(/\s+/).slice(1).join(' ')||n;
+   return en?vast('Dear Mr or Ms ',[a]):p.toon==='los'?vast('Dag ',[v]):vast((p.toon==='formeel'?'Geachte heer of mevrouw ':'Beste meneer of mevrouw '),[a])}
+  if(en)return vast(['Dear Sir or Madam']);
+  if(p.aanhef==='geachte')return vast(['Geachte heer, mevrouw']);
+  const m=p.aanhef==='zelf'?Z(p.aanhefX)||'Beste team van [bedrijf]':p.aanhef==='dag'?'Dag [bedrijf]':'Beste team van [bedrijf]';
+  if(!m.includes('[bedrijf]'))return vast([m]);const[x,y]=m.split('[bedrijf]');return b.naam?vast(x,[b.naam],y):leeg(x+'…'+y)},
+ btxt:(p,b)=>{const w=weetje(b.info),u=metU(p,b)?'uw':'jullie',v=b.bron==='vacature'?'In '+u+' vacature las ik: ':'Op '+u+' site las ik: ';
+  return w?vast(v,['“'+kap(w,220)+'”']):b.info?Object.assign(leeg(),{mini:'Er staat geen project, klant of cijfer in. Dan wordt je mail algemener. Zoek nog iets concreets op hun site of LinkedIn.'}):leeg(v+'…')},
+ bron:(p,b)=>{const u=metU(p,b),x=b.bronX,v='Ik vond '+(u?'u':'jullie')+' ';return b.bron==='zelf'?vul(v,x,'.'):vast(v,[{site:'via '+(u?'uw':'jullie')+' website',vacature:'via '+(u?'uw':'jullie')+' vacature',iemand:'via iemand die ik ken',beurs:'op een beurs of event'}[b.bron]||'via '+(u?'uw':'jullie')+' website'],x&&(b.bron==='iemand'||b.bron==='beurs')?': '+x:'.')},
+ soort:(p,b)=>b.soort==='vacature'?vast('Ik reageer op ',[metU(p,b)?'uw vacature':'jullie vacature'],'.'):vast('Ik mail ',['spontaan'],', zonder vacature.'),
+ mail:()=>vul('Mailadres: ',$('mail').value,''),
+ bplaats:(p,b)=>Object.assign(b.plaats?vul('Zij zitten in ',b.plaats,'.'):leeg(),{mini:NIETMEE+' Zo schat de AI je reistijd.'}),
+ taal:()=>vast('Je mail is in het ',[langOf($('bForm'))==='en'?'Engels':'Nederlands'],'.'),
+ vraag:(p,b)=>b.naam?vast(['Jij en '+b.naam],' zitten in één vraag. Plak ze in '+(sample?'een AI':'ChatGPT')+' en verstuur.'):leeg('Jij en het bedrijf zitten in één vraag. Vul eerst het bedrijf in.'),
+ antw:()=>Z($('in1').value)?vast(['Geplakt.'],' Klik op "Toon mijn mail".'):leeg('Hier verschijnt je mail, zodra je iets plakt.'),
+ rp:p=>{const w=Z($('rp').value),b=Z($('rb').value),en=langOf($('rForm'))==='en';return w?vast(en?'Dear ':'Dag ',[w]):b?(en?vast(['Dear Sir or Madam']):vast('Beste team van ',[b])):leeg('Dag …')},
+ rin:()=>{const t=Z($('rin').value),L=t.split(ZINNEN).map(Z).filter(Boolean),w=L.find(x=>x.includes('?'))||L.find(x=>/\d/.test(x));return w?vast('Hierop antwoord je: ',['“'+kap(w,220)+'”']):t?vast(['Hun mail'],' gaat mee naar de AI.'):leeg('Hierop antwoord je: …')},
+ doel:()=>vast('Je wil ',[{bevestigen:'het gesprek bevestigen',verzetten:'een ander moment voorstellen',bedanken:'bedanken na een nee',opvolgen:'vragen of ze je mail zagen'}[doel()]],'.'),
+ rx:()=>vul('Zeker erin: ',$('rx').value,'.'),
+ rtaal:()=>vast('Je antwoord is in het ',[langOf($('rForm'))==='en'?'Engels':'Nederlands'],'.'),
+ rantw:()=>Z($('rBody').value)?Object.assign(vast([Z($('rBody').value)]),{mini:'Lees het na voor je het verstuurt.'}):leeg('Hier verschijnt je antwoord, zodra je iets plakt.')
+};
+const drawZin=()=>{const p=P(),q=B1();document.querySelectorAll('[data-zin]').forEach(r=>{const k=r.dataset.zin;
+ const s=ZIN[k]?ZIN[k](p):BZIN[k](p,q),[a,b]=r.querySelectorAll('.zin p');
+ r.classList.toggle('vol',s.vol);a.textContent='';s.z.forEach(x=>a.append(Array.isArray(x)?el('b','',x[0]):x));
+ a.classList.toggle('lang',a.textContent.length>110);a.hidden=!a.textContent;b.textContent=s.mini||'';
+})};
+const showProf=()=>{const p=P();drawZin();$('pvNaam').textContent=p.naam||'Nog geen profiel';$('pvTxt').textContent=[stSum(p),p.woon].filter(Boolean).join(' · ')||(Z(p.naam)?p.opl:'Vul eerst je profiel in, dat duurt 2 minuten.')};
+PROF.forEach(k=>$(k).addEventListener('input',()=>{store.set('sz-profiel',P());showProf()}));
+const wiz={s:hadProf?4:1,on:true,open:!hadProf};
+try{wiz.on=localStorage.getItem('sz-alles')!=='1';const s=+sessionStorage.getItem('sz-stap');if(s>=1&&s<=6&&(hadProf||s===1))wiz.s=s}catch(e){}
+const STAPPEN=[...$('stappen').children];
+const wizShow=()=>{const f=$('profForm'),w=wiz.on;
+ if(w&&wiz.s===6&&!eigenMail())wiz.s=5;
+ const s=wiz.s,prof=w?s<4:wiz.open;
+ try{sessionStorage.setItem('sz-stap',s)}catch(e){}
+ f.hidden=!prof;$('nieuwKop').hidden=w;$('stappen').hidden=!w;
+ $('werk').hidden=w&&prof;$('werk').classList.toggle('wiz',w);
+ document.querySelectorAll('.bs').forEach(d=>d.hidden=w&&+d.dataset.s!==s);
+ (w?$('profPlek'):$('profCard')).prepend($('profView'));$('profView').hidden=prof;
+ f.classList.toggle('wiz',w);f.querySelectorAll('.pstep').forEach(d=>d.classList.toggle('on',+d.dataset.s===s));
+ document.querySelectorAll('#v-nieuw .kop h2').forEach(h=>w?h.setAttribute('aria-level','1'):h.removeAttribute('aria-level'));document.querySelectorAll('#h-sig,#aiDeel h3').forEach(h=>h.setAttribute('aria-level',w?'2':'3'));
+ $('wizBack').hidden=!w||s===1;$('wizNext').hidden=!w||s===3;const k=f.querySelector('button[type=submit]');k.hidden=w&&s<3;k.textContent=w?'Verder':'Klaar';$('profReset').hidden=$('profDemo').hidden=w&&s>1;
+ $('moreT').textContent=w?'Aanhef, groet, lengte en handtekening':'Aanhef, groet, lengte en schrijfstijl';$('wizAll').textContent=w?'Toon alles op één pagina':'Toon het stap voor stap';say($('wizMsg'),'');say(st1,'');
+ STAPPEN.forEach((li,i)=>{li.className=i<s-1?'af':'';if(i===s-1)li.setAttribute('aria-current','step');else li.removeAttribute('aria-current')});
+ $('wizNr').hidden=!w;$('wizNr').textContent='Stap '+s+' van 6: '+STAPPEN[s-1].textContent;
+ const ander=eigenMail()&&mailVoor.toLowerCase()!==B1().naam.toLowerCase();$('aiMail').hidden=!eigenMail()||ander;$('aiOud').hidden=!ander||!mailVoor;$('aiOud').textContent='Naar je mail voor '+mailVoor;
+ tekenMail()};
+const wizGo=n=>{wiz.s=n;wizShow();$('stappen').scrollIntoView({block:'start'});
+ const t=wiz.s===4?$('bnaam'):wiz.s>4?$(wiz.s===5?'h-ai':'h-mail'):$('profForm').querySelector('.pstep.on input:not([type=hidden]),.pstep.on button:not([tabindex="-1"]),.pstep.on textarea');t&&t.focus({preventScroll:true})};
+const wizVerder=()=>{if(wiz.s===1&&!($('naam').value.trim()&&$('opl').value.trim())){say($('wizMsg'),'Vul minstens je naam en je opleiding in.','err');return}wizGo(wiz.s+1)};
+$('wizNext').addEventListener('click',wizVerder);
+$('wizBack').addEventListener('click',()=>wizGo(wiz.s-1));
+$('bBack').addEventListener('click',()=>wizGo(3));
+$('aiBack').addEventListener('click',()=>wizGo(4));
+$('aiMail').addEventListener('click',()=>wizGo(6));$('aiOud').addEventListener('click',()=>wizGo(6));
+$('mBack').addEventListener('click',()=>wizGo(5));
+$('wizAll').addEventListener('click',()=>{wiz.on=!wiz.on;wiz.open=true;if(wiz.s>3)wiz.s=1;try{localStorage.setItem('sz-alles',wiz.on?'0':'1')}catch(e){}wizShow();$('profCard').scrollIntoView({block:'start'})});
+const openProf=()=>{wiz.s=1;wiz.open=true;wizShow();scrollTo(0,0);$('naam').focus({preventScroll:true})};
+$('profEdit').addEventListener('click',openProf);
+$('profForm').addEventListener('submit',e=>{e.preventDefault();if(wiz.on){wizVerder();return}wiz.open=false;wizShow()});
+const eigenProf=()=>{const p=P();return PROF.some(k=>p[k]!==EMPTY[k])&&PROF.some(k=>p[k]!==DEF[k])};
+let wisArm=false;const wisUit=()=>{wisArm=false;$('profReset').textContent='Leeg profiel'};
+$('profForm').addEventListener('input',wisUit);$('profReset').addEventListener('blur',wisUit);
+$('profReset').addEventListener('click',()=>{if(!wisArm&&eigenProf()){wisArm=true;$('profReset').textContent='Klik nog eens om je profiel te wissen';return}wisUit();PROF.forEach(k=>$(k).value=EMPTY[k]);syncChips();store.set('sz-profiel',P());showProf();$('naam').focus()});
+let demoArm=false;const demoUit=()=>{demoArm=false;$('profDemo').textContent='Vul een voorbeeld in'};
+$('profForm').addEventListener('input',demoUit);$('profDemo').addEventListener('blur',demoUit);
+$('profDemo').addEventListener('click',()=>{if(!demoArm&&eigenProf()){demoArm=true;$('profDemo').textContent='Klik nog eens om je profiel te vervangen';return}demoUit();PROF.forEach(k=>$(k).value=DEF[k]);syncChips();store.set('sz-profiel',P());showProf();$('naam').focus()});
+const profVol=()=>{const p=P();return !!(p.naam.trim()&&p.opl.trim())};
+const needProf=node=>{if(profVol())return true;const p=P(),mist=[!p.naam.trim()&&'je naam',!p.opl.trim()&&'je opleiding'].filter(Boolean).join(' en ');
+ say(node,'Vul eerst je profiel in, op de pagina "Eén bedrijf". Nog leeg: '+mist+'. ','err');
+ const k=el('button','linkbtn','Naar je profiel');k.type='button';k.addEventListener('click',()=>{location.hash='nieuw';setTimeout(()=>{openProf();if($('naam').value.trim())$('opl').focus()},0)});
+ node.append(k);node.scrollIntoView({block:'nearest'});return false};
+const sigLines=()=>{const p=P();return [p.rol.trim(),sigContact(p),p.li.trim()].filter(Boolean)};
+const addSig=m=>{const L=sigLines();if(!L.length||!m)return m;const R=m.replace(/\s+$/,'').split('\n');let c=-1;R.forEach((l,i)=>{if(CLOSE.test(l.trim()))c=i});const onder=R.slice(c<0?-5:c+1).map(l=>l.trim().toLowerCase()),nieuw=L.filter(l=>!onder.includes(l.toLowerCase()));return nieuw.length?R.concat(nieuw).join('\n'):m};
+const profTxt=()=>{const p=P();return `PROFIEL VAN DE STUDENT
+Naam: ${p.naam}
+Woonplaats: ${p.woon}
+Opleiding: ${p.opl}
+Stage: ${stSum(p)||'periode nog niet vast'}
+Max. reistijd: ${p.reis}
+Wil leren: ${p.leer}
+Wat de student al deed:
+${p.proj}
+Liever niet: ${p.niet}`};
+
+document.querySelectorAll('.seg').forEach(g=>g.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;g.dataset.lang=b.dataset.v;g.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));if(g.closest('#bForm'))save1();drawZin()}));
+const langOf=f=>f.querySelector('.seg').dataset.lang;
+
+const KZ=(k,v,x)=>{const p=P();const val=v!=null?v:p[k],X=Z(x!=null?x:p[k+'X']);return {v:val,x:X}};
+const choiceRules=(p,b,lang)=>{
+ const metU=p.toon==='formeel'||(p.toon==='zakelijk'&&b.aan==='persoon');
+ const U='Gebruik in de hele mail "u" en "uw", nooit "jullie", ook als je over het bedrijf spreekt (dus "uw vacature", "uw klanten"). Pas ook zinnen van de student daaraan aan.';
+ const t={formeel:'Toon: formeel en beleefd. '+U,zakelijk:'Toon: vriendelijk en zakelijk, in beleefde, volledige zinnen zonder spreektaal. '+(metU?U:'Gebruik in de hele mail "jullie", nooit "u" of "uw".'),los:'Toon: los en spontaan, zoals je tegen iemand van je eigen leeftijd praat, maar wel correct. Gebruik "je" en "jullie", ook voor een persoon, nooit "u". Korte zinnen met spreektaal die netjes blijft (zoals "tof" of "zin in"), geen deftige woorden of zakelijke formules.'}[p.toon]||('Toon, zoals de student het zelf zegt: '+(Z(p.toonX)||'vriendelijk en zakelijk')+'.');
+ const bg={wie:'Begin de mail met wie de student is en wat hij of zij zoekt, in één zin.',bedrijf:'Begin de mail met één concreet feit over het bedrijf. Zeg in de volgende zin wie de student is en wat hij of zij zoekt.',waarom:'Begin de mail met waarom de student net dit bedrijf koos. Zeg daarna wie hij of zij is en wat hij of zij zoekt.'}[p.begin]||('Begin de mail zo, in eigen woorden: '+(Z(p.beginX)||'met wie de student is en wat hij of zij zoekt')+'.');
+ const nd={leren:'Leg de nadruk op wat de student bij dit bedrijf wil leren.',kan:'Leg de nadruk op wat de student al kan en wat dat het bedrijf oplevert.',bedrijf:'Leg de nadruk op waarom net dit bedrijf bij de student past.'}[p.nadruk]||('Leg de nadruk op: '+(Z(p.nadrukX)||'wat de student wil leren')+'.');
+ const ah={team:'Beste team van [bedrijf]',geachte:'Geachte heer, mevrouw',dag:'Dag [bedrijf]'}[p.aanhef]||Z(p.aanhefX)||'Beste team van [bedrijf]';
+ const ap={formeel:'"Geachte heer [achternaam]" of "Geachte mevrouw [achternaam]"',los:'"Dag [voornaam]" (is de voornaam onbekend: "Beste meneer/mevrouw [achternaam]")'}[p.toon]||'"Beste meneer [achternaam]" of "Beste mevrouw [achternaam]"';
+ const gs={langs:'Mag ik eens langskomen voor een gesprek?',bellen:'Kunnen we eens bellen om kennis te maken?',plaats:'Ik hoor graag of er bij '+(metU?'u':'jullie')+' een plaats is.'}[p.gesprek]||Z(p.gesprekX)||'Mag ik eens langskomen voor een gesprek?';
+ const gr={mvg:'Met vriendelijke groeten',vg:'Vriendelijke groeten',groetjes:'Groetjes'}[p.groet]||Z(p.groetX)||'Met vriendelijke groeten';
+ const ln=p.lengte==='kort'?'kort: maximaal 110 woorden, het praktische blok niet meegeteld, ook in het Engels. Schrijf hoogstens 8 zinnen, van de aanhef tot de groet, en hoogstens 15 woorden per zin. Zeg wel altijd welke opleiding de student volgt. Een regel hieronder die een extra zin vraagt, voeg je samen met een andere zin. Tel de woorden van de mail en schrap liever een zin dan boven dit maximum te gaan':'normaal: maximaal 200 woorden, het praktische blok niet meegeteld. Tel de woorden van de mail en schrap liever een zin dan boven dit maximum te gaan';
+ const bx=Z(b.bronX);
+ const br={site:'De student vond het bedrijf via hun website.',vacature:'De student reageert op een vacature van het bedrijf. Noem die vacature in de eerste alinea.',iemand:'De student kent het bedrijf via iemand'+(bx?', in de woorden van de student: "'+bx+'"':'')+'. Vermeld dat kort in de eerste alinea, zonder er iets bij te verzinnen.',beurs:'De student leerde het bedrijf kennen op een beurs of event'+(bx?', in de woorden van de student: "'+bx+'"':'')+'. Vermeld dat kort in de eerste alinea, zonder er iets bij te verzinnen.'}[b.bron]||(bx?'Zo kent de student het bedrijf, in de woorden van de student: "'+bx+'". Vermeld dat kort in de eerste alinea, zonder er iets bij te verzinnen.':'De student vond het bedrijf via hun website.');
+ return `KEUZES VAN DE STUDENT (volg ze precies):
+- ${t}
+- ${bg}
+- ${nd}
+${lang==='en'?'':`- Aanhef bij een algemeen adres: "${ah}" ([bedrijf] wordt de bedrijfsnaam). Aanhef bij een persoon: ${ap}.\n`}- Laatste zin voor de groet, precies één keer: "${gs}" Schrijf daarnaast geen andere zin die om een gesprek, een antwoord of een plaats vraagt.
+${lang==='en'?'':`- Groet: "${gr}" en de naam van de student. Niets eronder: de handtekening komt er later bij.\n`}- Lengte: ${ln}.
+- ${br}`};
+
+const vasteRegels=(p,b,lang)=>`VASTE REGELS:
+- Schrijf in je eigen woorden, voor deze student en dit bedrijf. Gebruik geen vaste zinnen of sjablonen.
+- Korte, eenvoudige zinnen met gewone woorden. Geen typische AI-zinnen zoals "Ik ben een gemotiveerde student", "Ik kijk ernaar uit", "met veel enthousiasme" of "Ik ben ervan overtuigd". Geen emoji, geen gedachtestreepjes, geen uitroeptekens, geen superlatieven.
+- Verzin nooit feiten over het bedrijf of over de student. Staat iets niet in het profiel of in de info, laat het weg.
+- Gebruik één concreet feit uit de info over het bedrijf en zeg wat dat met de student te maken heeft. Staat er geen concreet feit in de info: verzin er geen, schrijf enkel wat het bedrijf doet, en zet bij de redenen in de analyse: "Weinig info: zoek iets concreets over dit bedrijf".
+${b.soort!=='vacature'?'- Het is een spontane sollicitatie, zonder vacature. Zeg dat kort, in je eigen woorden.\n':b.bron==='vacature'?'':'- Het is een reactie op een vacature: noem de vacature.\n'}- Wat de student al deed: kies het ene ding dat het best past bij dit bedrijf en vertel wat de student deed en wat het resultaat was. Gebruik enkel wat in het profiel staat. Staat er niet welke rol de student had of hoe het resultaat er kwam, zet dan op die plaats [vul aan: wat deed jij precies?]. Maximaal drie zinnen, geen cv als lijstje. Heeft de student weinig ervaring: vertel wat hij of zij wel meebrengt, zonder te overdrijven.
+- Schrijf altijd "student", nooit "studente", en in de analyse "de student", nooit "hij", "zij" of "haar".
+- ${hasSt(p)?'Praktische info over de stage: schrijf op een aparte regel enkel [PRAKTISCH], na de alinea over wat de student meebrengt. De tool zet daar zelf de info. Schrijf zelf geen periode, data, dagen, uren, taken of vergoeding: wat de student daarover invulde, staat in dat blok.':'Er is geen praktische info: schrijf niets over data, dagen, uren of vergoeding.'}
+${lang==='en'?'':'- '+(p.stDoc==='ja'?'Zeg in één zin dat het cv en '+(Z(p.stDocNaam)?'de '+Z(p.stDocNaam)+' van school':'de info van school over de stage')+' in de bijlage zitten.':'Zeg in één zin dat het cv in de bijlage zit.')+'\n'}- Elke alinea begint met een zin die zegt waar de alinea over gaat. Alinea's van 1 tot 3 zinnen.
+- Schrijf actief. "u" en "uw" altijd met een kleine letter. Uren als "14 u.", schrijf "e-mail", geen afkortingen.
+Onderwerp: maximaal 50 tekens, met het woord "stage" en het vakgebied. Bij een vacature: de naam van de vacature. Geen woorden in hoofdletters.
+Analyse: bedrijf: leg in één of twee korte zinnen uit wat het bedrijf doet en voor wie, zodat iemand die het niet kent het meteen begrijpt. Gewone woorden, leg een moeilijk woord kort uit, geen reclametaal. Enkel wat in de info staat. Staat het er niet in: "Niet duidelijk uit de info, kijk op hun site". Redenen: 3 tot 5, elk één korte zin van maximaal 12 woorden. Oordeel goed, twijfel of niet, op basis van: past het werk bij de opleiding en wat de student wil leren, reistijd vanaf de woonplaats (schatting) en wat de student liever niet wil. Haak: het sterkste aanknopingspunt voor de mail, maximaal 6 woorden.
+OPBOUW VAN DE MAIL (dit is geen tekst om over te nemen):
+[aanhef]
+[opening volgens de keuze, met wie de student is en wat hij of zij zoekt]
+[het bedrijf en waarom de student daar past, met de gekozen nadruk]
+[wat de student meebrengt]
+${hasSt(p)?'[PRAKTISCH] (precies zo, op een eigen regel)':''}
+[cv in de bijlage]
+[vraag om een gesprek]
+[groet en naam]`;
+const stijlTxt=p=>Z(p.stijl)?`SCHRIJFSTIJL VAN DE STUDENT (neem de toon, woordkeuze en zinslengte over, niet de inhoud):
+${Z(p.stijl)}`:'';
+const FORMAAT=`Antwoord EXACT in dit formaat, zonder iets ervoor of erna, zonder opmaak met sterretjes:
+=== ANALYSE ===
+Bedrijf: wat het bedrijf doet en voor wie
+Oordeel: goed / twijfel / niet
+Haak: ...
+Redenen:
+- ...
+- ...
+Reistijd: één korte zin (schatting)
+=== ONDERWERP ===
+...
+=== MAIL ===
+(de volledige mail)`;
+const TAAL=l=>l==='en'?`TAAL: schrijf het onderwerp en de mail in eenvoudig, correct Engels, met dezelfde opbouw. Vertaal de gekozen zinnen naar natuurlijk Engels. De analyse blijft in het Nederlands. Deze regels voor de Engelse mail gaan voor op de keuzes:
+- Aanhef: algemeen adres "Dear Sir or Madam", persoon "Dear Mr [achternaam]" of "Dear Ms [achternaam]". Geen komma na de aanhef en geen komma na de groet.
+- Geen verkorte vormen: "I am", "I would", "do not", nooit "I'm", "I'd" of "don't".
+- Bijlage, in één zin: "Please find attached my CV${P().stDoc==='ja'?' and the '+(Z(P().stDocNaam)||'information')+' from my school'+(Z(P().stDocNaam)?'':' about the internship'):''}."${P().stDoc==='ja'&&Z(P().stDocNaam)?' Vertaal een Nederlandse naam van dat document naar het Engels.':''}
+- De vraag om een gesprek hierboven is Nederlands. Schrijf die volledig in het Engels, nooit half Nederlands (dus niet "Mag I visit you"). Voorbeelden: "Would it be possible to visit you for a conversation?", "Could we have a short call to get to know each other?", "I would be glad to hear whether there is a place for me."
+- Groet: "Kind regards" en de naam van de student. Niets eronder: de handtekening komt er later bij.
+- Geen woorden in hoofdletters.`:'TAAL: schrijf alles in het Nederlands.';
+const bedrTxt=b=>`BEDRIJF
+Naam: ${b.naam}
+Plaats: ${b.plaats||'onbekend'}
+Soort: ${b.soort==='vacature'?'op een vacature':'spontane sollicitatie'}
+Mail gaat naar: ${b.aan==='persoon'?'een persoon: '+(b.pnaam||'naam onbekend'):'een algemeen adres'}
+Info over het bedrijf:
+${b.info}`;
+const promptEen=(b,lang)=>{const p=P();return [`Je bent een schrijfhulp voor een student die een stage zoekt. Je schrijft een korte analyse en een sollicitatiemail.`,
+choiceRules(p,b,lang),vasteRegels(p,b,lang),TAAL(lang),stijlTxt(p),profTxt(),bedrTxt(b),FORMAAT].filter(Boolean).join('\n\n')};
+
+const RUIS=/^[ \t]*(?:(?:nagedacht gedurende|thought for)[ \t]+(?:\d+[ \t]*[a-z]*[ \t]*)+\.?|chatgpt (?:is ai|kan fouten maken|can make mistakes)[^\n]*)[ \t]*$/gim;
+const clean=t=>String(t||'').replace(/\r/g,'').replace(RUIS,'').replace(/```[a-z]*/gi,'\n=== EINDE ===\n').replace(/\*\*/g,'').replace(/^\s*#{1,6}\s*/gm,'').replace(/[‘’]/g,"'")
+ .replace(/\[([^\]\n]*)\]\((?:mailto:)?([^)\s]+)\)/g,(m,a,u)=>/^https?:/i.test(u)&&!/^(https?:|www\.)|^[^\s]+\.[a-z]{2,}(\/|$)/i.test(a)?a:u)
+ .replace(KOPREGEL,'\n$1\n').trim();
+const KOPREGEL=/[ \t]*(={2,}[ \t]*(?:ANALYSE|ANALYSIS|ONDERWERP|SUBJECT|MAIL|E-MAIL|EMAIL|BEDRIJF|COMPANY)\b[^=\n]*={2,})[ \t*_]*/gi;
+const losAna=t=>t.replace(/[ \t]+(?=(?:Bedrijf|Oordeel|Haak|Redenen|AI|Reistijd|Verdict|Hook|Reasons|Travel time)[ \t]*:)/g,'\n');
+const losBedr=t=>{const i=t.search(/\bInfo[ \t]*:/),k=i<0?t.length:i;return t.slice(0,k).replace(/[ \t]+(?=(?:Naam|Plaats|Website|E-mail|Email|Soort|Reistijd)[ \t]*:)/g,'\n').trimEnd()+'\n'+t.slice(k)};
+const blocks=t=>{
+ const re=/^[ \t>*_\-]*={2,}\s*([^=\n]+?)\s*={2,}[ \t*_]*$/gm;const out=[];let m,last=null;
+ while((m=re.exec(t))){if(last)last.body=t.slice(last.end,m.index);last={title:m[1].trim(),end:re.lastIndex,body:''};out.push(last)}
+ if(last)last.body=t.slice(last.end);
+ out.forEach(o=>{o.key=o.title.toUpperCase().split(/[:\s]/)[0];if(o.key==='COMPANY')o.key='BEDRIJF';o.name=o.title.includes(':')?o.title.slice(o.title.indexOf(':')+1).trim():'';o.body=o.body.trim()});
+ return out;
+};
+const field=(txt,key)=>{const m=txt.match(new RegExp('^[ \\t\\-*•]*(?:\\d+[.)][ \\t]*)?'+key+'\\s*:\\s*(.*)$','im'));return m?m[1].trim():''};
+const f2=(txt,a,b)=>field(txt,a)||field(txt,b);
+const anaParse=txt=>{
+ txt=losAna(txt);
+ const o=f2(txt,'Oordeel','Verdict').toLowerCase();
+ const red=[];const rm=txt.match(/(?:Redenen|Reasons)\s*:\s*\n?([\s\S]*?)(?=^\s*(AI|Reistijd|Travel time)\s*:|$(?![\s\S]))/im);
+ if(rm)rm[1].split('\n').forEach(l=>{l=l.replace(/^\s*[-•*\d.)]+\s*/,'').trim();if(l)red.push(l)});
+ return{bedrijf:f2(txt,'Bedrijf','Company'),oordeel:/niet|poor|no fit/.test(o)?'niet':/twijfel|doubt|maybe/.test(o)?'twijfel':/goed|good/.test(o)?'goed':'',haak:f2(txt,'Haak','Hook'),redenen:red.slice(0,5),reistijd:f2(txt,'Reistijd','Travel time')};
+};
+const CLOSE=/^((?:met )?(?:vriendelijke|hartelijke|warme|beste) groete?n?|mvg|groeten|groetjes|tot snel|tot binnenkort|met dank|dank u|alvast bedankt|kind regards|best regards|warm regards|yours sincerely|yours faithfully|regards|best wishes|many thanks|thanks|cheers)[,.]?\s*$/i;
+const losGroet=l=>{const nm=P().naam.trim(),s=l.trim();if(!nm||s.length>80||!s.toLowerCase().endsWith(' '+nm.toLowerCase()))return l;const g=s.slice(0,-nm.length).trim();return CLOSE.test(g)||g.toLowerCase()===Z(P().groetX).toLowerCase()?g+'\n'+nm:l};
+const trimMail=m=>{m=m.split('\n').map(losGroet).join('\n').replace(/([^\n])[ \t]*\n?[ \t]*\[PRAKTISCH\]/g,'$1\n\n[PRAKTISCH]').replace(/\[PRAKTISCH\][ \t]*\n?[ \t]*(?=[^\s])/g,'[PRAKTISCH]\n\n');const L=m.replace(/^\s*=== EINDE ===\s*$/gm,'').trim().split('\n');let c=-1;L.forEach((l,i)=>{if(CLOSE.test(l.trim()))c=i});if(c<0)return L.join('\n').trim();
+ let n=c+1;while(n<L.length&&!L[n].trim())n++;if(n>c+1){const l=(L[n]||'').trim();if(l&&l.length<=45&&!/[.!?:]$/.test(l))L.splice(c+1,n-c-1)}
+ let e=c;for(let i=c+1;i<L.length&&i<=c+3;i++){const l=L[i].trim();if(!l||/[!?]$/.test(l)||l.length>45)break;e=i}return L.slice(0,e+1).join('\n').trim()};
+const fromParts=parts=>{
+ const r={bedrijf:'',oordeel:'',haak:'',redenen:[],reistijd:'',onderwerp:'',mail:''};
+ parts.forEach(p=>{if(p.key==='ANALYSE'||p.key==='ANALYSIS')Object.assign(r,anaParse(p.body));else if(p.key==='ONDERWERP'||p.key==='SUBJECT')r.onderwerp=p.body.split('\n')[0].replace(/^(onderwerp|subject)\s*:\s*/i,'').trim();else if(p.key==='MAIL'||p.key==='E-MAIL'||p.key==='EMAIL')r.mail=trimMail(p.body)});
+ return r;
+};
+const parseOne=raw=>{
+ const t=clean(raw);if(!t)return null;
+ const parts=blocks(t);let r=fromParts(parts);
+ if(!r.mail){
+  let rest=t.replace(/^\s*=== EINDE ===\s*$/gm,'');const s=rest.match(/^[ \t]*(onderwerp|subject)[ \t]*(?::\s*|\n\s*(?!(?:beste|geachte|dag|hallo|hey|hoi|goede\w+|dear|hi|hello)\b))(\S.*)$/im);
+  if(s){r.onderwerp=r.onderwerp||s[2].trim();rest=rest.slice(rest.indexOf(s[0])+s[0].length)}
+  const g=rest.search(/^(Beste|Geachte|Dag|Hallo|Hey|Hoi|Goedemorgen|Goedemiddag|Goedendag|Dear|Hi|Hello)\b/m);if(g<0)return null;
+  r.mail=trimMail(rest.slice(g));
+ }
+ return r.mail?r:null;
+};
+const tableToChunks=t=>{
+ const rows=t.split('\n').filter(l=>/^\s*\|.*\|\s*$/.test(l)&&!/^\s*\|[\s:|-]+\|\s*$/.test(l)).map(l=>l.trim().replace(/^\||\|$/g,'').split('|').map(c=>c.trim()));
+ if(rows.length<2)return[];const h=rows[0].map(c=>c.toLowerCase());
+ const col=re=>h.findIndex(c=>re.test(c));const ix={Naam:col(/naam|bedrijf|name|company/),Plaats:col(/plaats|locatie|stad|gemeente|city|location/),Website:col(/web|site|url/),'E-mail':col(/mail/),Soort:col(/soort|type/),Info:col(/info|beschrijving|waarom|over|description/)};
+ return rows.slice(1).map(r=>Object.entries(ix).filter(([k,i])=>i>=0&&r[i]).map(([k,i])=>k+': '+r[i]).join('\n'));
+};
+const parseList=raw=>{
+ const t=clean(raw);let chunks=blocks(t).filter(p=>p.key==='BEDRIJF').map(p=>p.body);
+ if(!chunks.length)chunks=tableToChunks(t);
+ if(!chunks.length)chunks=t.split(/\n(?=[ \t\-*•]*(?:\d+[.)][ \t]*)?naam[ \t]*:)/i).reduce((a,c)=>{const n=a.length-1;if(n<0||/\binfo[ \t]*:/i.test(c)||/\n\s*$/.test(a[n]))a.push(c);else a[n]+='\n'+c;return a},[]);
+ const keys=['Naam','Plaats','Website','E-mail','Email','Soort','Reistijd','Info'];
+ const uit=chunks.map(losBedr).map(c=>{
+  const get=k=>field(c,k);
+  let info='';const im=c.match(/^[ \t\-*]*Info\s*:\s*([\s\S]*)$/im);if(im)info=im[1].replace(new RegExp('^[ \\t\\-*]*('+keys.join('|')+')\\s*:.*$','gim'),'').trim();
+  if(/\n\s*\+\d+$/.test(info))info=info.replace(/\n\s*\+\d+$/,'').replace(/\n\s*\n[^\n]{1,60}$/,m=>/[.!?]$/.test(m)?m:'').trim();
+  const mail=(get('E-mail')||get('Email')).match(/[^\s<>()[\]"',;:?=%/\\@]+@[\p{L}\p{N}.-]+\.[a-z]{2,}/iu);
+  return{naam:get('Naam'),plaats:get('Plaats'),web:get('Website').split(/[\s(<]/)[0],mail:mail?mail[0]:'',soort:/vacature/i.test(get('Soort'))?'vacature':'spontaan',aan:'algemeen',pnaam:'',min:minuten(get('Reistijd')),info};
+ });
+ uit.forEach((b,i)=>{const na=uit[i+1];if(!na||!na.naam)return;const L=b.info.split('\n');if(L.length>1&&L[L.length-1].replace(/^[\s\-*•\d.)]+/,'').trim().toLowerCase()===na.naam.toLowerCase())b.info=L.slice(0,-1).join('\n').trim()});
+ return uit.filter(b=>b.naam&&b.info);
+};
+
+const copy=async(txt,fall,msg,okTxt)=>{
+ try{await navigator.clipboard.writeText(txt);fall.hidden=true;if(msg)say(msg,okTxt,'ok');return true}
+ catch(e){fall.hidden=false;fall.value=txt;fall.focus();fall.select();if(msg)say(msg,'Je browser blokkeerde het kopiëren. De tekst staat in het vak en is geselecteerd: gebruik Ctrl+C.','err');return false}
+};
+document.querySelectorAll('[data-copy]').forEach(b=>b.addEventListener('click',async()=>{
+ const t=$(b.dataset.copy),note=b.closest('.sheet').querySelector('.note');
+ if(b.dataset.copy==='body'&&puurVb()){note.textContent=VBNOTE;return}
+ if(!t.value.trim()){note.textContent='Er staat nog niets om te kopiëren.';return}
+ const nog=b.dataset.copy==='body'?openTxt():'';
+ try{await navigator.clipboard.writeText(t.value);note.textContent='Gekopieerd.'+(nog?' Let op: vul eerst nog in: '+nog:'')}catch(e){t.focus();t.select();note.textContent='Kopiëren geblokkeerd. De tekst is geselecteerd: gebruik Ctrl+C.'+(nog?' Let op: vul eerst nog in: '+nog:'')}
+ if(nog)note.scrollIntoView({block:'nearest'})
+}));
+
+let sample=null;
+(async()=>{try{sample=await window.claude?.use?.('sample')}catch(e){sample=null}if(sample)document.querySelectorAll('.claudeOnly').forEach(x=>x.hidden=false)})();
+const errTxt=e=>e&&e.code==='rate_limited'?'Even te veel vragen na elkaar. Probeer binnen een minuut opnieuw, of gebruik de kopieer-manier.':e&&e.code==='not_granted'?'Je gaf geen toestemming om Claude te gebruiken. Gebruik de kopieer-manier.':'Claude lukte niet. Gebruik de kopieer-manier hierboven.';
+const ask=async q=>{const r=await sample(q,{modelTier:'default'});return r&&r.text?r.text:''};
+
+const EX={bnaam:'',bplaats:'',soort:'spontaan',aan:'algemeen',mail:'',pnaam:'',btxt:'',bron:'site',bronX:''};
+const BEDR=Object.keys(EX);
+const een=store.get('sz-een'),saved1=een&&typeof een==='object'?een:null;
+BEDR.forEach(k=>$(k).value=(saved1&&saved1.b&&saved1.b[k]!=null)?saved1.b[k]:EX[k]);syncChip('bron');
+if(saved1&&saved1.lang==='en'){const g=$('bForm').querySelector('.seg');g.dataset.lang='en';g.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',String(x.dataset.v==='en')))}
+$('in1').value=store.get('sz-plak')||'';
+$('soort').addEventListener('input',()=>{const v=$('soort').value,b=$('bron').value;if(v==='vacature'&&b==='site')$('bron').value='vacature';if(v==='spontaan'&&b==='vacature')$('bron').value='site';syncChip('bron')});
+const togglePersoon=()=>{$('pWrap').hidden=$('aan').value!=='persoon'};
+$('aan').addEventListener('input',togglePersoon);togglePersoon();
+let lastMail=$('mail').value;$('mail').addEventListener('input',()=>{if(!$('to').value||$('to').value===lastMail){$('to').value=$('mail').value;setOpen()}lastMail=$('mail').value});
+const B1=()=>({naam:$('bnaam').value.trim(),plaats:$('bplaats').value.trim(),soort:$('soort').value,aan:$('aan').value,pnaam:$('pnaam').value.trim(),info:$('btxt').value.trim(),bron:$('bron').value,bronX:$('bronX').value});
+const EXOUT={bedrijf:'Een bureau dat blogs, podcasts en video maakt voor andere bedrijven, zodat die meer klanten bereiken.',oordeel:'goed',haak:'Hun podcast voor een bakkerij',redenen:['Echt marketingwerk: blogs, nieuwsbrieven en video','Binnen de reistijd','Tip: zoek de naam van de juiste persoon, dan kan je die persoonlijk aanspreken.'],reistijd:'Ongeveer 25 minuten (schatting)',onderwerp:'Stage content marketing vanaf februari',mail:'Beste team van Contentbureau Voorbeeld\n\nJullie podcast voor een lokale bakkerij haalde al 8.000 luisterbeurten. Ik ben Lotte Peeters, tweedejaars marketing, en ik zoek een stageplaats van 10 weken vanaf februari. Op jullie site zag ik geen vacature, dus ik stuur zelf een mail.\n\nZo een project wil ik graag van dichtbij meemaken, van het eerste idee tot de cijfers achteraf.\n\nOp school maakten we met de groep een communicatieplan, een website en een mailing voor een stadswandeling. Daarmee haalden we 120 inschrijvingen.\n\nJullie schrijven de eerste versie van elke blog met AI. Daar wil ik graag in meedraaien, want ik gebruik het zelf elke week.\n\nPraktische info over mijn stage:\n- Periode: 10 weken tussen 1 februari en 30 april 2027\n- Dagen: voltijds\n- Mijn school regelt de stageovereenkomst en de verzekering.\n\nMijn cv en de stagefiche van school zitten in de bijlage.\n\nMag ik eens langskomen voor een gesprek?\n\nMet vriendelijke groeten\nLotte Peeters'};
+const EXIN={p:{naam:'Lotte Peeters',opl:'marketing',leer:'',proj:'Mailing: 120 inschrijvingen',stDoc:'ja',stDocNaam:'stagefiche'},b:{naam:'Contentbureau Voorbeeld',plaats:'',aan:'algemeen',pnaam:'',info:'Onze podcast voor een lokale bakkerij haalde al 8.000 luisterbeurten.'}};
+const ACT0=$('actNote').textContent,VBNOTE='Dit is het voorbeeld. Maak eerst je eigen mail.';
+const badgeTxt={goed:'Past goed',twijfel:'Twijfel',niet:'Past niet'};
+const mailto=(to,s,b)=>'mailto:'+encodeURIComponent(String(to||'').trim()).replace(/%40/g,'@').replace(/%2C/g,',')+'?subject='+encodeURIComponent(s||'')+'&body='+encodeURIComponent(b||'');
+const setOpen=()=>{$('open').href=mailto($('to').value,$('subj').value,$('body').value)};
+let mailVoor='',vink={};
+const isVb=()=>!$('exNote').hidden;
+const puurVb=()=>isVb()&&$('body').value===EXOUT.mail;
+const eigenMail=()=>!isVb()&&!!Z($('body').value);
+const eenNu=()=>{const b={};BEDR.forEach(k=>b[k]=$(k).value);return{b,lang:langOf($('bForm')),voor:mailVoor,vink,r:{bedrijf:$('wat').textContent,oordeel:$('badge').dataset.o,haak:$('haak').textContent,redenen:[...$('redenen').children].map(li=>li.textContent),reistijd:$('reisTxt').textContent,onderwerp:$('subj').value,mail:$('body').value,to:$('to').value},ex:isVb()}};
+const save1=()=>store.set('sz-een',eenNu());
+const render=(r,isEx)=>{
+ const o=badgeTxt[r.oordeel]?r.oordeel:'';
+ $('badge').textContent=o?badgeTxt[o]:'Geen oordeel';$('badge').dataset.o=o;
+ $('haak').textContent=Z(r.haak).replace(/\.$/,'');$('haakW').hidden=!Z(r.haak);$('wat').textContent=r.bedrijf||'';$('watBox').hidden=!r.bedrijf;
+ const ul=$('redenen');ul.textContent='';(Array.isArray(r.redenen)?r.redenen:[]).forEach(t=>ul.appendChild(el('li','',String(t))));
+ $('reisTxt').textContent=r.reistijd||'Niet vermeld.';
+ if(!isEx||!$('to').value)$('to').value=$('mail').value;
+ $('subj').value=r.onderwerp||'';$('body').value=r.mail||'';$('exNote').hidden=!isEx;$('uit').classList.toggle('isVb',!!isEx);
+ $('h-mail').textContent=isEx?'Zo ziet je mail eruit':'Je mail is klaar';$('actNote').textContent=ACT0;setOpen();
+};
+
+const plat=s=>String(s||'').replace(/[‘’]/g,"'").replace(/[“”]/g,'"').replace(/\s+/g,' ').toLowerCase();
+const LET=/[\p{L}\p{N}]/u;
+const staatIn=(stuk,bron)=>{const s=plat(stuk).trim(),b=plat(bron);if(!s)return false;for(let i=b.indexOf(s);i>=0;i=b.indexOf(s,i+1))if(!(i&&LET.test(b[i-1]))&&!(b[i+s.length]&&LET.test(b[i+s.length])))return true;return false};
+const KLEIN=new Set('aan al als altijd bij daar dan dat de deze die dit door een elk elke en er graag haar heb hebben hem het hier hij hoe hun ik in is jij jou jouw jullie kan kunnen maar maken maakt maakte maakten meer met mij mijn moet na naar niet nog of om ons onze ook op over staat te tot tussen u uit uw van veel via voor vooral waar wat we wel werd werk werken werkt wij wil worden wordt zijn zij zich ze zo zoals a an and are as at for from have i in is my of on our that the their they this to we with you your'.split(' '));
+const woorden=(t,van,tot)=>[...t.slice(van,tot).matchAll(/[\p{L}\p{N}]+(?:[.,'’\-&/][\p{L}\p{N}]+)*[%€]?/gu)].map(m=>({a:van+m.index,b:van+m.index+m[0].length,w:m[0]}));
+const zoekStuk=(mail,stukken,bron,ook,tel)=>{
+ let best=null;
+ stukken.forEach(([van,tot])=>{const W=woorden(mail,van,tot);
+  for(let i=0;i<W.length;i++){let j=i-1;while(j+1<W.length&&staatIn(mail.slice(W[i].a,W[j+1].b),bron))j++;
+   let x=i,y=j;while(x<=y&&KLEIN.has(W[x].w.toLowerCase()))x++;while(y>=x&&KLEIN.has(W[y].w.toLowerCase()))y--;
+   if(x>y)continue;const r=W.slice(x,y+1);
+   const inhoud=r.filter(o=>!KLEIN.has(o.w.toLowerCase())&&(o.w.length>3||/\d/.test(o.w))&&!staatIn(o.w,tel)).length;
+   const cijfer=r.some(o=>/\d/.test(o.w)&&(o.w.replace(/\D/g,'').length>2||/[%€]/.test(o.w))),getal=r.some(o=>/\d/.test(o.w));
+   if(!(inhoud>1||cijfer))continue;
+   const stuk=mail.slice(W[x].a,W[y].b);if(staatIn(stuk,ook))continue;
+   const p=inhoud*2+(cijfer?4:getal?2:0)+(y-x)*.1;if(!best||p>best.p)best={a:W[x].a,b:W[y].b,p}}});
+ return best};
+const CHECKS={naam:'De naam is juist gespeld',feit:'Dit staat echt op hun site',zelf:'Dit heb ik echt gedaan',bijlage:'Mijn cv zit erbij',eigen:'Minstens één zin schreef ik zelf. Een mail recht uit een AI valt op.'};
+const vindStukken=(m,p,b)=>{
+ const L=[];let o=0;m.split('\n').forEach(l=>{L.push([o,o+l.length,l]);o+=l.length+1});
+ let g=-1;L.forEach((x,i)=>{if(CLOSE.test(x[2].trim()))g=i});
+ const eerste=L.find(x=>x[2].trim()),eind=g<0?L.length:g;
+ const lijf=L.slice(0,eind).filter(x=>x!==eerste&&x[2].trim()&&!/^\s*[-*•]\s/.test(x[2])&&!/:\s*$/.test(x[2])).map(x=>[x[0],x[1]]);
+ const uit={},wie=p.naam+' '+b.naam+' '+b.plaats+' '+p.opl;
+ if(eerste&&b.aan==='persoon'&&b.pnaam){const W=woorden(m,eerste[0],eerste[1]);for(let i=0;i<W.length&&!uit.naam;i++)for(let j=W.length-1;j>=i;j--){const s=m.slice(W[i].a,W[j].b);if(s.length>1&&staatIn(s,b.pnaam)&&!/^(de|van|der|den|heer|meneer|mevrouw|mr|ms)$/i.test(s)){uit.naam={a:W[i].a,b:W[j].b};break}}}
+ else if(b.aan!=='persoon'&&b.naam){for(const[x,y]of[eerste?[eerste[0],eerste[1]]:[0,0],...lijf]){const W=woorden(m,x,y);for(let i=0;i<W.length&&!uit.naam;i++)for(let j=i;j<W.length;j++)if(plat(m.slice(W[i].a,W[j].b))===plat(b.naam).trim()){uit.naam={a:W[i].a,b:W[j].b};break}if(uit.naam)break}}
+ uit.feit=zoekStuk(m,lijf,b.info,[p.proj,p.leer,p.opl].join('\n'),wie);
+ uit.zelf=zoekStuk(m,lijf,p.proj,b.info,wie);
+ const doc=p.stDoc==='ja'?Z(p.stDocNaam):'',zin='het cv en '+(doc?'de '+doc+' van school':'de info van school over de stage');
+ for(const[x,y]of lijf){const s=m.slice(x,y),c=s.search(/\bcv\b/i);if(c<0)continue;let e=c+2;if(p.stDoc==='ja'){const W=woorden(m,x+c,y);for(const w of W)if(staatIn(m.slice(x+c,w.b),zin))e=w.b-x;else break;if(doc&&staatIn(doc,s.slice(c,e)))e=c+plat(s.slice(c,e)).lastIndexOf(plat(doc).trim())+Z(doc).length}
+  uit.bijlage={a:x+c,b:x+e};break}
+ const klaar=[];['naam','feit','zelf','bijlage'].forEach(k=>{const r=uit[k];if(r&&!klaar.some(q=>r.a<q.b&&q.a<r.b))klaar.push({k,a:r.a,b:r.b})});
+ return klaar.sort((x,y)=>x.a-y.a)};
+const checkTxt=(k,p,b)=>k==='naam'&&b.aan!=='persoon'?'De naam van het bedrijf klopt':k==='bijlage'&&p.stDoc==='ja'?'Beide bijlagen zitten erbij':CHECKS[k];
+const losTxt=(k,p,b)=>k==='feit'?'Wat ik over het bedrijf schrijf, staat echt op hun site':k==='zelf'?'Wat ik over mezelf schrijf, heb ik echt gedaan':k==='naam'&&b.aan==='persoon'?'De naam van de contactpersoon is juist gespeld':checkTxt(k,p,b);
+const LI={};Object.keys(CHECKS).forEach(k=>{const li=el('li'),lab=el('label'),i=el('input');i.type='checkbox';i.dataset.check=k;i.addEventListener('change',()=>{vink[k]=i.checked;save1()});lab.append(i,el('span'));li.append(lab);LI[k]=li});
+const TEL=['','het rode stuk','de twee rode stukken','de drie rode stukken','de vier rode stukken'];
+const smal=matchMedia('(max-width:899px)');
+const naamLet=()=>{const oud=Z(mailVoor),nieuw=Z($('bnaam').value),m=$('body').value;
+ const fout=eigenMail()&&oud&&nieuw&&plat(oud)!==plat(nieuw)&&!(staatIn(nieuw,m)&&!staatIn(oud,m));
+ const t=fout?'Let op: deze mail is geschreven voor '+oud+', maar bij Bedrijf staat nu '+nieuw+'. Kijk de naam in je mail na, of maak een nieuwe mail.':'';
+ const L=$('naamLet');L.hidden=!t;if(L.firstElementChild.textContent!==t)L.firstElementChild.textContent=t};
+$('naamOk').addEventListener('click',()=>{mailVoor=Z($('bnaam').value);save1();tekenMail();const h=$('h-mail');h.tabIndex=-1;h.focus({preventScroll:true})});
+const OPEN=/\[[^\[\]\n]{1,80}\]/g;
+const openStukken=m=>[...m.matchAll(OPEN)].map(x=>({a:x.index,b:x.index+x[0].length,t:x[0]}));
+const openTxt=()=>openStukken($('body').value).map(x=>x.t).join(' ');
+const openLi=el('li','openLet');openLi.append(el('span'));
+const tekenMail=()=>{
+ naamLet();
+ const post=$('post'),m=$('body').value,sp=$('spiegel'),{p,b}=isVb()?EXIN:{p:P(),b:B1()},G=openStukken(m),S=vindStukken(m,p,b).filter(s=>!G.some(g=>s.a<g.b&&g.a<s.b)),T=[...S,...G].sort((x,y)=>x.a-y.a);
+ if(!G.length)openLi.remove();else{openLi.firstChild.textContent='Vul dit zelf aan: '+G.map(g=>g.t).join(' ');if($('checksLos').firstChild!==openLi)$('checksLos').prepend(openLi)}
+ $('kijk').textContent=S.length?'Kijk '+TEL[S.length]+' na.':'Kijk je mail goed na.';
+ const zet=(ul,li)=>{if(li.parentNode!==ul)ul.append(li)};
+ Object.keys(CHECKS).forEach(k=>{const s=S.find(x=>x.k===k);LI[k].querySelector('span').textContent=s?checkTxt(k,p,b):losTxt(k,p,b);LI[k].querySelector('input').checked=!!vink[k];if(!s)LI[k].style.top='';zet($(s?'checks':'checksLos'),LI[k])});
+ const rang=(ul,ks)=>{const nu=[...ul.children];if(ks.some((k,i)=>nu[i]!==LI[k])&&!ul.contains(document.activeElement))ks.forEach(k=>ul.append(LI[k]))};
+ rang($('checks'),S.map(s=>s.k));rang($('checksLos'),Object.keys(CHECKS).filter(k=>!S.some(s=>s.k===k)));
+ $('checks').hidden=!S.length;
+ const sub=$('subj');sub.style.height='auto';if(sub.scrollHeight)sub.style.height=sub.scrollHeight+'px';
+ const tussen=smal.matches&&!post.classList.contains('typ');
+ sp.textContent='';let o=0,wacht=[],extra=0;const gat=[];
+ const balk=()=>{wacht.forEach(s=>{const h=LI[s.k].offsetHeight,g=el('div');g.style.height=h+'px';sp.append(g);gat.push([s,g]);extra+=h});wacht=[]};
+ m.split('\n').forEach(l=>{const e=o+l.length,d=el('div');d.dataset.o=o;
+  if(!l.trim()&&wacht.length&&tussen){d.style.height='14px';d.style.overflow='hidden';sp.append(d);balk();const n=el('div');n.style.height='14px';sp.append(n);o=e+1;return}
+  let i=o;T.filter(s=>s.a>=o&&s.b<=e).forEach(s=>{d.append(m.slice(i,s.a));const r=el('span','rd',m.slice(s.a,s.b));s.el=r;d.append(r);i=s.b;if(s.k)wacht.push(s)});
+  d.append(m.slice(i,e)||(i===o?'\u200b':''));sp.append(d);o=e+1});
+ if(tussen)balk();else if(smal.matches)sp.style.minHeight=(+sp.dataset.h||0)+'px';
+ if(tussen){sp.style.minHeight='';sp.dataset.h=sp.offsetHeight}else if(!smal.matches)sp.style.minHeight='';
+ const top=post.getBoundingClientRect().top;post.style.minHeight='';
+ if(tussen)gat.forEach(([s,g])=>LI[s.k].style.top=g.getBoundingClientRect().top-top+'px');
+ else if(!smal.matches){let vorige=70;S.forEach(s=>{if(!s.el)return;const r=s.el.getClientRects()[0];if(!r)return;const y=Math.max(r.top+r.height/2-top-22,vorige);LI[s.k].style.top=y+'px';vorige=y+LI[s.k].offsetHeight+4});post.style.minHeight=S.length?vorige+20+'px':''}
+};
+$('spiegel').addEventListener('click',e=>{const d=document,r=d.caretPositionFromPoint?d.caretPositionFromPoint(e.clientX,e.clientY):null,q=!r&&d.caretRangeFromPoint?d.caretRangeFromPoint(e.clientX,e.clientY):null;
+ const n=r?r.offsetNode:q&&q.startContainer,k=r?r.offset:q&&q.startOffset;let pos=$('body').value.length;
+ const rij=n&&(n.nodeType===3?n.parentElement:n).closest('[data-o]');if(rij){const x=d.createRange();x.setStart(rij,0);x.setEnd(n,k);pos=+rij.dataset.o+x.toString().replace(/\u200b/g,'').length}
+ $('body').focus({preventScroll:true});$('body').setSelectionRange(pos,pos)});
+$('body').addEventListener('focus',()=>{$('post').classList.add('typ');tekenMail()});
+$('body').addEventListener('blur',()=>{$('post').classList.remove('typ');tekenMail()});
+let breed=0;new ResizeObserver(()=>{const w=$('post').offsetWidth;if(w!==breed){breed=w;tekenMail()}}).observe($('post'));
+if(document.fonts)document.fonts.ready.then(()=>tekenMail());
+
+$('vbToon').addEventListener('click',()=>{const o=$('uit').classList.toggle('open');$('vbToon').setAttribute('aria-expanded',o);$('vbToon').textContent=o?'Verberg het voorbeeld':'Toon een voorbeeld van een mail';tekenMail()});
+if(saved1&&saved1.r&&typeof saved1.r.mail==='string'&&saved1.r.mail){render(saved1.r,saved1.ex);$('to').value=typeof saved1.r.to==='string'?saved1.r.to:$('mail').value;setOpen();mailVoor=typeof saved1.voor==='string'?saved1.voor:B1().naam;vink=saved1.vink&&typeof saved1.vink==='object'?saved1.vink:{}}else render(EXOUT,true);
+const leegMail=()=>{mailVoor='';vink={};$('to').value='';render(EXOUT,true);save1();tekenMail()};
+const bewaard1=store.get('sz-vorige');
+let bewaarde=(Array.isArray(bewaard1)?bewaard1:[bewaard1]).filter(v=>v&&v.een&&v.een.b&&v.een.r);
+const vanWie=v=>String(v.een.voor||v.een.b.bnaam||'').toLowerCase();
+const heeftMail=v=>!!Z(v.een.r.mail)&&!(v.een.ex&&v.een.r.mail===EXOUT.mail);
+const vanPlek=naam=>{const i=bewaarde.findIndex(v=>vanWie(v)===naam&&heeftMail(v));return i<0?bewaarde.findIndex(v=>vanWie(v)===naam):i};
+const eigenWerk=()=>!puurVb()&&!!Z($('body').value)||!!Z($('in1').value);
+const toonVorige=()=>{const L=$('vorige');L.textContent='';L.hidden=!bewaarde.length;
+ bewaarde.forEach((v,i)=>{const wie=Z(v.een.voor)||Z(v.een.b.bnaam),p=el('p','note'),k=el('button','linkbtn','Zet terug');
+  k.type='button';k.dataset.i=i;if(!i)k.id='vorigeTerug';if(wie)k.setAttribute('aria-label','Zet terug: je werk voor '+wie);
+  p.append(el('span','',!wie?'Je vorige mail is bewaard.':heeftMail(v)?'Je werk voor '+wie+' is bewaard.':'Je werk voor '+wie+' is bewaard (nog geen mail).'),' ',k);L.append(p)})};
+const zetVorige=v=>{if(v){const w=vanWie(v);bewaarde=[v,...bewaarde.filter(x=>!w||vanWie(x)!==w||heeftMail(x)&&x.een.r.mail!==v.een.r.mail)].slice(0,10)}store.set('sz-vorige',bewaarde);toonVorige()};
+const nu1=()=>{const een=eenNu();if(mailVoor)een.b.bnaam=mailVoor;return{een,plak:$('in1').value}};
+const bewaarVorige=()=>{if(eigenWerk())zetVorige(nu1())};
+const terug=i=>{const v=bewaarde[i];if(!v)return;const{een,plak}=v,nu=eigenWerk()||Z($('btxt').value)?nu1():null;
+ bewaarde.splice(i,1);
+ BEDR.forEach(k=>$(k).value=een.b[k]!=null?een.b[k]:EX[k]);syncChip('bron');togglePersoon();lastMail=$('mail').value;
+ const g=$('bForm').querySelector('.seg');g.dataset.lang=een.lang==='en'?'en':'nl';g.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',String(x.dataset.v===g.dataset.lang)));
+ render(een.r,een.ex);$('to').value=typeof een.r.to==='string'?een.r.to:$('mail').value;setOpen();mailVoor=String(een.voor||'');vink=een.vink&&typeof een.vink==='object'?een.vink:{};
+ $('in1').value=String(plak||'');store.set('sz-plak',$('in1').value);plakKnop();save1();zetVorige(nu);say(st1,'');drawZin();if(wiz.on)wizGo(eigenMail()?6:4);else tekenMail()};
+$('vorige').addEventListener('click',e=>{const k=e.target.closest('button');if(k)terug(+k.dataset.i)});
+toonVorige();
+$('subj').addEventListener('input',()=>{const s=$('subj');if(/\n/.test(s.value))s.value=s.value.replace(/\s*\n\s*/g,' ')});
+$('subj').addEventListener('keydown',e=>{if(e.key==='Enter')e.preventDefault()});
+['to','subj','body'].forEach(k=>$(k).addEventListener('input',()=>{setOpen();save1();tekenMail()}));
+BEDR.forEach(k=>$(k).addEventListener('input',()=>{save1();drawZin();tekenMail()}));
+const plakKnop=()=>{$('go1').classList.toggle('main',!!Z($('in1').value));drawZin()};
+$('in1').addEventListener('input',()=>{store.set('sz-plak',$('in1').value);plakKnop()});
+const st1=$('status');
+const zeg1=(plek,txt,kind)=>{document.querySelector('[data-plek="'+plek+'"]').append(st1);say(st1,txt,kind)};
+const need1=plek=>{const b=B1();if(!b.naam||!b.info){zeg1(plek,'Vul minstens de bedrijfsnaam en de info over het bedrijf in.','err');return null}return b};
+const vraag1=()=>{const b=need1(5);if(!b)return null;zeg1(5,'');return needProf(st1)?promptEen(b,langOf($('bForm'))):null};
+$('cp1').addEventListener('click',()=>{const q=vraag1();if(q)copy(q,$('cpFall1'),st1,'Gekopieerd. Plak het in een gratis AI.')});
+$('cpGo').addEventListener('click',()=>{const q=vraag1();if(!q)return;copy(q,$('cpFall1'),st1,'Gekopieerd en ChatGPT geopend. Plak het daar met Ctrl+V (op gsm: lang drukken, Plakken), verstuur, en plak het antwoord hieronder.');window.open('https://chatgpt.com/','_blank','noopener')});
+$('aiDeel').querySelectorAll('.ais a').forEach(a=>a.addEventListener('click',e=>{const q=vraag1();if(!q){e.preventDefault();return}copy(q,$('cpFall1'),st1,'Gekopieerd en '+a.textContent+' geopend. Plak het daar, verstuur, en plak het antwoord hieronder.')}));
+const TIPNAAM='Tip: zoek de naam van de juiste persoon, dan kan je die persoonlijk aanspreken.';
+const tidy=r=>{let m=String(r.mail||'');m=m.replace(/^([ \t]*(?:beste|geachte|dag|hallo|hey|hoi|goedemorgen|goedemiddag|goedendag|dear|hi|hello)\b[^\n]*?)[ \t]*,[ \t]*$/im,'$1');m=m.split('\n').map(l=>CLOSE.test(l.trim())?l.replace(/[ \t]*,[ \t]*$/,''):l).join('\n');r.mail=m;if(r.onderwerp)r.onderwerp=r.onderwerp.charAt(0).toUpperCase()+r.onderwerp.slice(1);r.redenen=(r.redenen||[]).filter(x=>!/^tip:\s*zoek de naam/i.test(String(x)));if(B1().aan==='algemeen')r.redenen.push(TIPNAAM);return r};
+const addNaam=m=>{const nm=P().naam.trim(),L=m.split('\n');let c=-1;L.forEach((l,i)=>{if(CLOSE.test(l.trim()))c=i});if(!nm||c<0||L.slice(c+1).join(' ').toLowerCase().includes(nm.split(/\s+/)[0].toLowerCase()))return m;L.splice(c+1,0,nm);return L.join('\n')};
+const use1=r=>{tidy(r);r.mail=addNaam(r.mail);r.mail=addSig(insertSt(r.mail,langOf($('bForm'))));
+ if(eigenMail()&&mailVoor&&B1().naam&&mailVoor.toLowerCase()!==B1().naam.toLowerCase())zetVorige({een:nu1().een,plak:''});
+ mailVoor=B1().naam;vink={};render(r,false);save1();
+ list.forEach(x=>{if(mailVoor&&x.naam.toLowerCase()===mailVoor.toLowerCase())x.done=true});saveL();drawFound();$('in1').value='';store.set('sz-plak','');plakKnop();const okSt=hasSt(P());
+ if(wiz.on)wizGo(6);else{tekenMail();if(innerWidth<900)$('ana').scrollIntoView({behavior:'smooth'})}
+ if(!okSt)zeg1(6,'Klaar, maar je stage-info ontbreekt. Bedrijven willen weten wanneer en welke dagen. Vul ze in bij je profiel, of kies "Weet ik nog niet".','warn');else zeg1(6,wiz.on?'':'Klaar. Lees de mail na, pas aan waar nodig en verstuur.','ok')};
+$('go1').addEventListener('click',()=>{const r=parseOne($('in1').value);if(!r){zeg1('5b','Ik vond geen mail in wat je plakte. Plak het volledige antwoord van de AI.','err');return}use1(r)});
+const run=async()=>{
+ const q=vraag1();if(!q||!sample)return;
+ const btn=$('run');btn.disabled=true;btn.textContent='Claude schrijft...';
+ try{const r=parseOne(await ask(q));if(!r)throw{};use1(r)}
+ catch(e){zeg1(5,errTxt(e),'err')}
+ finally{btn.disabled=false;btn.textContent='Laat Claude het meteen schrijven'}
+};
+$('run').addEventListener('click',run);
+$('bForm').addEventListener('submit',e=>{e.preventDefault();if(wiz.on){if(need1(4))wizGo(5)}else if(sample)run();else zeg1(4,'Klik hieronder op "Kopieer de vraag" en plak die in een gratis AI.')});
+$('open').addEventListener('click',e=>{if(puurVb()){e.preventDefault();$('actNote').textContent=VBNOTE;return}setOpen();const nog=openTxt();$('actNote').textContent=(nog?'Let op: vul eerst nog in: '+nog+' ':'')+($('open').href.length>1900?'Lange mail: sommige mailapps korten hem in. Controleer de tekst, of gebruik Kopieer de mail. ':'')+'Opent er niets? Kopieer de mail en stuur hem naar '+($('to').value||'het bedrijf')+'.'});
+
+const STAT=[['klaar','Klaar om te versturen'],['verstuurd','Verstuurd'],['antwoord','Antwoord'],['gesprek','Gesprek'],['aangenomen','Aangenomen'],['afgewezen','Afgewezen']];
+let rows=store.get('sz-overzicht');
+rows=(Array.isArray(rows)?rows:[]).filter(r=>r&&typeof r==='object'&&r.b);rows.forEach((r,i)=>{r.b=String(r.b);if(!okD(r.d))r.d=ymd(today());if(!STAT.some(x=>x[0]===r.s))r.s='verstuurd';if(r.id==null)r.id='r'+i});
+const saveRows=()=>store.set('sz-overzicht',rows);
+const werkdagen=(from,to)=>{let n=0;const d=new Date(from);while(d<to){d.setDate(d.getDate()+1);const w=d.getDay();if(w&&w<6)n++}return n};
+const late=r=>r.s==='verstuurd'&&werkdagen(parseD(r.d),today())>=3;
+const GETAL=['nul','één','twee','drie','vier','vijf','zes','zeven','acht','negen','tien','elf','twaalf'];
+const getal=n=>GETAL[n]||String(n);
+const meer=(n,een,veel)=>n+' '+(n===1?een:veel);
+const draad=s=>{const ol=el('ol','stappen drie'),n={klaar:0,verstuurd:1,antwoord:2,gesprek:3,aangenomen:3}[s]??1,nee=s==='afgewezen';
+ ol.setAttribute('aria-label','Stand: '+(STAT.find(x=>x[0]===s)||STAT[1])[1]);
+ (nee?['Verstuurd','Nee, geen plaats']:['Verstuurd','Antwoord',s==='aangenomen'?'Aangenomen':'Gesprek']).forEach((t,i)=>ol.append(el('li',nee?(i?'stop':'af'):(i<n?'af':'')+(i===n-1?' eind':''),t)));return ol};
+const staat=r=>{const d=okD(r.d)?fD(r.d,'nl'):'';return {klaar:'Nog niet verstuurd.',verstuurd:late(r)?'Al '+werkdagen(parseD(r.d),today())+' werkdagen geen antwoord. Bel even.':'Verstuurd op '+d+'. Nog even wachten.',antwoord:'Ze antwoordden. Nu jij.',gesprek:'Je mag op gesprek.',aangenomen:'Je hebt er een plaats.',afgewezen:'Bedank hen kort, dan blijft de deur open.'}[r.s]||''};
+let rVoor=String(store.get('sz-antwoord-voor')||'');
+const zetVoor=b=>{rVoor=b;store.set('sz-antwoord-voor',b)};
+const naarAntwoord=(r,doel)=>{if(rVoor.toLowerCase()!==r.b.toLowerCase()){['rp','rin','rx','rBody','cpFallR'].forEach(k=>$(k).value='');$('cpFallR').hidden=true;store.set('sz-antwoord','');say($('rStatus'),'')}zetVoor(r.b);$('rb').value=r.b;setDoel(doel);drawZin();location.hash='antwoorden'};
+const openRij=new Set();
+let weg=null;const toonWeg=()=>{$('ovWeg').hidden=!weg;$('ovWeg').firstElementChild.textContent=weg?weg.r.b+' is verwijderd.':''};
+$('ovTerug').addEventListener('click',()=>{if(!weg)return;const{r,i}=weg;weg=null;rows.splice(i,0,r);saveRows();toonWeg();drawRows();naarRij(r)});
+const telRijen=()=>{
+ const n=s=>rows.filter(r=>r.s===s).length,lt=rows.filter(late).length;
+ $('navN').hidden=!lt;$('navN').textContent=lt;
+ const leeg=!rows.length;$('ovLeeg').hidden=!leeg;$('stats').hidden=$('ovTabel').hidden=$('ovNieuw').hidden=leeg;$('ovUitleg').hidden=!leeg;
+ const doen=[[n('antwoord'),'te bevestigen'],[lt,'om te bellen'],[n('klaar'),'te versturen']].filter(x=>x[0]).map(x=>getal(x[0])+' '+x[1]).join(', ');
+ $('h-ov').textContent=leeg?'Nog niets verstuurd':doen?doen.replace(/^één/,'Eén').replace(/^./,x=>x.toUpperCase()):'Nu niets te doen';
+ $('stats').textContent=meer(rows.length,'bedrijf','bedrijven')+', '+meer(n('gesprek'),'gesprek','gesprekken')+'. Zo ver loopt de draad bij elk bedrijf.';
+ drawList();
+};
+const drawRows=()=>{
+ telRijen();const tb=$('rows');tb.textContent='';
+ [...rows].sort((a,b)=>String(b.d).localeCompare(String(a.d))||b.id-a.id).forEach(r=>{
+  const li=el('li','ov'),wie=el('div'),lijn=el('div'),doe=el('div','doen'),fu=el('button','linkbtn','Antwoord'),del=el('button','linkbtn','Verwijder'),sr=el('span','sr');let knop='',b;
+  const pasAan=()=>{saveRows();boven();telRijen()};
+  const boven=()=>{
+   const L=late(r);wie.textContent='';wie.append(el('h2','',r.b));
+   if(L||!Z(r.n))wie.append(el('p','info'+(L?' flag':''),staat(r)));
+   if(Z(r.n))wie.append(el('p','info',r.n));
+   if(r.p||r.ex)wie.append(el('p','info',[r.p,r.ex&&'voorbeeld'].filter(Boolean).join(', ')));
+   lijn.textContent='';lijn.append(draad(r.s));
+   const act={antwoord:['Bevestigen','bevestigen',1],afgewezen:['Bedanken','bedanken'],klaar:['Is verstuurd']}[r.s]||(L?['Opvolgen','opvolgen',1]:['']);
+   if(act[0]!==knop){knop=act[0];doe.textContent='';if(knop){b=el('button','btn'+(act[2]?' main':''),knop);b.type='button';b.addEventListener('click',()=>{if(act[1]){naarAntwoord(r,act[1]);return}r.s='verstuurd';r.d=ymd(today());saveRows();drawRows();naarRij(r)});doe.append(b)}}
+   if(knop)b.setAttribute('aria-label',knop+': '+r.b);
+   sr.textContent=' '+r.b;fu.setAttribute('aria-label','Antwoord '+r.b);del.setAttribute('aria-label','Verwijder '+r.b);
+  };
+  const pas=el('details','pas'),sm=el('summary','','Aanpassen');sm.append(sr);pas.open=openRij.has(r.id);pas.addEventListener('toggle',()=>pas.open?openRij.add(r.id):openRij.delete(r.id));
+  const velden=el('div','velden'),veld=(naam,x,zet)=>{const w=el('div'),l=el('label','',naam);x.id='ov-'+naam+'-'+String(r.id).replace(/\W/g,'');l.htmlFor=x.id;x.addEventListener('change',()=>{zet();pasAan()});w.append(l,x);velden.append(w);return x};
+  const nm=veld('Bedrijf',el('input','nmIn'),()=>{const oud=r.b;r.b=nm.value.trim()||r.b;nm.value=r.b;if(rVoor===oud)zetVoor(r.b)});nm.value=r.b;
+  const di=veld('Datum',el('input'),()=>{if(di.value)r.d=di.value});di.type='date';di.value=r.d;di.addEventListener('blur',()=>{di.value=r.d});
+  const se=el('select');STAT.forEach(([v,l])=>{const o=el('option','',l);o.value=v;o.selected=v===r.s;se.append(o)});veld('Status',se,()=>{r.s=se.value;if(se.value==='verstuurd'){r.d=ymd(today());di.value=r.d}});
+  const ni=veld('Notitie',el('input'),()=>{r.n=ni.value});ni.value=r.n||'';ni.placeholder='bv. bellen na 14 u.';
+  const onder=el('div','doen');fu.type=del.type='button';
+  fu.addEventListener('click',()=>naarAntwoord(r,late(r)?'opvolgen':r.s==='afgewezen'?'bedanken':'bevestigen'));
+  del.addEventListener('click',()=>{weg={r,i:rows.indexOf(r)};rows=rows.filter(x=>x!==r);saveRows();drawRows();toonWeg();const h=$('h-ov');h.tabIndex=-1;h.focus({preventScroll:true})});
+  onder.append(fu,del);pas.append(sm,velden,onder);boven();li.append(wie,lijn,doe,pas);li.dataset.id=r.id;tb.append(li);
+ });
+};
+const naarRij=r=>{const li=[...$('rows').children].find(x=>x.dataset.id===String(r.id));if(li)li.querySelector('summary').focus()};
+const drawList=()=>{const dl=$('rbList');dl.textContent='';rows.forEach(r=>{const o=el('option');o.value=r.b;dl.appendChild(o)})};
+const staatErin=b=>rows.some(r=>!r.ex&&String(r.b).toLowerCase()===b.toLowerCase());
+const track=(b,p,s)=>{
+ const ex=rows.find(r=>!r.ex&&r.b.toLowerCase()===b.toLowerCase());
+ if(ex&&s==='verstuurd'&&!['klaar','verstuurd'].includes(ex.s))return 'al';
+ if(ex){ex.s=s;if(s==='verstuurd')ex.d=ymd(today());}else rows.push({id:Date.now()+Math.random(),b,p:p||'',d:ymd(today()),s,n:''});
+ saveRows();drawRows();return ex?'bij':'nieuw';
+};
+$('track').addEventListener('click',()=>{const b=$('bnaam').value.trim();if(!b){$('actNote').textContent=puurVb()?VBNOTE:'Vul eerst de naam van het bedrijf in.';return}const hoe=track(b,$('bplaats').value.trim(),'verstuurd');$('actNote').textContent=b+{nieuw:' staat in je overzicht als verstuurd.',bij:' staat nu op verstuurd in je overzicht.',al:' staat al in je overzicht.'}[hoe]});
+$('addRow').addEventListener('click',()=>{const r={id:Date.now(),b:'Nieuw bedrijf',p:'',d:ymd(today()),s:'klaar',n:''};rows.push(r);openRij.add(r.id);saveRows();drawRows();const li=[...$('rows').children].find(x=>x.dataset.id===String(r.id)),f=li&&li.querySelector('.nmIn');if(f){f.focus();f.select()}});
+$('ovNieuw').addEventListener('click',()=>{if(staatErin(B1().naam)){bewaarVorige();BEDR.forEach(k=>$(k).value=EX[k]);syncChip('bron');togglePersoon();lastMail='';$('in1').value='';store.set('sz-plak','');plakKnop();leegMail();drawZin()}if(profVol()){wiz.s=4;wizShow()}});
+drawRows();
+
+const minuten=s=>{s=String(s||'').toLowerCase();const u=s.match(/(\d+)\s*(?:u(?:ur|ren)?\b\.?|u(?=\d))\s*(?:en\s*)?(\d+)?/),m=s.match(/(\d+)\s*(?:min\b|minuten|minuut|minutes)/);return u?+u[1]*60+(+u[2]||(m&&+m[1])||0):m?+m[1]:0};
+const promptZoek=()=>{const p=P();return `Zoek op het web ${$('zN').value} echte bedrijven waar een student stage kan lopen.
+Wat: ${$('zWat').value.trim()||'bedrijven die passen bij de opleiding en wat de student wil leren'}
+Extra wens: ${$('zExtra').value||'geen'}
+Vertrek: ${p.woon}, maximaal ${p.reis} reizen.
+Liever niet: ${p.niet||'niets'}
+Stage: ${stSum(p)||'periode nog niet vast'}. Opleiding: ${p.opl}.
+Regels:
+- Enkel bedrijven die echt bestaan en nog actief zijn. Controleer het op hun eigen website.
+- Bij elk bedrijf een echt mailadres van hun site, liefst een algemeen adres (jobs@, stage@ of info@). Geen persoonlijke adressen van medewerkers. Vind je er geen, laat het leeg. Verzin nooit een mailadres.
+- Info: 3 tot 5 korte zinnen met concrete feiten van hun eigen site of recent nieuws: wat ze doen, een klant, project of cijfer. Geen algemene zinnen.
+- Reistijd: een schatting van de woonplaats van de student tot het bedrijf, in minuten, bijvoorbeeld "25 minuten". Enkel het getal en "minuten". Weet je het niet, laat het leeg.
+Antwoord EXACT in dit formaat, zonder iets ervoor of erna, zonder sterretjes, en herhaal het blok voor elk bedrijf:
+=== BEDRIJF ===
+Naam: ...
+Plaats: ...
+Website: ...
+E-mail: ...
+Soort: spontaan of vacature
+Reistijd: ... minuten
+Info: ...`};
+const zMsg=$('zMsg'),zBij=id=>$(id).closest('.row').after(zMsg);
+const kopZ=m=>{zBij('cpGoZ');return needProf(zMsg)&&(copy(promptZoek(),$('cpFallZ'),zMsg,m),true)};
+$('cpZ').addEventListener('click',()=>kopZ('Gekopieerd. Plak het in ChatGPT of Gemini en zet zoeken aan als dat kan.'));
+$('cpGoZ').addEventListener('click',()=>{if(kopZ('Gekopieerd en ChatGPT geopend. Plak het daar, zet zoeken aan als dat kan, en plak de lijst hieronder.'))window.open('https://chatgpt.com/','_blank','noopener')});
+$('zAis').querySelectorAll('a').forEach(a=>a.addEventListener('click',e=>{if(!kopZ('Gekopieerd en '+a.textContent+' geopend. Plak het daar, en plak de lijst hieronder.'))e.preventDefault()}));
+const lijstKnop=()=>$('readList').classList.toggle('main',!!Z($('lijst').value));$('lijst').addEventListener('input',lijstKnop);
+const bewaard=store.get('sz-lijst');
+let list=(Array.isArray(bewaard)?bewaard:[]).filter(b=>b&&typeof b==='object'&&b.naam&&b.info).map(b=>{const o={...b};['naam','info','plaats','web','mail'].forEach(k=>o[k]=String(o[k]||''));return o});
+const saveL=()=>store.set('sz-lijst',list);
+const webUrl=w=>{w=String(w||'').trim();if(!w)return '';if(!/^https?:\/\//i.test(w))w='https://'+w;try{const u=new URL(w);return /^https?:$/.test(u.protocol)?u.href:''}catch(e){return ''}};
+const drawFound=()=>{
+ const L=$('bList');L.textContent='';const wil=minuten(P().reis);
+ $('lSub').textContent=list.length?meer(list.length,'bedrijf','bedrijven')+'. Kies er een en schrijf een eigen mail.':'Nog geen bedrijven. Laat eerst een AI zoeken.';
+ $('clearList').hidden=$('zLet').hidden=!list.length;
+ list.forEach((b,i)=>{
+  const c=el('article','bc'+(b.done?' done':'')),wie=el('div');
+  wie.append(el('h3','',b.naam),el('p','info',b.info.length>220?b.info.slice(0,220)+'...':b.info),el('p','info',b.mail?'Mail: '+b.mail:'Geen mailadres gevonden. Zoek het op hun site.'));
+  if(b.done)wie.append(el('span','badge','Mail gemaakt'));
+  const ver=el('div','ver'),min=b.min||minuten(b.plaats);
+  if(min&&wil){const lat=el('div','lat'),s=el('i');s.style.width='calc((100% - 8px) * '+Math.min(1,min/wil).toFixed(3)+')';lat.append(s);ver.append(lat)}
+  const pl=el('p');if(b.plaats)pl.append(el('span','pl',b.plaats));if(min&&wil){if(!minuten(b.plaats))pl.append((b.plaats?', ':'')+'ongeveer '+min+' minuten');if(min>wil)pl.append('. Verder dan je wil.')}
+  if(pl.textContent)ver.append(pl);
+  const row=el('div','doen');
+  const del=el('button','linkbtn','Weg');del.type='button';del.setAttribute('aria-label','Weg: haal '+b.naam+' uit de lijst');del.addEventListener('click',()=>{list.splice(i,1);saveL();drawFound()});row.append(del);
+  const u=webUrl(b.web);if(u){const a=el('a','linkbtn','Open hun site');a.href=u;a.target='_blank';a.rel='noopener';row.append(a)}
+  const go=el('button','btn','Schrijf mail');go.type='button';
+  go.addEventListener('click',()=>{
+   const naam=b.naam.toLowerCase();
+   if(vanPlek(naam)>=0&&mailVoor.toLowerCase()!==naam){location.hash='nieuw';terug(vanPlek(naam));return}
+   if(mailVoor.toLowerCase()!==naam)bewaarVorige();
+   if(B1().naam.toLowerCase()!==naam){$('in1').value='';store.set('sz-plak','');plakKnop()}
+   $('bnaam').value=b.naam;$('bplaats').value=b.plaats||'';$('mail').value=b.mail||'';$('soort').value=b.soort||'spontaan';$('aan').value='algemeen';$('pnaam').value='';
+   $('bron').value=b.soort==='vacature'?'vacature':'site';$('bronX').value='';syncChip('bron');togglePersoon();
+   $('btxt').value=b.info;$('to').value=b.mail||'';lastMail=$('mail').value;setOpen();save1();drawZin();
+   if(mailVoor.toLowerCase()!==b.naam.toLowerCase())leegMail();
+   if(profVol()){wiz.s=4;wizShow()}
+   location.hash='nieuw';
+   setTimeout(()=>{zeg1(4,'De info komt van de zoek-AI. Kijk op hun site of het klopt, en plak er liefst nog een stuk van hun site bij.','ok');if(!wiz.on||wiz.s===4)$('btxt').focus()},60);
+  });
+  row.append(go);c.append(wie,ver,row);L.append(c);
+ });
+};
+$('readList').addEventListener('click',()=>{
+ zBij('readList');
+ const l=parseList($('lijst').value);
+ if(!l.length){say(zMsg,'Ik vond geen bedrijven. Elk bedrijf heeft minstens "Naam:" en "Info:" nodig.','err');return}
+ let added=0;l.forEach(b=>{if(!list.some(x=>x.naam.toLowerCase()===b.naam.toLowerCase())){list.push(b);added++}});
+ saveL();drawFound();$('lijst').value='';lijstKnop();
+ say(zMsg,meer(added,'bedrijf','bedrijven')+' ingelezen'+(added<l.length?' ('+(l.length-added)+' stonden er al)':'')+'.','ok');
+ if(innerWidth<900)$('lCard').scrollIntoView({behavior:'smooth'});
+});
+$('clearList').addEventListener('click',()=>{list=[];saveL();drawFound();say(zMsg,'Lijst gewist.','ok')});
+drawFound();
+
+const setDoel=v=>$('doel').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.v===v)));
+$('doel').addEventListener('click',e=>{const b=e.target.closest('button');if(b){setDoel(b.dataset.v);drawZin()}});
+const doel=()=>$('doel').querySelector('[aria-pressed=true]').dataset.v;
+$('rBody').value=store.get('sz-antwoord')||'';
+$('rBody').addEventListener('input',()=>store.set('sz-antwoord',$('rBody').value));
+const drawR=()=>{const b=Z($('rb').value);$('rSub').textContent=b?'Voor '+b+(staatErin(b)?', uit je overzicht.':'.'):'Een kort antwoord, in jouw stijl.';$('rKop').classList.toggle('main',!!Z($('rBody').value));drawZin()};
+['rb','rp','rin','rx','rBody'].forEach(k=>$(k).addEventListener('input',drawR));
+const rVeld=['rp','rin','rx','rBody'];
+$('rb').addEventListener('input',()=>{if(!rVeld.some(k=>Z($(k).value)))zetVoor(Z($('rb').value))});
+$('rb').addEventListener('change',()=>{if(!rVoor)zetVoor(Z($('rb').value))});
+rVeld.forEach(k=>$(k).addEventListener('input',()=>zetVoor(Z($('rb').value))));
+if(Z($('rBody').value)){$('rb').value=rVoor;drawR()}
+const RDOEL={bevestigen:'Bevestig het gesprek, of stel het moment voor dat de student opgeeft. Bedank kort.',verzetten:'Zeg dat het voorgestelde moment niet lukt, met de reden als de student die geeft (kort, zonder details), excuseer kort en vraag of een ander moment past.',bedanken:'Bedank kort en oprecht na de afwijzing. Zeg wat de student het sterkst vond aan het bedrijf als dat gegeven is. Laat de deur open voor later. Geen verwijt, niet smeken.',opvolgen:'Volg beleefd op: de student stuurde een paar werkdagen geleden een sollicitatie zonder antwoord. Vraag of ze de tijd hadden om ernaar te kijken, zeg in één zin waarom dit bedrijf, en bied aan om even te bellen.'};
+const promptR=()=>{const p=P();const t={formeel:'formeel, met "u"',zakelijk:'vriendelijk en zakelijk',los:'los en vriendelijk, met "je"'}[p.toon]||(Z(p.toonX)||'vriendelijk en zakelijk');const gr={mvg:'Met vriendelijke groeten',vg:'Vriendelijke groeten',groetjes:'Groetjes'}[p.groet]||Z(p.groetX)||'Met vriendelijke groeten';return `Je schrijft een kort antwoord op een mail van een bedrijf, voor een student die stage zoekt. Toon: ${t}. Korte, eenvoudige zinnen in je eigen woorden. Geen typische AI-zinnen, geen emoji, geen gedachtestreepjes, geen uitroeptekens. Verzin niets.
+Doel: ${RDOEL[doel()]}
+Hou het kort: 3 tot 6 zinnen. Beantwoord elke vraag uit hun mail. Bevestig een afspraak altijd met dag, datum, uur en plaats. "u" en "uw" met een kleine letter, uren als "14 u.".
+${langOf($('rForm'))==='en'?'Schrijf in eenvoudig, correct Engels. Aanhef: "Dear [naam zoals zij ondertekenden]", anders "Dear Sir or Madam". Geen verkorte vormen zoals "I\'m" of "don\'t". Sluit af met "Kind regards" en de naam.':'Schrijf in het Nederlands. Aanhef: "Dag [voornaam]" als de naam gekend is, anders "Beste team van [bedrijf]". Sluit af met "'+gr+'" en de naam.'}
+Geef ENKEL de mailtekst, zonder uitleg ervoor of erna.
+
+Student: ${p.naam}
+Bedrijf: ${$('rb').value}
+Naam van wie antwoordde: ${$('rp').value||'onbekend'}
+Wat erin moet: ${$('rx').value||'niets extra'}
+Hun mail:
+${$('rin').value||'(geen, het is een opvolging)'}${stijlTxt(p)?'\n\n'+stijlTxt(p):''}`};
+const rSt=$('rStatus');
+const kopR=m=>{if(!$('rb').value.trim()){say(rSt,'Vul het bedrijf in. Dat veld staat bovenaan.','err');rSt.scrollIntoView({block:'nearest'});return false}copy(promptR(),$('cpFallR'),rSt,m);return true};
+$('cpR').addEventListener('click',()=>kopR('Gekopieerd. Plak het in een gratis AI, en plak het antwoord hieronder.'));
+$('cpGoR').addEventListener('click',()=>{if(kopR('Gekopieerd en ChatGPT geopend. Plak het daar, verstuur, en plak het antwoord hieronder.'))window.open('https://chatgpt.com/','_blank','noopener')});
+$('rAis').querySelectorAll('a').forEach(a=>a.addEventListener('click',e=>{if(!kopR('Gekopieerd en '+a.textContent+' geopend. Plak het daar, verstuur, en plak het antwoord hieronder.'))e.preventDefault()}));
+$('rForm').addEventListener('submit',async e=>{
+ e.preventDefault();if(!sample)return;if(!$('rb').value.trim()){say(rSt,'Vul het bedrijf in.','err');return}
+ const btn=$('rRun');btn.disabled=true;btn.textContent='Claude schrijft...';say(rSt,'');
+ try{const t=clean(await ask(promptR()));if(!t)throw{};$('rBody').value=t;store.set('sz-antwoord',t);drawR();say(rSt,'Klaar. Lees na en plak het als antwoord op hun mail.','ok')}
+ catch(err){say(rSt,errTxt(err),'err')}
+ finally{btn.disabled=false;btn.textContent='Laat Claude het meteen schrijven';}
+});
+
+document.addEventListener('input',()=>document.querySelectorAll('.msg.err').forEach(m=>say(m,'')),true);
+
+const VIEWS=['start','nieuw','zoeken','overzicht','antwoorden'];
+let viaStart=false; 
+const route=()=>{
+ const h=location.hash.slice(1),ui=h==='uitleg'; const v=ui?'start':VIEWS.includes(h)?h:(hadProf?'nieuw':'start');
+ VIEWS.forEach(x=>{$('v-'+x).hidden=x!==v});
+ document.body.classList.toggle('opstart',v==='start');
+ document.querySelectorAll('.tabs a').forEach(a=>{if(a.getAttribute('href')==='#'+v)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+ if(v!=='overzicht'){weg=null;toonWeg()}
+ if(v==='overzicht')drawRows();if(v==='zoeken')drawFound();if(v==='antwoorden')drawR();
+ scrollTo(0,0);if(ui)$('uitleg').scrollIntoView();
+ if(viaStart&&v==='nieuw')openProf();viaStart=false;if(v==='nieuw')tekenMail();
+};
+plakKnop();showProf();wizShow();addEventListener('hashchange',route);route();
+$('startGo').addEventListener('click',()=>{viaStart=true});
+let wipeArm=false;$('wipe').addEventListener('click',()=>{if(!wipeArm){wipeArm=true;$('wipe').textContent='Klik nog eens om alles te wissen';return}try{Object.keys(localStorage).filter(k=>k.startsWith('sz-')).forEach(k=>localStorage.removeItem(k));sessionStorage.removeItem('sz-stap')}catch(e){}say($('wipeMsg'),'Alles gewist. De pagina start opnieuw.','ok');setTimeout(()=>{location.hash='start';location.reload()},900)});
+window.__sz={minuten,stBlock,insertSt,hasSt,stSum,parseOne,parseList,promptEen:()=>promptEen(B1(),langOf($('bForm')))};
+}
+</script>
+</body>
+</html>
